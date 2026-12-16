@@ -1,0 +1,53 @@
+[
+ {
+  "t": "CON",
+  "group": "Physician/facility management/staffing",
+  "company": "Concentra Group Holdings Parent, Inc.",
+  "cik": "0002014596",
+  "form": "144",
+  "what": "Notice of proposed insider sale",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-12-16",
+  "accepted": "2026-12-16T20:56:29.000Z",
+  "accession": "0001959173-26-008872",
+  "url": "https://www.sec.gov/Archives/edgar/data/2014596/000195917326008872/xsl144X01/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/2014596/000195917326008872/0001959173-26-008872-index.htm",
+  "detectedAt": "2026-12-16T20:58:58.946Z",
+  "acceptedEt": "12/16/26 3:56 p.m. ET"
+ },
+ {
+  "t": "NUTX",
+  "group": "Hospitals",
+  "company": "Nutex Health Inc.",
+  "cik": "0001479681",
+  "form": "4",
+  "what": "Insider transaction",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-12-16",
+  "accepted": "2026-12-16T16:23:48.000Z",
+  "accession": "0001438327-26-000005",
+  "url": "https://www.sec.gov/Archives/edgar/data/1479681/000143832726000005/xslF345X06/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1479681/000143832726000005/0001438327-26-000005-index.htm",
+  "history": true,
+  "acceptedEt": "12/16/26 11:23 a.m. ET"
+ },
+ {
+  "t": "PACS",
+  "group": "Post acute",
+  "company": "PACS Group, Inc.",
+  "cik": "0002001184",
+  "form": "144",
+  "what": "Notice of proposed insider sale",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-12-16",
+  "accepted": "2026-12-16T16:52:10.000Z",
+  "accession": "0002014361-26-000049",
+  "url": "https://www.sec.gov/Archives/edgar/data/2001184/000201436126000049/xsl144X01/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/2001184/000201436126000049/0002014361-26-000049-index.htm",
+  "history": true,
+  "acceptedEt": "12/16/26 11:52 a.m. ET"
+ }
+]

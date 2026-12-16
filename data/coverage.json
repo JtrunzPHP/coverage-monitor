@@ -1,0 +1,559 @@
+{
+ "updatedAt": "2026-12-16T20:58:58.946Z",
+ "liveSince": "2026-12-16T20:41:16.111Z",
+ "zone": "UTC",
+ "names": [
+  {
+   "t": "ARDT",
+   "group": "Hospitals",
+   "company": "Ardent Health, Inc.",
+   "cik": "0001756655",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "NUTX",
+   "group": "Hospitals",
+   "company": "Nutex Health Inc.",
+   "cik": "0001479681",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "OSCR",
+   "group": "Emerging payor",
+   "company": "Oscar Health, Inc.",
+   "cik": "0001568651",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "CLOV",
+   "group": "Emerging payor",
+   "company": "CLOVER HEALTH INVESTMENTS, CORP. /DE",
+   "cik": "0001801170",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ALHC",
+   "group": "Emerging payor",
+   "company": "Alignment Healthcare, Inc.",
+   "cik": "0001832466",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "EVH",
+   "group": "Emerging risk provider",
+   "company": "Evolent Health, Inc.",
+   "cik": "0001628908",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "AGL",
+   "group": "Emerging risk provider",
+   "company": "agilon health, inc.",
+   "cik": "0001831097",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ASTH",
+   "group": "Emerging risk provider",
+   "company": "Astrana Health, Inc.",
+   "cik": "0001083446",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "PRVA",
+   "group": "Emerging risk provider",
+   "company": "Privia Health Group, Inc.",
+   "cik": "0001759655",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "INNV",
+   "group": "Emerging risk provider",
+   "company": "InnovAge Holding Corp.",
+   "cik": "0001834376",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "STLN",
+   "group": "Emerging risk provider",
+   "company": "Starling Oncology, Inc.",
+   "cik": "0001799191",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "GRDN",
+   "group": "Drug retail & pharmacy services",
+   "company": "Guardian Pharmacy Services, Inc.",
+   "cik": "0001802255",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "BTSG",
+   "group": "Drug retail & pharmacy services",
+   "company": "BrightSpring Health Services, Inc.",
+   "cik": "0001865782",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "CYRX",
+   "group": "Distributors",
+   "company": "Cryoport, Inc.",
+   "cik": "0001124524",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "MDLN",
+   "group": "Distributors",
+   "company": "Medline Inc.",
+   "cik": "0002046386",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "AHCO",
+   "group": "Distributors",
+   "company": "AdaptHealth Corp.",
+   "cik": "0001725255",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ACHC",
+   "group": "Health/behavioral services",
+   "company": "Acadia Healthcare Company, Inc.",
+   "cik": "0001520697",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "LFST",
+   "group": "Health/behavioral services",
+   "company": "LifeStance Health Group, Inc.",
+   "cik": "0001845257",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "DVA",
+   "group": "Dialysis",
+   "company": "DAVITA INC.",
+   "cik": "0000927066",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "FME",
+   "group": "Dialysis",
+   "company": "Fresenius Medical Care AG",
+   "cik": "0001333141",
+   "onEdgar": true,
+   "note": "Files with the SEC under its US ADR ticker FMS"
+  },
+  {
+   "t": "AMN",
+   "group": "Physician/facility management/staffing",
+   "company": "AMN HEALTHCARE SERVICES INC",
+   "cik": "0001142750",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "USPH",
+   "group": "Physician/facility management/staffing",
+   "company": "U S PHYSICAL THERAPY INC /NV",
+   "cik": "0000885978",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "LMRI",
+   "group": "Physician/facility management/staffing",
+   "company": "Lumexa Imaging Holdings, Inc.",
+   "cik": "0002071288",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "CON",
+   "group": "Physician/facility management/staffing",
+   "company": "Concentra Group Holdings Parent, Inc.",
+   "cik": "0002014596",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "RDNT",
+   "group": "Physician/facility management/staffing",
+   "company": "RadNet, Inc.",
+   "cik": "0000790526",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "GMRS",
+   "group": "Physician/facility management/staffing",
+   "company": "GMR Solutions Inc.",
+   "cik": "0001898718",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "PACS",
+   "group": "Post acute",
+   "company": "PACS Group, Inc.",
+   "cik": "0002001184",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "EHC",
+   "group": "Post acute",
+   "company": "Encompass Health Corp",
+   "cik": "0000785161",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ENSG",
+   "group": "Post acute",
+   "company": "ENSIGN GROUP, INC",
+   "cik": "0001125376",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "PNTG",
+   "group": "Post acute",
+   "company": "Pennant Group, Inc.",
+   "cik": "0001766400",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "AVAH",
+   "group": "Post acute",
+   "company": "Aveanna Healthcare Holdings, Inc.",
+   "cik": "0001832332",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "CHE",
+   "group": "Home health",
+   "company": "CHEMED CORP",
+   "cik": "0000019584",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ADUS",
+   "group": "Home health",
+   "company": "Addus HomeCare Corp",
+   "cik": "0001468328",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "TDOC",
+   "group": "HCIT",
+   "company": "Teladoc Health, Inc.",
+   "cik": "0001477449",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "HNGE",
+   "group": "HCIT",
+   "company": "Hinge Health, Inc.",
+   "cik": "0001673743",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "AMWL",
+   "group": "HCIT",
+   "company": "American Well Corp",
+   "cik": "0001393584",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "OMDA",
+   "group": "HCIT",
+   "company": "Omada Health, Inc.",
+   "cik": "0001611115",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "OPRX",
+   "group": "HCIT",
+   "company": "OptimizeRx Corp",
+   "cik": "0001448431",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "HCAT",
+   "group": "HCIT",
+   "company": "Health Catalyst, Inc.",
+   "cik": "0001636422",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "HQY",
+   "group": "HCIT",
+   "company": "HEALTHEQUITY, INC.",
+   "cik": "0001428336",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "OMCL",
+   "group": "HCIT",
+   "company": "OMNICELL, INC.",
+   "cik": "0000926326",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "VEEV",
+   "group": "HCIT",
+   "company": "VEEVA SYSTEMS INC",
+   "cik": "0001393052",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "WAY",
+   "group": "HCIT",
+   "company": "Waystar Holding Corp.",
+   "cik": "0001990354",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "PHR",
+   "group": "HCIT",
+   "company": "Phreesia, Inc.",
+   "cik": "0001412408",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "DOCS",
+   "group": "HCIT",
+   "company": "Doximity, Inc.",
+   "cik": "0001516513",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "HIMS",
+   "group": "HCIT",
+   "company": "Hims & Hers Health, Inc.",
+   "cik": "0001773751",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "CCSI",
+   "group": "HCIT",
+   "company": "Consensus Cloud Solutions, Inc.",
+   "cik": "0001866633",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "CTEV",
+   "group": "HCIT",
+   "company": "Claritev Corp",
+   "cik": "0001793229",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "DH",
+   "group": "HCIT",
+   "company": "Definitive Healthcare Corp.",
+   "cik": "0001861795",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "GDRX",
+   "group": "HCIT",
+   "company": "GoodRx Holdings, Inc.",
+   "cik": "0001809519",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "PME",
+   "group": "HCIT",
+   "company": "Pro Medicus Limited",
+   "cik": null,
+   "onEdgar": false,
+   "note": "Listed on the ASX, no SEC filings. Picked up in step 2 from ASX announcements"
+  },
+  {
+   "t": "SECTB",
+   "group": "HCIT",
+   "company": "Sectra AB",
+   "cik": null,
+   "onEdgar": false,
+   "note": "Listed on Nasdaq Stockholm, no SEC filings. Picked up in step 2 from its press release feed"
+  },
+  {
+   "t": "CERT",
+   "group": "CROs/pharma services",
+   "company": "Certara, Inc.",
+   "cik": "0001827090",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "FTRE",
+   "group": "CROs/pharma services",
+   "company": "Fortrea Holdings Inc.",
+   "cik": "0001965040",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "WELL",
+   "group": "Healthcare REITs",
+   "company": "WELLTOWER INC.",
+   "cik": "0000766704",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "VTR",
+   "group": "Healthcare REITs",
+   "company": "Ventas, Inc.",
+   "cik": "0000740260",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "AHR",
+   "group": "Healthcare REITs",
+   "company": "American Healthcare REIT, Inc.",
+   "cik": "0001632970",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "SNDA",
+   "group": "Healthcare REITs",
+   "company": "SONIDA SENIOR LIVING, INC.",
+   "cik": "0001043000",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "BKD",
+   "group": "Healthcare REITs",
+   "company": "Brookdale Senior Living Inc.",
+   "cik": "0001332349",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "JAN",
+   "group": "Healthcare REITs",
+   "company": "Janus Living, Inc.",
+   "cik": "0002100805",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "MPT",
+   "group": "Healthcare REITs",
+   "company": "MEDICAL PROPERTIES TRUST INC",
+   "cik": "0001287865",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "NHI",
+   "group": "Healthcare REITs",
+   "company": "NATIONAL HEALTH INVESTORS INC",
+   "cik": "0000877860",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "CTRE",
+   "group": "Healthcare REITs",
+   "company": "CareTrust REIT, Inc.",
+   "cik": "0001590717",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "DOC",
+   "group": "Healthcare REITs",
+   "company": "HEALTHPEAK PROPERTIES, INC.",
+   "cik": "0000765880",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "HR",
+   "group": "Healthcare REITs",
+   "company": "Healthcare Realty Trust Inc",
+   "cik": "0001360604",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ARE",
+   "group": "Healthcare REITs",
+   "company": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+   "cik": "0001035443",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ELAN",
+   "group": "Animal health",
+   "company": "Elanco Animal Health Inc",
+   "cik": "0001739104",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "ZTS",
+   "group": "Animal health",
+   "company": "Zoetis Inc.",
+   "cik": "0001555280",
+   "onEdgar": true,
+   "note": ""
+  },
+  {
+   "t": "IDXX",
+   "group": "Animal health",
+   "company": "IDEXX LABORATORIES INC /DE",
+   "cik": "0000874716",
+   "onEdgar": true,
+   "note": ""
+  }
+ ]
+}

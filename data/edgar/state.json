@@ -4,5 +4,6 @@
  "zone": "UTC",
  "pendingAlerts": [],
  "digestQueue": [],
- "lastDigest": null
+ "lastDigest": "2026-12-16",
+ "historyLoadedAt": "2026-12-16T20:58:58.946Z"
 }

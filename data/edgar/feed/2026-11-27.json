@@ -1,0 +1,53 @@
+[
+ {
+  "t": "ARDT",
+  "group": "Hospitals",
+  "company": "Ardent Health, Inc.",
+  "cik": "0001756655",
+  "form": "4",
+  "what": "Insider transaction",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-11-27",
+  "accepted": "2026-11-27T18:03:52.000Z",
+  "accession": "0000905148-26-005186",
+  "url": "https://www.sec.gov/Archives/edgar/data/1756655/000090514826005186/xslF345X06/form4.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1756655/000090514826005186/0000905148-26-005186-index.htm",
+  "history": true,
+  "acceptedEt": "11/27/26 1:03 p.m. ET"
+ },
+ {
+  "t": "AGL",
+  "group": "Emerging risk provider",
+  "company": "agilon health, inc.",
+  "cik": "0001831097",
+  "form": "144",
+  "what": "Notice of proposed insider sale",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-11-27",
+  "accepted": "2026-11-27T17:20:10.000Z",
+  "accession": "0001959173-26-008351",
+  "url": "https://www.sec.gov/Archives/edgar/data/1831097/000195917326008351/xsl144X01/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1831097/000195917326008351/0001959173-26-008351-index.htm",
+  "history": true,
+  "acceptedEt": "11/27/26 12:20 p.m. ET"
+ },
+ {
+  "t": "MDLN",
+  "group": "Distributors",
+  "company": "Medline Inc.",
+  "cik": "0002046386",
+  "form": "144",
+  "what": "Notice of proposed insider sale",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-11-27",
+  "accepted": "2026-11-27T16:47:07.000Z",
+  "accession": "0001628280-26-076055",
+  "url": "https://www.sec.gov/Archives/edgar/data/2046386/000162828026076055/xsl144X01/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/2046386/000162828026076055/0001628280-26-076055-index.htm",
+  "history": true,
+  "acceptedEt": "11/27/26 11:47 a.m. ET"
+ }
+]

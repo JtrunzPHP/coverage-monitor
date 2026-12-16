@@ -1,0 +1,36 @@
+[
+ {
+  "t": "HNGE",
+  "group": "HCIT",
+  "company": "Hinge Health, Inc.",
+  "cik": "0001673743",
+  "form": "144",
+  "what": "Notice of proposed insider sale",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-11-20",
+  "accepted": "2026-11-20T21:19:57.000Z",
+  "accession": "0001950047-26-011385",
+  "url": "https://www.sec.gov/Archives/edgar/data/1673743/000195004726011385/xsl144X01/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1673743/000195004726011385/0001950047-26-011385-index.htm",
+  "history": true,
+  "acceptedEt": "11/20/26 4:19 p.m. ET"
+ },
+ {
+  "t": "IDXX",
+  "group": "Animal health",
+  "company": "IDEXX LABORATORIES INC /DE",
+  "cik": "0000874716",
+  "form": "4",
+  "what": "Insider transaction",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-11-20",
+  "accepted": "2026-11-20T22:00:12.000Z",
+  "accession": "0000874716-26-000151",
+  "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000151/xslF345X06/wk-form4_1795212006.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000151/0000874716-26-000151-index.htm",
+  "history": true,
+  "acceptedEt": "11/20/26 5:00 p.m. ET"
+ }
+]

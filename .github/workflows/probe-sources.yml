@@ -1,0 +1,46 @@
+name: Probe sources
+
+# Run by hand from the Actions tab. It tests which news and IR sources can be reached
+# for each name and writes the answer to data/probe. It sends no email.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe-sources
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Get the repository files
+        uses: actions/checkout@v5
+
+      - name: Try each source
+        run: |
+          node --version
+          node probe-sources.js
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+
+      - name: Save the results
+        if: always()
+        run: |
+          if [ ! -d data/probe ]; then
+            echo "No results were written"
+            exit 0
+          fi
+          git config user.name "coverage-monitor"
+          git config user.email "coverage-monitor@users.noreply.github.com"
+          git add data/probe
+          if git diff --cached --quiet; then
+            echo "Nothing new to save"
+          else
+            git commit -m "Source probe $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi

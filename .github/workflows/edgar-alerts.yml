@@ -1,0 +1,60 @@
+name: EDGAR alerts
+
+on:
+  schedule:
+    # Times are UTC. Weekdays, every 15 minutes from about 5 a.m. to 11 p.m. Eastern.
+    # The minutes avoid the top of the hour, when GitHub's scheduler is busiest.
+    - cron: '7,22,37,52 10-23 * * 1-5'
+    - cron: '7,22,37,52 0-3 * * 2-6'
+    # One catch-up run on Saturday and on Sunday.
+    - cron: '37 14 * * 0,6'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Type true to test without sending email'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edgar-alerts
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the repository files
+        uses: actions/checkout@v5
+
+      - name: Check EDGAR and send alerts
+        run: |
+          node --version
+          node edgar-alerts.js
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERT_FROM: ${{ secrets.ALERT_FROM }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+
+      - name: Save what was seen
+        if: always()
+        run: |
+          if [ ! -d data ]; then
+            echo "No data folder was written, nothing to save"
+            exit 0
+          fi
+          git config user.name "coverage-monitor"
+          git config user.email "coverage-monitor@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nothing new to save"
+          else
+            git commit -m "EDGAR update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi

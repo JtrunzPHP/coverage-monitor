@@ -1,0 +1,273 @@
+{
+ "fetchedAt": "2026-12-16T20:41:16.869Z",
+ "map": {
+  "WELL": {
+   "cik": "0000766704",
+   "title": "WELLTOWER INC."
+  },
+  "IDXX": {
+   "cik": "0000874716",
+   "title": "IDEXX LABORATORIES INC /DE"
+  },
+  "MDLN": {
+   "cik": "0002046386",
+   "title": "Medline Inc."
+  },
+  "VTR": {
+   "cik": "0000740260",
+   "title": "Ventas, Inc."
+  },
+  "VEEV": {
+   "cik": "0001393052",
+   "title": "VEEVA SYSTEMS INC"
+  },
+  "ZTS": {
+   "cik": "0001555280",
+   "title": "Zoetis Inc."
+  },
+  "DOC": {
+   "cik": "0000765880",
+   "title": "HEALTHPEAK PROPERTIES, INC."
+  },
+  "AHR": {
+   "cik": "0001632970",
+   "title": "American Healthcare REIT, Inc."
+  },
+  "ELAN": {
+   "cik": "0001739104",
+   "title": "Elanco Animal Health Inc"
+  },
+  "BTSG": {
+   "cik": "0001865782",
+   "title": "BrightSpring Health Services, Inc."
+  },
+  "EHC": {
+   "cik": "0000785161",
+   "title": "Encompass Health Corp"
+  },
+  "JAN": {
+   "cik": "0002100805",
+   "title": "Janus Living, Inc."
+  },
+  "ENSG": {
+   "cik": "0001125376",
+   "title": "ENSIGN GROUP, INC"
+  },
+  "FMS": {
+   "cik": "0001333141",
+   "title": "Fresenius Medical Care AG"
+  },
+  "CTRE": {
+   "cik": "0001590717",
+   "title": "CareTrust REIT, Inc."
+  },
+  "DVA": {
+   "cik": "0000927066",
+   "title": "DAVITA INC."
+  },
+  "HNGE": {
+   "cik": "0001673743",
+   "title": "Hinge Health, Inc."
+  },
+  "HQY": {
+   "cik": "0001428336",
+   "title": "HEALTHEQUITY, INC."
+  },
+  "PACS": {
+   "cik": "0002001184",
+   "title": "PACS Group, Inc."
+  },
+  "OSCR": {
+   "cik": "0001568651",
+   "title": "Oscar Health, Inc."
+  },
+  "HR": {
+   "cik": "0001360604",
+   "title": "Healthcare Realty Trust Inc"
+  },
+  "CHE": {
+   "cik": "0000019584",
+   "title": "CHEMED CORP"
+  },
+  "ARE": {
+   "cik": "0001035443",
+   "title": "ALEXANDRIA REAL ESTATE EQUITIES, INC."
+  },
+  "RDNT": {
+   "cik": "0000790526",
+   "title": "RadNet, Inc."
+  },
+  "LFST": {
+   "cik": "0001845257",
+   "title": "LifeStance Health Group, Inc."
+  },
+  "CON": {
+   "cik": "0002014596",
+   "title": "Concentra Group Holdings Parent, Inc."
+  },
+  "DOCS": {
+   "cik": "0001516513",
+   "title": "Doximity, Inc."
+  },
+  "WAY": {
+   "cik": "0001990354",
+   "title": "Waystar Holding Corp."
+  },
+  "PRVA": {
+   "cik": "0001759655",
+   "title": "Privia Health Group, Inc."
+  },
+  "GRDN": {
+   "cik": "0001802255",
+   "title": "Guardian Pharmacy Services, Inc."
+  },
+  "ACHC": {
+   "cik": "0001520697",
+   "title": "Acadia Healthcare Company, Inc."
+  },
+  "NHI": {
+   "cik": "0000877860",
+   "title": "NATIONAL HEALTH INVESTORS INC"
+  },
+  "HIMS": {
+   "cik": "0001773751",
+   "title": "Hims & Hers Health, Inc."
+  },
+  "AVAH": {
+   "cik": "0001832332",
+   "title": "Aveanna Healthcare Holdings, Inc."
+  },
+  "BKD": {
+   "cik": "0001332349",
+   "title": "Brookdale Senior Living Inc."
+  },
+  "ARDT": {
+   "cik": "0001756655",
+   "title": "Ardent Health, Inc."
+  },
+  "ADUS": {
+   "cik": "0001468328",
+   "title": "Addus HomeCare Corp"
+  },
+  "CLOV": {
+   "cik": "0001801170",
+   "title": "CLOVER HEALTH INVESTMENTS, CORP. /DE"
+  },
+  "FTRE": {
+   "cik": "0001965040",
+   "title": "Fortrea Holdings Inc."
+  },
+  "SNDA": {
+   "cik": "0001043000",
+   "title": "SONIDA SENIOR LIVING, INC."
+  },
+  "AGL": {
+   "cik": "0001831097",
+   "title": "agilon health, inc."
+  },
+  "CERT": {
+   "cik": "0001827090",
+   "title": "Certara, Inc."
+  },
+  "OMCL": {
+   "cik": "0000926326",
+   "title": "OMNICELL, INC."
+  },
+  "ASTH": {
+   "cik": "0001083446",
+   "title": "Astrana Health, Inc."
+  },
+  "USPH": {
+   "cik": "0000885978",
+   "title": "U S PHYSICAL THERAPY INC /NV"
+  },
+  "LMRI": {
+   "cik": "0002071288",
+   "title": "Lumexa Imaging Holdings, Inc."
+  },
+  "TDOC": {
+   "cik": "0001477449",
+   "title": "Teladoc Health, Inc."
+  },
+  "ALHC": {
+   "cik": "0001832466",
+   "title": "Alignment Healthcare, Inc."
+  },
+  "INNV": {
+   "cik": "0001834376",
+   "title": "InnovAge Holding Corp."
+  },
+  "PNTG": {
+   "cik": "0001766400",
+   "title": "Pennant Group, Inc."
+  },
+  "AMN": {
+   "cik": "0001142750",
+   "title": "AMN HEALTHCARE SERVICES INC"
+  },
+  "NUTX": {
+   "cik": "0001479681",
+   "title": "Nutex Health Inc."
+  },
+  "MPT": {
+   "cik": "0001287865",
+   "title": "MEDICAL PROPERTIES TRUST INC"
+  },
+  "AHCO": {
+   "cik": "0001725255",
+   "title": "AdaptHealth Corp."
+  },
+  "CYRX": {
+   "cik": "0001124524",
+   "title": "Cryoport, Inc."
+  },
+  "GMRS": {
+   "cik": "0001898718",
+   "title": "GMR Solutions Inc."
+  },
+  "CCSI": {
+   "cik": "0001866633",
+   "title": "Consensus Cloud Solutions, Inc."
+  },
+  "OMDA": {
+   "cik": "0001611115",
+   "title": "Omada Health, Inc."
+  },
+  "PHR": {
+   "cik": "0001412408",
+   "title": "Phreesia, Inc."
+  },
+  "GDRX": {
+   "cik": "0001809519",
+   "title": "GoodRx Holdings, Inc."
+  },
+  "EVH": {
+   "cik": "0001628908",
+   "title": "Evolent Health, Inc."
+  },
+  "CTEV": {
+   "cik": "0001793229",
+   "title": "Claritev Corp"
+  },
+  "STLN": {
+   "cik": "0001799191",
+   "title": "Starling Oncology, Inc."
+  },
+  "AMWL": {
+   "cik": "0001393584",
+   "title": "American Well Corp"
+  },
+  "DH": {
+   "cik": "0001861795",
+   "title": "Definitive Healthcare Corp."
+  },
+  "OPRX": {
+   "cik": "0001448431",
+   "title": "OptimizeRx Corp"
+  },
+  "HCAT": {
+   "cik": "0001636422",
+   "title": "Health Catalyst, Inc."
+  }
+ }
+}

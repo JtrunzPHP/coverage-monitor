@@ -8,6 +8,10 @@
  *   4. Emails new priority filings (8-Ks, 10-Qs, 10-Ks, offerings, 13Ds and so on) right away.
  *   5. Holds routine filings (insider Form 4s, 144s, 13Gs and so on) for one morning digest.
  *   6. Saves what it saw into the data/edgar folder so the next run only reports what is new.
+ *   7. Writes the files the dashboard page reads: data/coverage.json and the daily files in data/edgar/feed.
+ *
+ * One time only, it also loads the last 45 days of filings as history so the dashboard is not empty.
+ * History is never emailed.
  *
  * The very first run only records a baseline and sends a short "monitor is live" email,
  * so you are not sent every old filing.
@@ -47,6 +51,11 @@ const STATE_FILE = path.join(DATA_DIR, 'state.json');
 const REPORT_FILE = path.join(DATA_DIR, 'report.json');
 const LATEST_FILE = path.join(DATA_DIR, 'latest.json');
 const CIKMAP_FILE = path.join(DATA_DIR, 'cik-map.json');
+const FEED_INDEX_FILE = path.join(FEED_DIR, 'index.json');
+const COVERAGE_FILE = path.join(__dirname, 'data', 'coverage.json');
+
+// How many days of past filings to load once as history for the dashboard.
+const HISTORY_DAYS = 45;
 
 // ---------------------------------------------------------------------------
 // Which filings alert right away and which wait for the digest
@@ -241,6 +250,46 @@ function easternTime(stamp, zone) {
 }
 
 // ---------------------------------------------------------------------------
+// Feed items and the files the dashboard reads
+// ---------------------------------------------------------------------------
+
+function buildItem(c, company, cik, r, i) {
+  const acc = r.accessionNumber[i];
+  const form = r.form[i];
+  const items = r.items ? r.items[i] : '';
+  const cikNum = String(Number(cik));
+  const accPlain = acc.replace(/-/g, '');
+  const doc = r.primaryDocument ? r.primaryDocument[i] : '';
+  const indexUrl = 'https://www.sec.gov/Archives/edgar/data/' + cikNum + '/' + accPlain + '/' + acc + '-index.htm';
+  return {
+    t: c.t, group: c.group, company, cik, form,
+    what: describe(form, items), items: items || '',
+    priority: isPriority(form),
+    filingDate: r.filingDate[i], accepted: r.acceptanceDateTime[i],
+    accession: acc,
+    url: doc ? 'https://www.sec.gov/Archives/edgar/data/' + cikNum + '/' + accPlain + '/' + doc : indexUrl,
+    indexUrl,
+  };
+}
+
+// Adds items to the daily feed files, skipping any filing already stored.
+function addToFeed(itemsByDay) {
+  const days = Object.keys(itemsByDay);
+  if (!days.length) return;
+  fs.mkdirSync(FEED_DIR, { recursive: true });
+  days.forEach((day) => {
+    const file = path.join(FEED_DIR, day + '.json');
+    const existing = readJson(file, []);
+    const have = new Set(existing.map((x) => x.accession));
+    const add = itemsByDay[day].filter((x) => !have.has(x.accession));
+    if (add.length) writeJson(file, existing.concat(add));
+  });
+  const all = fs.readdirSync(FEED_DIR).filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f)).map((f) => f.slice(0, 10)).sort();
+  const index = readJson(FEED_INDEX_FILE, { days: [] });
+  if (JSON.stringify(index.days) !== JSON.stringify(all)) writeJson(FEED_INDEX_FILE, { days: all });
+}
+
+// ---------------------------------------------------------------------------
 // Email
 // ---------------------------------------------------------------------------
 
@@ -318,22 +367,35 @@ async function main() {
   const cikMap = await loadCikMap();
   const stampsForZone = [];
   const newItems = [];
+  const historyItems = [];
+  const coverageRows = [];
+  const needHistory = !state.historyLoadedAt;
+  const historyCutoff = new Date(now.getTime() - HISTORY_DAYS * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
 
   for (const c of COVERAGE) {
-    if (c.sec === null) { report.notOnEdgar.push({ t: c.t, name: c.name || '', note: c.note || '' }); continue; }
+    if (c.sec === null) {
+      report.notOnEdgar.push({ t: c.t, name: c.name || '', note: c.note || '' });
+      coverageRows.push({ t: c.t, group: c.group, company: c.name || c.t, cik: null, onEdgar: false, note: c.note || '' });
+      continue;
+    }
     const lookup = (c.sec || c.t).toUpperCase();
     const cik = CIK_OVERRIDES[c.t] || CIK_OVERRIDES[lookup] || (cikMap[lookup] && cikMap[lookup].cik);
-    if (!cik) { report.unresolved.push(c.t); continue; }
+    if (!cik) {
+      report.unresolved.push(c.t);
+      coverageRows.push({ t: c.t, group: c.group, company: c.t, cik: null, onEdgar: false, note: 'Not matched on the SEC ticker list yet' });
+      continue;
+    }
 
     try {
       const sub = await secGet('https://data.sec.gov/submissions/CIK' + cik + '.json');
       await sleep(130); // stays well under the SEC limit of 10 requests a second
+      const company = (sub && sub.name) || (cikMap[lookup] && cikMap[lookup].title) || c.t;
+      coverageRows.push({ t: c.t, group: c.group, company, cik, onEdgar: true, note: c.note || '' });
       if (!sub || !sub.filings || !sub.filings.recent) { report.errors.push(c.t + ': no filing list returned'); continue; }
       report.resolved++;
 
       const r = sub.filings.recent;
       const total = (r.accessionNumber || []).length;
-      const company = sub.name || (cikMap[lookup] && cikMap[lookup].title) || c.t;
       const file = path.join(COMPANY_DIR, c.t + '.json');
       const prior = readJson(file, null);
       const seen = new Set(prior ? prior.seen : []);
@@ -343,23 +405,19 @@ async function main() {
       for (let i = 0; i < Math.min(total, LOOK_AT); i++) {
         const acc = r.accessionNumber[i];
         if (stampsForZone.length < 20000) stampsForZone.push(r.acceptanceDateTime[i]);
-        if (seen.has(acc)) continue;
-        if (isBaseline) continue;
-        const form = r.form[i];
-        const items = r.items ? r.items[i] : '';
-        const cikNum = String(Number(cik));
-        const accPlain = acc.replace(/-/g, '');
-        const doc = r.primaryDocument ? r.primaryDocument[i] : '';
-        fresh.push({
-          t: c.t, group: c.group, company, cik, form,
-          what: describe(form, items), items: items || '',
-          priority: isPriority(form),
-          filingDate: r.filingDate[i], accepted: r.acceptanceDateTime[i],
-          accession: acc,
-          url: doc ? 'https://www.sec.gov/Archives/edgar/data/' + cikNum + '/' + accPlain + '/' + doc : 'https://www.sec.gov/Archives/edgar/data/' + cikNum + '/' + accPlain + '/' + acc + '-index.htm',
-          indexUrl: 'https://www.sec.gov/Archives/edgar/data/' + cikNum + '/' + accPlain + '/' + acc + '-index.htm',
-          detectedAt: now.toISOString(),
-        });
+        const known = seen.has(acc) || isBaseline;
+        if (known) {
+          // Already-seen filings are only used once, to load recent history for the dashboard.
+          if ((needHistory || isBaseline) && r.filingDate[i] >= historyCutoff) {
+            const h = buildItem(c, company, cik, r, i);
+            h.history = true;
+            historyItems.push(h);
+          }
+          continue;
+        }
+        const item = buildItem(c, company, cik, r, i);
+        item.detectedAt = now.toISOString();
+        fresh.push(item);
       }
 
       if (isBaseline) report.baselined.push(c.t);
@@ -368,7 +426,7 @@ async function main() {
       // Remember the newest filing IDs so the next run only reports what is new.
       const current = (r.accessionNumber || []).slice(0, REMEMBER);
       const merged = current.concat((prior ? prior.seen : []).filter((a) => current.indexOf(a) === -1)).slice(0, REMEMBER);
-      if (isBaseline || fresh.length || !prior || prior.cik !== cik || prior.name !== company) {
+      if (isBaseline || fresh.length || prior.cik !== cik || prior.name !== company) {
         writeJson(file, { t: c.t, cik, name: company, updated: now.toISOString(), seen: merged });
       }
     } catch (e) {
@@ -392,12 +450,34 @@ async function main() {
   state.pendingAlerts = (state.pendingAlerts || []).concat(priority);
   state.digestQueue = (state.digestQueue || []).concat(routine);
 
+  // Each item carries its acceptance time already converted to Eastern, so the dashboard does not have to.
+  newItems.forEach((it) => { it.acceptedEt = easternTime(it.accepted, state.zone); });
+  historyItems.forEach((it) => { it.acceptedEt = easternTime(it.accepted, state.zone); });
+
   if (newItems.length) {
     const day = now.toISOString().slice(0, 10);
-    const dayFile = path.join(FEED_DIR, day + '.json');
-    writeJson(dayFile, readJson(dayFile, []).concat(newItems));
+    addToFeed({ [day]: newItems });
     const latest = newItems.concat(readJson(LATEST_FILE, [])).slice(0, 100);
     writeJson(LATEST_FILE, latest);
+  }
+
+  // History for the dashboard: loaded once for the whole list, and again for any name added later.
+  // It waits until the time zone is known so the Eastern times on it are right.
+  if (historyItems.length && state.zone) {
+    const byDay = {};
+    historyItems.forEach((it) => { (byDay[it.filingDate] = byDay[it.filingDate] || []).push(it); });
+    addToFeed(byDay);
+    report.historyLoaded = historyItems.length;
+  }
+  if (needHistory && state.zone && report.resolved > 0) state.historyLoadedAt = now.toISOString();
+
+  // The coverage list for the dashboard, rewritten only when something in it changes.
+  const priorCoverage = readJson(COVERAGE_FILE, null);
+  const liveSince = state.baselineAt || now.toISOString();
+  const coverageBody = { liveSince, zone: state.zone, names: coverageRows };
+  const sameAsBefore = priorCoverage && JSON.stringify({ liveSince: priorCoverage.liveSince, zone: priorCoverage.zone, names: priorCoverage.names }) === JSON.stringify(coverageBody);
+  if (!sameAsBefore && coverageRows.length === COVERAGE.length) {
+    writeJson(COVERAGE_FILE, Object.assign({ updatedAt: now.toISOString() }, coverageBody));
   }
 
   // First run: baseline only.

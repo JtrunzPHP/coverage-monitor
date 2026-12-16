@@ -1,4 +1,4 @@
-# coverage-monitor# Coverage monitor
+# Coverage monitor
 
 Watches a coverage list at the source and emails when something new is filed.
 
@@ -11,6 +11,8 @@ Watches a coverage list at the source and emails when something new is filed.
 - Each 8-K is labeled with what it covers, such as results, a material agreement or an officer change, using the SEC's item numbers.
 - The first run only records a baseline and sends a short email saying the monitor is live.
 
+**Dashboard.** `index.html` is the page GitHub Pages serves. It shows every name by group, shaded by how recently it filed, and a filterable list of filings. It reads the same data files the alerts write.
+
 ## Files
 
 | File | What it does |
@@ -18,9 +20,12 @@ Watches a coverage list at the source and emails when something new is filed.
 | `tickers.js` | The coverage list: ticker and group. Names and SEC IDs are looked up from the SEC at run time. |
 | `edgar-alerts.js` | Checks EDGAR, works out what is new, sends the emails and saves what it saw. |
 | `.github/workflows/edgar-alerts.yml` | The schedule. |
+| `index.html` | The dashboard page. |
+| `probe-sources.js` and `.github/workflows/probe-sources.yml` | A one-off test of which news and IR sources can be reached for each name, run by hand. Results go to `data/probe`. |
+| `data/coverage.json` | The coverage list with the company names the SEC returned, for the dashboard. |
 | `data/edgar/report.json` | Summary of the latest run, including any ticker that could not be matched. |
 | `data/edgar/latest.json` | The 100 most recent new filings found. |
-| `data/edgar/feed/` | One file per day of new filings found. |
+| `data/edgar/feed/` | One file per day of filings, including 45 days of history loaded once when the dashboard was added. |
 | `data/edgar/state/` | One small file per company with the filings already seen. |
 
 ## Setup

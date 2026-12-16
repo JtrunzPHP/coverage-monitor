@@ -1,0 +1,6826 @@
+{
+ "ranAt": "2026-12-16T20:59:42.375Z",
+ "names": {
+  "ARDT": {
+   "t": "ARDT",
+   "group": "Hospitals",
+   "newsName": "Ardent Health",
+   "quoteSymbol": "ARDT",
+   "sec": {
+    "name": "Ardent Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "ARDT"
+    ],
+    "sicDescription": "Services-General Medical & Surgical Hospitals, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 189,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Ardent Health (ARDT) Stock May Trade At A Discount On Earnings Strength",
+      "date": "Sun, 06 Dec 2026 02:11:17 +0000",
+      "source": ""
+     },
+     {
+      "title": "Healthcare stocks are sinking, yet this $15 hospital pick surged 72%",
+      "date": "Tue, 24 Nov 2026 07:12:51 +0000",
+      "source": ""
+     },
+     {
+      "title": "Can Ardent Health (ARDT) Keep Trading At A Discount After Boone?",
+      "date": "Fri, 20 Nov 2026 19:14:34 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 276,
+    "isFeed": true,
+    "count": 13,
+    "items": [
+     {
+      "title": "Leerink Partners maintains Ardent Health at Outperform, raises price target to $21 from $17 - TradingView",
+      "date": "Wed, 16 Dec 2026 18:17:11 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Ardent Health Partners stock rating upgraded by BMO Capital on improved outlook - Investing.com",
+      "date": "Thu, 10 Dec 2026 07:32:28 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "BMO Capital Upgrades Ardent Health Partners to Outperform From Market Perform, Price Target is $24 - marketscreener.com",
+      "date": "Thu, 10 Dec 2026 10:50:19 GMT",
+      "source": "marketscreener.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 379,
+    "count": 5,
+    "items": [
+     {
+      "title": "Eight Ardent Health Facilities Earn ‘A’ Hospital Safety Grades from The Leapfrog Group for Fall 2026 Grading Period",
+      "date": "Nov 18, 2026",
+      "source": ""
+     },
+     {
+      "title": "Ardent Health Announces Pricing of Secondary Offering of Common Stock and Concurrent Share Repurchase",
+      "date": "Nov 17, 2026",
+      "source": ""
+     },
+     {
+      "title": "CORRECTING and REPLACING Ardent Health Announces Proposed Secondary Offering of Common Stock and Concurrent Share Repurchase",
+      "date": "Nov 17, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 78,
+    "text": "Earnings announcement* for ARDT: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "NUTX": {
+   "t": "NUTX",
+   "group": "Hospitals",
+   "newsName": "Nutex Health",
+   "quoteSymbol": "NUTX",
+   "sec": {
+    "name": "Nutex Health Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "NUTX"
+    ],
+    "sicDescription": "Services-Hospitals"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 204,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Nutex Health (NUTX) Stock Looks Reasonable On Its Very Large 3 Year Run",
+      "date": "Thu, 03 Dec 2026 05:17:02 +0000",
+      "source": ""
+     },
+     {
+      "title": "Nutex: 3 Key Takeaways for Long-Term Investors",
+      "date": "Sun, 29 Nov 2026 21:18:26 +0000",
+      "source": ""
+     },
+     {
+      "title": "Nutex Health (NUTX) Stock Dropped, So What Is Driving Attention Now?",
+      "date": "Fri, 20 Nov 2026 00:15:57 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 263,
+    "isFeed": true,
+    "count": 7,
+    "items": [
+     {
+      "title": "Nutex Health: Market Fears Over Arbitration Reform May Be Overblown (NASDAQ:NUTX) - Seeking Alpha",
+      "date": "Wed, 16 Dec 2026 14:45:22 GMT",
+      "source": "Seeking Alpha"
+     },
+     {
+      "title": "Nutex Health president Warren Hosseinion buys $19,841 in stock By Investing.com - Investing.com India",
+      "date": "Wed, 16 Dec 2026 16:50:27 GMT",
+      "source": "Investing.com India"
+     },
+     {
+      "title": "Nutex Health President Hosseinion Buys 133 Shares - StockTitan",
+      "date": "Wed, 16 Dec 2026 16:24:21 GMT",
+      "source": "StockTitan"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 564,
+    "count": 5,
+    "items": [
+     {
+      "title": "Nutex Health Declares First Dividend as a Public Company",
+      "date": "Nov 17, 2026",
+      "source": ""
+     },
+     {
+      "title": "Nutex Health Named a 2026 Houston Top Workplace by Houston Chronicle",
+      "date": "Nov 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "NUTEX HEALTH REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 135,
+    "text": "Earnings announcement* for NUTX: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "OSCR": {
+   "t": "OSCR",
+   "group": "Emerging payor",
+   "newsName": "Oscar Health",
+   "quoteSymbol": "OSCR",
+   "sec": {
+    "name": "Oscar Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "OSCR"
+    ],
+    "sicDescription": "Hospital & Medical Service Plans"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 179,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Best Growth Stocks to Buy for December 16th",
+      "date": "Wed, 16 Dec 2026 09:50:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Best Growth Stocks to Buy for December 11th",
+      "date": "Fri, 11 Dec 2026 08:02:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain On Earnings",
+      "date": "Thu, 10 Dec 2026 07:13:50 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 350,
+    "isFeed": true,
+    "count": 32,
+    "items": [
+     {
+      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain On Earnings - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 07:13:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Oscar Health Inc - Ordinary Shares - Class A (OSCR) News, Articles, Events & Latest Updates - Stocktwits",
+      "date": "Mon, 14 Dec 2026 17:01:01 GMT",
+      "source": "Stocktwits"
+     },
+     {
+      "title": "Tracking Insurer Participation Changes in the ACA Marketplaces in 2027 - KFF",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "KFF"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 306,
+    "count": 5,
+    "items": [
+     {
+      "title": "Hy-Vee Health with Oscar Expands Across Iowa, Into Kansas City and Omaha for 2027 Open Enrollment",
+      "date": "Nov 18, 2026",
+      "source": ""
+     },
+     {
+      "title": "Oscar Highlights Tailored New Health Products in Florida for 2027 Open Enrollment",
+      "date": "Nov 17, 2026",
+      "source": ""
+     },
+     {
+      "title": "Oscar Highlights Tailored New Health Products in Texas for 2027 Open Enrollment",
+      "date": "Nov 17, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 283,
+    "text": "Earnings announcement* for OSCR: Feb 9, 2027 Oscar Health, Inc. Class A Common Stock is estimated to report earnings on 02/09/2027. The upcoming earnings date is derived from an algorithm based on a c"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CLOV": {
+   "t": "CLOV",
+   "group": "Emerging payor",
+   "newsName": "Clover Health",
+   "quoteSymbol": "CLOV",
+   "sec": {
+    "name": "CLOVER HEALTH INVESTMENTS, CORP. /DE",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "CLOV"
+    ],
+    "sicDescription": "Hospital & Medical Service Plans"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 272,
+    "isFeed": true,
+    "count": 18,
+    "items": [
+     {
+      "title": "UnitedHealth vs. Clover Health: Which Stock Offers Better Growth?",
+      "date": "Wed, 25 Nov 2026 16:12:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Clover Health Investments (CLOV) Returns To Profit, Is The Stock Still Trading At A Discount?",
+      "date": "Sun, 22 Nov 2026 19:06:12 +0000",
+      "source": ""
+     },
+     {
+      "title": "Clover Health (CLOV) Stock Looks Fairly Valued On Cash Flow",
+      "date": "Sun, 22 Nov 2026 17:06:58 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 257,
+    "isFeed": true,
+    "count": 6,
+    "items": [
+     {
+      "title": "Jay Wilson Appointed Chief Information Officer at Clover Health - https://hrtoday.in/",
+      "date": "Tue, 15 Dec 2026 05:31:48 GMT",
+      "source": "https://hrtoday.in/"
+     },
+     {
+      "title": "Oscar vs. Clover: Which Healthcare Stock Is the Better Buy? - Yahoo Finance",
+      "date": "Mon, 14 Dec 2026 16:07:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Best Medicare Advantage Plans In Georgia 2027 - Forbes",
+      "date": "Tue, 15 Dec 2026 18:28:00 GMT",
+      "source": "Forbes"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 330,
+    "count": 5,
+    "items": [
+     {
+      "title": "Clover Health Reports Third Quarter 2026 Results",
+      "date": "Nov 4, 2026",
+      "source": ""
+     },
+     {
+      "title": "Clover Health to Participate in Upcoming UBS Global Healthcare Conference",
+      "date": "Oct 26, 2026",
+      "source": ""
+     },
+     {
+      "title": "Clover Health Earns Top Honors in U.S. News & World Report's 2027 Medicare Advantage Ratings Across Three States",
+      "date": "Oct 19, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 171,
+    "text": "Earnings announcement* for CLOV: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ALHC": {
+   "t": "ALHC",
+   "group": "Emerging payor",
+   "newsName": "Alignment Healthcare",
+   "quoteSymbol": "ALHC",
+   "sec": {
+    "name": "Alignment Healthcare, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "ALHC"
+    ],
+    "sicDescription": "Hospital & Medical Service Plans"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 80,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Alignment Healthcare to Present at the 2027 J.P. Morgan Healthcare Conference",
+      "date": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Surprised By Alignment Healthcare's 69% Slide? What Investors Overlooked",
+      "date": "Fri, 11 Dec 2026 14:11:42 +0000",
+      "source": ""
+     },
+     {
+      "title": "Potential Rating Downgrade and Rising Costs Weigh on Alignment Healthcare (ALHC)",
+      "date": "Wed, 09 Dec 2026 15:50:26 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 192,
+    "isFeed": true,
+    "count": 13,
+    "items": [
+     {
+      "title": "Alignment Healthcare, Inc. (ALHC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 20:47:23 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Morgan Stanley initiates coverage of Alignment Healthcare at Equal-Weight, sets price target at $8 - TradingView",
+      "date": "Fri, 11 Dec 2026 18:02:31 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Alignment Healthcare stock initiated at Equal-weight by Morgan Stanley with $8 target - Investing.com",
+      "date": "Fri, 11 Dec 2026 06:44:53 GMT",
+      "source": "Investing.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 284,
+    "count": 5,
+    "items": [
+     {
+      "title": "Alignment Healthcare to Present at the 2027 J.P. Morgan Healthcare Conference",
+      "date": "Dec 16, 2026",
+      "source": ""
+     },
+     {
+      "title": "Alignment Health Named One of America’s Greatest Workplaces for Culture & Belonging for a Third Consecutive Year",
+      "date": "Dec 15, 2026",
+      "source": ""
+     },
+     {
+      "title": "John Kao Named One of Modern Healthcare’s 100 Most Influential People in Healthcare of 2026",
+      "date": "Dec 7, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 540,
+    "text": "Earnings announcement* for ALHC: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "EVH": {
+   "t": "EVH",
+   "group": "Emerging risk provider",
+   "newsName": "Evolent Health",
+   "quoteSymbol": "EVH",
+   "sec": {
+    "name": "Evolent Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "EVH"
+    ],
+    "sicDescription": "Services-Management Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 89,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Evolent Health’s (EVH) Explosive Q2 Surge and Contract Repricing Signal a Major Turnaround in Specialty Care Management",
+      "date": "Fri, 20 Nov 2026 17:30:05 +0000",
+      "source": ""
+     },
+     {
+      "title": "EVH Q3 2026 deep dive: ongoing AI investment and customer expansion shape outlook",
+      "date": "Mon, 09 Nov 2026 13:01:36 +0000",
+      "source": ""
+     },
+     {
+      "title": "What Evolent Health (EVH) Said on Its Q3 Earnings Call",
+      "date": "Sat, 07 Nov 2026 09:17:53 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 211,
+    "isFeed": true,
+    "count": 10,
+    "items": [
+     {
+      "title": "Ladder Health Appoints Dr. Chethan Sarabu as Chief Medical Officer, Adds Jim Wieland to Board - citybiz",
+      "date": "Tue, 15 Dec 2026 14:46:59 GMT",
+      "source": "citybiz"
+     },
+     {
+      "title": "How Did Evolent Health (NYSE:EVH) Lift Quarterly Revenue by More Than Half? - kalkine.com",
+      "date": "Fri, 11 Dec 2026 13:22:00 GMT",
+      "source": "kalkine.com"
+     },
+     {
+      "title": "HeartBeam, Inc. (BEAT) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "date": "Wed, 09 Dec 2026 22:43:24 GMT",
+      "source": "Yahoo! Finance Canada"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 250,
+    "count": 5,
+    "items": [
+     {
+      "title": "New oncology model from Humana, Evolent and American Oncology Network eliminates prior authorization burden",
+      "date": "Nov 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "Evolent Announces Third Quarter 2026 Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Evolent To Release Third Quarter 2026 Financial Results on Thursday, November 5, 2026",
+      "date": "Oct 9, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 353,
+    "text": "Earnings announcement* for EVH: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "AGL": {
+   "t": "AGL",
+   "group": "Emerging risk provider",
+   "newsName": "agilon health",
+   "quoteSymbol": "AGL",
+   "sec": {
+    "name": "agilon health, inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "AGL"
+    ],
+    "sicDescription": "Services-Misc Health & Allied Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 73,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Should You Buy, Hold or Sell AGL Stock Amid ACO Boom?",
+      "date": "Tue, 08 Dec 2026 16:41:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Here's How Agilon Health's ACO Success Supports Growth",
+      "date": "Fri, 04 Dec 2026 13:28:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "agilon health (AGL) Stock Looks About Right Given Its Sales Base",
+      "date": "Fri, 04 Dec 2026 07:16:26 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 224,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "agilon health, inc. (AGL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Mon, 14 Dec 2026 16:08:33 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Agilon Health Share News - Latest Updates, Live News & More - scanx.trade",
+      "date": "Wed, 16 Dec 2026 03:59:30 GMT",
+      "source": "scanx.trade"
+     },
+     {
+      "title": "Agilon Health Director Wulf Proposes Sale of 5,102 Shares | AGL SEC Filing - Form 144 - StockTitan",
+      "date": "Mon, 14 Dec 2026 18:46:48 GMT",
+      "source": "StockTitan"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 239,
+    "count": 5,
+    "items": [
+     {
+      "title": "agilon health to Participate in Upcoming Conference",
+      "date": "Nov 23, 2026",
+      "source": ""
+     },
+     {
+      "title": "agilon health to Host Virtual Investor Event “Driving Performance At Scale: The agilon Framework” on November 17, 2026",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "agilon health Reports Third Quarter 2026 Results",
+      "date": "Nov 4, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 58,
+    "text": "Earnings announcement* for AGL: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ASTH": {
+   "t": "ASTH",
+   "group": "Emerging risk provider",
+   "newsName": "Astrana Health",
+   "quoteSymbol": "ASTH",
+   "sec": {
+    "name": "Astrana Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "ASTH"
+    ],
+    "sicDescription": "Services-Management Consulting Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 81,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Is the Options Market Predicting a Spike in Astrana Health Stock?",
+      "date": "Tue, 15 Dec 2026 14:10:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Astrana Health (ASTH) Stock Looks Hard To Call On Earnings Power",
+      "date": "Sat, 05 Dec 2026 23:09:19 +0000",
+      "source": ""
+     },
+     {
+      "title": "Earnings Guidance Update Could Shape The Case For Astrana Health Stock",
+      "date": "Thu, 19 Nov 2026 02:11:31 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 212,
+    "isFeed": true,
+    "count": 5,
+    "items": [
+     {
+      "title": "Is the Options Market Predicting a Spike in Astrana Health Stock? - Yahoo Finance",
+      "date": "Tue, 15 Dec 2026 14:10:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Robert H. Tuttle Joins the PPIC Board - Public Policy Institute of California",
+      "date": "Thu, 10 Dec 2026 19:38:12 GMT",
+      "source": "Public Policy Institute of California"
+     },
+     {
+      "title": "Falcon Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "source": "SOCRadar"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 267,
+    "count": 5,
+    "items": [
+     {
+      "title": "Foothill Regional Medical Center Recognized Among Healthgrades' 2027 America's 100 Best Hospitals for Orthopedic Surgery and Joint Replaceme",
+      "date": "Nov 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "Astrana Health, Inc. Reports Third Quarter 2026 Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Verda Healthcare, Inc. and AstranaCare Partners Form a Multi-State Partnership",
+      "date": "Oct 10, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 81,
+    "text": "Earnings announcement* for ASTH: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "PRVA": {
+   "t": "PRVA",
+   "group": "Emerging risk provider",
+   "newsName": "Privia Health",
+   "quoteSymbol": "PRVA",
+   "sec": {
+    "name": "Privia Health Group, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "PRVA"
+    ],
+    "sicDescription": "Services-Health Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 74,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Privia Health (PRVA) is an Incredible Growth Stock: 3 Reasons Why",
+      "date": "Wed, 16 Dec 2026 16:45:02 +0000",
+      "source": ""
+     },
+     {
+      "title": "Privia Health (PRVA) Now Trades Above Golden Cross: Time to Buy?",
+      "date": "Mon, 07 Dec 2026 13:55:01 +0000",
+      "source": ""
+     },
+     {
+      "title": "Privia Health Announces $150 Million Share Repurchase Program",
+      "date": "Mon, 07 Dec 2026 13:30:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 222,
+    "isFeed": true,
+    "count": 14,
+    "items": [
+     {
+      "title": "Privia Health (PRVA) is an Incredible Growth Stock: 3 Reasons Why - Nasdaq",
+      "date": "Wed, 16 Dec 2026 16:45:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "Privia Health (NASDAQ:PRVA) Combines High Growth Momentum With a Breakout Setup - ChartMill",
+      "date": "Wed, 16 Dec 2026 12:20:49 GMT",
+      "source": "ChartMill"
+     },
+     {
+      "title": "Privia Health Group, Inc. (PRVA) Stock Forecasts - Yahoo Finance",
+      "date": "Wed, 16 Dec 2026 19:47:00 GMT",
+      "source": "Yahoo Finance"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 305,
+    "count": 5,
+    "items": [
+     {
+      "title": "Privia Health Announces $150 Million Share Repurchase Program",
+      "date": "Dec 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "Privia Health Reports Strong Results in the 2025 Performance Year of the Medicare Shared Savings Program",
+      "date": "Nov 18, 2026",
+      "source": ""
+     },
+     {
+      "title": "Privia Health Reports Strong Third Quarter and Year-to-Date 2026 Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 197,
+    "text": "Earnings announcement* for PRVA: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "INNV": {
+   "t": "INNV",
+   "group": "Emerging risk provider",
+   "newsName": "InnovAge",
+   "quoteSymbol": "INNV",
+   "sec": {
+    "name": "InnovAge Holding Corp.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "0630",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "INNV"
+    ],
+    "sicDescription": "Services-Health Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 74,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "InnovAge stock rises after $25M share repurchase program approval",
+      "date": "Wed, 09 Dec 2026 14:28:06 +0000",
+      "source": ""
+     },
+     {
+      "title": "InnovAge Holding Corp. Announces $25 Million Share Repurchase Program",
+      "date": "Wed, 09 Dec 2026 13:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "InnovAge Holding (INNV) Stock Could Be A Bargain On Sales",
+      "date": "Sun, 06 Dec 2026 00:16:44 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 231,
+    "isFeed": true,
+    "count": 10,
+    "items": [
+     {
+      "title": "Aging in place with comprehensive care: How InnovAge supports mental health at home - 6abc Philadelphia",
+      "date": "Tue, 15 Dec 2026 12:05:55 GMT",
+      "source": "6abc Philadelphia"
+     },
+     {
+      "title": "Importance of Oral Care at InnovAge PACE - FOX21 News Colorado",
+      "date": "Thu, 10 Dec 2026 17:46:39 GMT",
+      "source": "FOX21 News Colorado"
+     },
+     {
+      "title": "UBS initiates coverage of InnovAge Holding at Neutral, sets price target at $10.50 - TradingView",
+      "date": "Mon, 14 Dec 2026 14:47:29 GMT",
+      "source": "TradingView"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 260,
+    "count": 5,
+    "items": [
+     {
+      "title": "InnovAge Holding Corp. Announces $25 Million Share Repurchase Program",
+      "date": "Dec 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "InnovAge Holding Corp. Resolves Civil Matter with U.S. Department of Justice & Participating States",
+      "date": "Nov 18, 2026",
+      "source": ""
+     },
+     {
+      "title": "InnovAge Announces Financial Results for the Fiscal First Quarter Ended September 30, 2026",
+      "date": "Nov 3, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 97,
+    "text": "Earnings announcement* for INNV: Feb 2, 2027 InnovAge Holding Corp. Common Stock is estimated to report earnings on 02/02/2027. The upcoming earnings date is derived from an algorithm based on a compa"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "STLN": {
+   "t": "STLN",
+   "group": "Emerging risk provider",
+   "newsName": "Starling Oncology",
+   "quoteSymbol": "STLN",
+   "sec": {
+    "name": "Starling Oncology, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq",
+     "OTC",
+     "Nasdaq"
+    ],
+    "tickers": [
+     "STLN",
+     "DFPH",
+     "STLNW"
+    ],
+    "sicDescription": "Services-Offices & Clinics of  Doctors of  Medicine"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 70,
+    "isFeed": true,
+    "count": 16,
+    "items": [
+     {
+      "title": "Starling Oncology stock rises on Nexus platform adherence data",
+      "date": "Thu, 10 Dec 2026 22:38:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Oncology Institute Q3 Earnings Call Highlights",
+      "date": "Fri, 06 Nov 2026 14:14:32 +0000",
+      "source": ""
+     },
+     {
+      "title": "Starling Oncology, Inc. (STLN) Reports Q3 Loss, Beats Revenue Estimates",
+      "date": "Thu, 05 Nov 2026 21:45:07 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 180,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "Starling Oncology™ Shares 2026 Data on Efficacy of Value-Based Model and Starling Nexus™ Utilization Management Platform - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 21:05:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Starling Oncology stock rises on Nexus platform adherence data - Investing.com",
+      "date": "Thu, 10 Dec 2026 22:14:44 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "Starling Oncology, Inc. (STLN) Expects Capitation Revenue Growth Over 100% in 2027 - TradingView",
+      "date": "Thu, 10 Dec 2026 21:05:00 GMT",
+      "source": "TradingView"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 228,
+    "count": 5,
+    "items": [
+     {
+      "title": "Starling Oncology™ Shares 2026 Data on Efficacy of Value-Based Model and Starling Nexus™ Utilization Management Platform",
+      "date": "Dec 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "Starling Oncology Reports Third Quarter 2026 Financial Results and Updates Full-Year 2026 Guidance",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Starling Oncology Announces Third Quarter 2026 Earnings Release Date and Conference Call",
+      "date": "Oct 26, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 154,
+    "text": "Earnings announcement* for STLN: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "GRDN": {
+   "t": "GRDN",
+   "group": "Drug retail & pharmacy services",
+   "newsName": "Guardian Pharmacy Services",
+   "quoteSymbol": "GRDN",
+   "sec": {
+    "name": "Guardian Pharmacy Services, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "GRDN"
+    ],
+    "sicDescription": "Retail-Drug Stores and Proprietary Stores"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 94,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Guardian Pharmacy Services, Inc. (GRDN) Hits Fresh High: Is There Still Room to Run?",
+      "date": "Mon, 07 Dec 2026 13:15:05 +0000",
+      "source": ""
+     },
+     {
+      "title": "Looking for Stocks with Great 52-Week Returns? Skip AI and Try This Pharmacy Winner Instead.",
+      "date": "Fri, 04 Dec 2026 18:50:03 +0000",
+      "source": ""
+     },
+     {
+      "title": "Guardian Pharmacy Services Opens Long-Term Care Pharmacies in Huntsville, Alabama, and Houston, Texas",
+      "date": "Thu, 03 Dec 2026 21:30:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 197,
+    "isFeed": true,
+    "count": 7,
+    "items": [
+     {
+      "title": "Guardian Pharmacy Services executive sells $921,388 in stock - Investing.com",
+      "date": "Fri, 11 Dec 2026 09:41:36 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "Guardian Pharmacy Services (GRDN) Insider Robert Weir Sells 18,758 Shares - GuruFocus",
+      "date": "Sat, 12 Dec 2026 02:50:48 GMT",
+      "source": "GuruFocus"
+     },
+     {
+      "title": "Guardian Pharmacy Services, Inc (GRDN) Stock Forecasts - Yahoo! Finance Canada",
+      "date": "Wed, 16 Dec 2026 19:32:23 GMT",
+      "source": "Yahoo! Finance Canada"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 222,
+    "count": 5,
+    "items": [
+     {
+      "title": "Guardian Pharmacy Services Opens Long-Term Care Pharmacies in Huntsville, Alabama, and Houston, Texas",
+      "date": "Dec 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "SharkNinja Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+      "date": "Nov 23, 2026",
+      "source": ""
+     },
+     {
+      "title": "Guardian Pharmacy Services, Inc. to Participate in Upcoming Citi Annual Global Healthcare Conference",
+      "date": "Nov 16, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 96,
+    "text": "Earnings announcement* for GRDN: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "BTSG": {
+   "t": "BTSG",
+   "group": "Drug retail & pharmacy services",
+   "newsName": "BrightSpring Health",
+   "quoteSymbol": "BTSG",
+   "sec": {
+    "name": "BrightSpring Health Services, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq",
+     "Nasdaq"
+    ],
+    "tickers": [
+     "BTSG",
+     "BTSGU"
+    ],
+    "sicDescription": "Services-Home Health Care Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 69,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Will IRA Drug Pricing Pressures Continue to Challenge BTSG's Pharmacy?",
+      "date": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "BLCO vs. BTSG: Which Stock Should Value Investors Buy Now?",
+      "date": "Tue, 15 Dec 2026 15:40:04 +0000",
+      "source": ""
+     },
+     {
+      "title": "Billionaire Henry Kravis’ KKR Reported a $5 Billion 13F Portfolio, Down 11.8%, With BrightSpring Health and Henry Schein on Top",
+      "date": "Mon, 14 Dec 2026 15:31:54 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 227,
+    "isFeed": true,
+    "count": 15,
+    "items": [
+     {
+      "title": "Keybanc maintains BrightSpring Health at Overweight, raises price target to $85 from $80 - TradingView",
+      "date": "Mon, 14 Dec 2026 12:58:54 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Billionaire Henry Kravis’ KKR Reported a $5 Billion 13F Portfolio, Down 11.8%, With BrightSpring Health and Henry Schein on Top - Yahoo Fina",
+      "date": "Mon, 14 Dec 2026 15:31:54 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "BrightSpring Health Services, Inc.(NasdaqGS: BTSG) dropped from Russell 2000 Index - marketscreener.com",
+      "date": "Mon, 14 Dec 2026 07:02:32 GMT",
+      "source": "marketscreener.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 158,
+    "count": 5,
+    "items": [
+     {
+      "title": "BrightSpring Health Services, Inc. Reports Third Quarter 2026 Financial Results and Increases Full Year 2026 Guidance",
+      "date": "Oct 30, 2026",
+      "source": ""
+     },
+     {
+      "title": "BrightSpring Health Services, Inc. to Announce Third Quarter 2026 Financial Results on October 30, 2026",
+      "date": "Oct 1, 2026",
+      "source": ""
+     },
+     {
+      "title": "BrightSpring Health Services, Inc. Reports Second Quarter 2026 Financial Results and Increases Full Year 2026 Guidance",
+      "date": "Jul 31, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 306,
+    "text": "Earnings announcement* for BTSG: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CYRX": {
+   "t": "CYRX",
+   "group": "Distributors",
+   "newsName": "Cryoport",
+   "quoteSymbol": "CYRX",
+   "sec": {
+    "name": "Cryoport, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "CYRX"
+    ],
+    "sicDescription": "Pharmaceutical Preparations"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 95,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Biostorage Market Forecast to Grow from $5.08 Billion (2026) to $7.76 Billion by 2032, Profiling Thermo Fisher Scientific, Azenta, Cryoport ",
+      "date": "Tue, 15 Dec 2026 14:03:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Cryoport Announces Chief Financial Officer Transition Plans",
+      "date": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Cryoport (CYRX), Why Is The Market Taking A Closer Look?",
+      "date": "Sat, 05 Dec 2026 19:07:56 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 185,
+    "isFeed": true,
+    "count": 11,
+    "items": [
+     {
+      "title": "Cryoport, Inc. (CYRX) stock price, news, quote and history - Yahoo Finance Singapore",
+      "date": "Tue, 15 Dec 2026 14:30:49 GMT",
+      "source": "Yahoo Finance Singapore"
+     },
+     {
+      "title": "CryoPort, Inc. Common Stock (CYRX) Stock Price and Data - Business Insider",
+      "date": "Fri, 11 Dec 2026 21:15:01 GMT",
+      "source": "Business Insider"
+     },
+     {
+      "title": "Weekly Recap: CryoPort names Schmidt CFO and reaffirms 2026 revenue guidance - TradingView",
+      "date": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "source": "TradingView"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 121,
+    "count": 5,
+    "items": [
+     {
+      "title": "Cryoport Announces Chief Financial Officer Transition Plans",
+      "date": "Dec 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "Cryoport Reports Third Quarter 2026 Financial Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Cryoport to Report Third Quarter 2026 Financial Results on November 5, 2026",
+      "date": "Oct 22, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 181,
+    "text": "Earnings announcement* for CYRX: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "MDLN": {
+   "t": "MDLN",
+   "group": "Distributors",
+   "newsName": "Medline",
+   "quoteSymbol": "MDLN",
+   "sec": {
+    "name": "Medline Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "MDLN"
+    ],
+    "sicDescription": "Surgical & Medical Instruments & Apparatus"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 151,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Medline's Mpower™ demonstrates measurable impact across healthcare supply chains",
+      "date": "Wed, 16 Dec 2026 19:14:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Billionaire Stephen Schwarzman’s Blackstone Reported a $34.7 Billion 13F Portfolio, Led by Cheniere Energy Partners, Medline and Jersey Mike",
+      "date": "Sun, 13 Dec 2026 21:04:53 +0000",
+      "source": ""
+     },
+     {
+      "title": "Billionaire David Rubenstein’s Carlyle Group Reported an $8.4 Billion 13F Portfolio, Down 16% From the Prior Quarter, and Medline Is Its Big",
+      "date": "Sun, 13 Dec 2026 18:27:29 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 365,
+    "isFeed": true,
+    "count": 70,
+    "items": [
+     {
+      "title": "Medline (MDLN) Stock May Be 18% Undervalued After FDA Quality Claims - Yahoo Finance",
+      "date": "Sat, 12 Dec 2026 12:09:36 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Tracy residents suing after massive warehouse fire: \"Hey Medline, you did us wrong\" - CBS News",
+      "date": "Sat, 12 Dec 2026 01:42:00 GMT",
+      "source": "CBS News"
+     },
+     {
+      "title": "MDLN Class Action Notice: Medline Investors are Notified of the Pending Securities Fraud Class Action to Recover Losses after 13% Stock Drop",
+      "date": "Tue, 15 Dec 2026 11:06:00 GMT",
+      "source": "Morningstar"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 208,
+    "count": 5,
+    "items": [
+     {
+      "title": "Medline highlights 2026 cooperative purchasing agreements with OMNIA Partners, Sourcewell and CoreTrust",
+      "date": "Dec 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "Medline CEO Jim Boyle named to Modern Healthcare's 100 Most Influential People in Healthcare for third consecutive year",
+      "date": "Dec 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "Medline and Swisslog announce two additional AutoStore installations",
+      "date": "Dec 2, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 77,
+    "text": "Earnings announcement* for MDLN: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "AHCO": {
+   "t": "AHCO",
+   "group": "Distributors",
+   "newsName": "AdaptHealth",
+   "quoteSymbol": "AHCO",
+   "sec": {
+    "name": "AdaptHealth Corp.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "AHCO"
+    ],
+    "sicDescription": "Services-Home Health Care Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 75,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "AdaptHealth (AHCO) Stock Looks Undervalued As Full Year Guidance Rises",
+      "date": "Sat, 28 Nov 2026 02:08:53 +0000",
+      "source": ""
+     },
+     {
+      "title": "AdaptHealth: 3 Key Takeaways for Long-Term Investors",
+      "date": "Wed, 25 Nov 2026 16:30:24 +0000",
+      "source": ""
+     },
+     {
+      "title": "Has AdaptHealth (AHCO) Fallen Far Enough To Look Like A Bargain?",
+      "date": "Fri, 13 Nov 2026 08:12:58 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 239,
+    "isFeed": true,
+    "count": 4,
+    "items": [
+     {
+      "title": "Adapthealth Stock Price Forecast. Should You Buy AHCO? - StockInvest.us",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "StockInvest.us"
+     },
+     {
+      "title": "Top AdaptHealth (AHCO) Competitors 2026 - MarketBeat",
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "source": "MarketBeat"
+     },
+     {
+      "title": "Form 144 ADAPTHEALTH CORP. For: 12 November By Investing.com - Investing.com India",
+      "date": "Fri, 11 Dec 2026 20:36:18 GMT",
+      "source": "Investing.com India"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 240,
+    "count": 5,
+    "items": [
+     {
+      "title": "AdaptHealth Corp. to Participate in Upcoming Investor Conference",
+      "date": "Nov 4, 2026",
+      "source": ""
+     },
+     {
+      "title": "AdaptHealth Corp. Announces Third Quarter 2026 Results",
+      "date": "Nov 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "AdaptHealth Corp. Announces Third Quarter 2026 Earnings Release Date and Conference Call",
+      "date": "Oct 21, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 103,
+    "text": "Earnings announcement* for AHCO: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ACHC": {
+   "t": "ACHC",
+   "group": "Health/behavioral services",
+   "newsName": "Acadia Healthcare",
+   "quoteSymbol": "ACHC",
+   "sec": {
+    "name": "Acadia Healthcare Company, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "ACHC"
+    ],
+    "sicDescription": "Services-Specialty Outpatient Facilities, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 94,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Zacks Industry Outlook Highlights Tenet Healthcare, Encompass Health and Acadia Healthcare",
+      "date": "Mon, 14 Dec 2026 10:23:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Acadia Healthcare (ACHC) Stock May Trade At A Discount On Sales",
+      "date": "Sun, 13 Dec 2026 03:11:18 +0000",
+      "source": ""
+     },
+     {
+      "title": "Earnings Beat Could Be A Game Changer For Acadia Healthcare Company (ACHC)",
+      "date": "Sun, 06 Dec 2026 01:08:09 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 219,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "Zacks Industry Outlook Highlights Tenet Healthcare, Encompass Health and Acadia Healthcare - Yahoo Finance",
+      "date": "Mon, 14 Dec 2026 10:23:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Zacks Industry Outlook Highlights Tenet Healthcare, Encompass Health and Acadia Healthcare - Zacks Investment Research",
+      "date": "Mon, 14 Dec 2026 11:07:47 GMT",
+      "source": "Zacks Investment Research"
+     },
+     {
+      "title": "Halper Sadeh probes Acadia Healthcare officers for fiduciary breaches - scanx.trade",
+      "date": "Thu, 10 Dec 2026 03:24:39 GMT",
+      "source": "scanx.trade"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 271,
+    "count": 5,
+    "items": [
+     {
+      "title": "Acadia Healthcare Announces Third Quarter 2026 Results and Raises Full Year 2026 Financial Guidance",
+      "date": "Nov 4, 2026",
+      "source": ""
+     },
+     {
+      "title": "Acadia Healthcare to Participate in November Investor Conferences",
+      "date": "Nov 2, 2026",
+      "source": ""
+     },
+     {
+      "title": "Acadia Healthcare Announces Date for Third Quarter 2026 Earnings Release",
+      "date": "Oct 13, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 101,
+    "text": "Earnings announcement* for ACHC: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "LFST": {
+   "t": "LFST",
+   "group": "Health/behavioral services",
+   "newsName": "LifeStance Health",
+   "quoteSymbol": "LFST",
+   "sec": {
+    "name": "LifeStance Health Group, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "LFST"
+    ],
+    "sicDescription": "Services-Health Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 72,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "BTIG’s Top Health-Tech Picks for 2027",
+      "date": "Wed, 09 Dec 2026 16:26:20 +0000",
+      "source": ""
+     },
+     {
+      "title": "LifeStance Health Group (LFST) Stock Could Be Modestly Undervalued On Cash Flow",
+      "date": "Fri, 04 Dec 2026 11:15:44 +0000",
+      "source": ""
+     },
+     {
+      "title": "LifeStance Stock In Focus After Vendor Data Breach And Class Action Probe",
+      "date": "Fri, 04 Dec 2026 05:20:50 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 271,
+    "isFeed": true,
+    "count": 11,
+    "items": [
+     {
+      "title": "LifeStance Health: A Great Turnaround At A Not So Great Price - Seeking Alpha",
+      "date": "Wed, 16 Dec 2026 10:07:10 GMT",
+      "source": "Seeking Alpha"
+     },
+     {
+      "title": "Bronstein, Gewirtz & Grossman, LLC Encourages LifeStance Health G - The National Law Review",
+      "date": "Tue, 15 Dec 2026 15:31:04 GMT",
+      "source": "The National Law Review"
+     },
+     {
+      "title": "Morgan Stanley Maintains LifeStance Health(LFST.US) With Buy Rating, Maintains Target Price $17 - Moomoo",
+      "date": "Fri, 11 Dec 2026 21:47:52 GMT",
+      "source": "Moomoo"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 349,
+    "count": 5,
+    "items": [
+     {
+      "title": "LifeStance Health Group Statement on Cybersecurity Incident",
+      "date": "Dec 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "LifeStance Health Group Announces Pricing of Secondary Public Offering",
+      "date": "Nov 30, 2026",
+      "source": ""
+     },
+     {
+      "title": "LifeStance Health Group Announces Launch of Secondary Public Offering",
+      "date": "Nov 30, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 103,
+    "text": "Earnings announcement* for LFST: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "DVA": {
+   "t": "DVA",
+   "group": "Dialysis",
+   "newsName": "DaVita",
+   "quoteSymbol": "DVA",
+   "sec": {
+    "name": "DAVITA INC.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "DVA"
+    ],
+    "sicDescription": "Services-Misc Health & Allied Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 76,
+    "isFeed": true,
+    "count": 18,
+    "items": [
+     {
+      "title": "Outpatient Clinics Market Forecast to Grow from $41.2 Billion (2025) to $50.9 Billion by 2032, Profiling HCA Healthcare, Kaiser Permanente, ",
+      "date": "Tue, 15 Dec 2026 20:27:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "If You Invested $10,000 Alongside Warren Buffett in DaVita 15 Years Ago, You’d Have This Much Today",
+      "date": "Fri, 11 Dec 2026 20:18:40 +0000",
+      "source": ""
+     },
+     {
+      "title": "The Case for One Medical Record per Patient",
+      "date": "Mon, 07 Dec 2026 22:17:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 234,
+    "isFeed": true,
+    "count": 16,
+    "items": [
+     {
+      "title": "Fueling the Future of Nursing: Investing in Education | Newsroom | DaVita - DaVita Kidney Care",
+      "date": "Mon, 14 Dec 2026 18:26:14 GMT",
+      "source": "DaVita Kidney Care"
+     },
+     {
+      "title": "Here's Why DaVita HealthCare (DVA) Fell More Than Broader Market - Yahoo Finance",
+      "date": "Tue, 15 Dec 2026 22:00:04 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "DVA: DaVita Inc Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+      "date": "Mon, 14 Dec 2026 17:39:22 GMT",
+      "source": "Stocktwits"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 256,
+    "count": 5,
+    "items": [
+     {
+      "title": "DaVita Expands Availability of Advanced Dialysis Therapy to Every U.S. Center",
+      "date": "Nov 17, 2026",
+      "source": ""
+     },
+     {
+      "title": "DaVita Inc. to Participate in Upcoming Investor Conferences",
+      "date": "Nov 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "DaVita Inc. 3rd Quarter 2026 Results",
+      "date": "Oct 29, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 77,
+    "text": "Earnings announcement* for DVA: Feb 1, 2027 DaVita Inc. Common Stock is estimated to report earnings on 02/01/2027. The upcoming earnings date is derived from an algorithm based on a company's histori"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "FME": {
+   "t": "FME",
+   "group": "Dialysis",
+   "newsName": "Fresenius Medical Care",
+   "quoteSymbol": "FMS",
+   "sec": {
+    "name": "Fresenius Medical Care AG",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "",
+    "exchanges": [
+     "NYSE",
+     "OTC"
+    ],
+    "tickers": [
+     "FMS",
+     "FMCQF"
+    ],
+    "sicDescription": "Services-Misc Health & Allied Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 82,
+    "isFeed": true,
+    "count": 16,
+    "items": [
+     {
+      "title": "3 Key Earnings Takeaways for Investors in Fresenius Medical Care",
+      "date": "Tue, 15 Dec 2026 03:35:11 +0000",
+      "source": ""
+     },
+     {
+      "title": "Fresenius Medical Care exceeds € 1 billion in share buybacks in 2026",
+      "date": "Mon, 07 Dec 2026 14:10:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Fresenius Medical Care (XTRA:FME) Stock May Be Below Fair Value On Earnings",
+      "date": "Sat, 05 Dec 2026 00:16:44 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 232,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Fresenius Medical Care Rejects Short-Seller Allegations - Bloomberg",
+      "date": "Fri, 11 Dec 2026 19:07:27 GMT",
+      "source": "Bloomberg"
+     },
+     {
+      "title": "3 Key Earnings Takeaways for Investors in Fresenius Medical Care - The Motley Fool",
+      "date": "Tue, 15 Dec 2026 03:15:00 GMT",
+      "source": "The Motley Fool"
+     },
+     {
+      "title": "Fresenius Medical Care rejects short seller allegations - TradingView",
+      "date": "Fri, 11 Dec 2026 17:12:45 GMT",
+      "source": "TradingView"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 641,
+    "count": 5,
+    "items": [
+     {
+      "title": "Fresenius Medical Care exceeds € 1 billion in share buybacks in 2026",
+      "date": "Dec 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "/R E P E A T -- Isar Aerospace starts build-out of its launch site at Spaceport Nova Scotia, advancing Canada's sovereign access to space/",
+      "date": "Nov 23, 2026",
+      "source": ""
+     },
+     {
+      "title": "Isar Aerospace starts build-out of its launch site at Spaceport Nova Scotia, advancing Canada's sovereign access to space",
+      "date": "Nov 21, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 67,
+    "text": "Earnings announcement* for FMS: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "AMN": {
+   "t": "AMN",
+   "group": "Physician/facility management/staffing",
+   "newsName": "AMN Healthcare",
+   "quoteSymbol": "AMN",
+   "sec": {
+    "name": "AMN HEALTHCARE SERVICES INC",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "AMN"
+    ],
+    "sicDescription": "Services-Help Supply Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 72,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Dassault Aviation: Total number of shares and voting rights - 30 11 26",
+      "date": "Tue, 08 Dec 2026 14:34:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Dassault hits highest since April on J.P. Morgan’s India Rafale deal optimism",
+      "date": "Tue, 08 Dec 2026 10:16:11 +0000",
+      "source": ""
+     },
+     {
+      "title": "Dassault Aviation (ENXTPA:AM) Stock Looks Fully Priced For Its Cash Flow Outlook",
+      "date": "Thu, 03 Dec 2026 13:15:16 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 249,
+    "isFeed": true,
+    "count": 7,
+    "items": [
+     {
+      "title": "Amn Healthcare Services Stock Price Forecast. Should You Buy AMN? - StockInvest.us",
+      "date": "Fri, 11 Dec 2026 22:52:38 GMT",
+      "source": "StockInvest.us"
+     },
+     {
+      "title": "Citizens raises AMN Healthcare price target to $51 on outperform rating - scanx.trade",
+      "date": "Tue, 15 Dec 2026 00:26:32 GMT",
+      "source": "scanx.trade"
+     },
+     {
+      "title": "Form 4 AMN Healthcare Services Inc: Brian M. Scott (CFO/COO) For: 15 December - Investing.com Nigeria",
+      "date": "Wed, 16 Dec 2026 07:01:36 GMT",
+      "source": "Investing.com Nigeria"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 160,
+    "count": 5,
+    "items": [
+     {
+      "title": "AMN HEALTHCARE ANNOUNCES THIRD QUARTER 2026 RESULTS",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "AMN Healthcare to Hold Third Quarter 2026 Earnings Conference Call on Thursday, November 5, 2026",
+      "date": "Oct 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "AMN Healthcare Research Links Hospital Digital Investment to Better Patient Experience",
+      "date": "Oct 6, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 50,
+    "text": "Earnings announcement* for AMN: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "USPH": {
+   "t": "USPH",
+   "group": "Physician/facility management/staffing",
+   "newsName": "U.S. Physical Therapy",
+   "quoteSymbol": "USPH",
+   "sec": {
+    "name": "U S PHYSICAL THERAPY INC /NV",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "USPH"
+    ],
+    "sicDescription": "Services-Health Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 81,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "ADUS vs. USPH: Which Stock Should Value Investors Buy Now?",
+      "date": "Mon, 07 Dec 2026 15:40:02 +0000",
+      "source": ""
+     },
+     {
+      "title": "U.S. Physical Therapy (USPH) Stock Still Looks Cheap Following Its 29% Run",
+      "date": "Fri, 04 Dec 2026 03:17:44 +0000",
+      "source": ""
+     },
+     {
+      "title": "U.S. Physical Therapy’s (USPH) Rally Driven by Record Q2 Results and Hospital Alliances",
+      "date": "Wed, 25 Nov 2026 16:46:34 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 427,
+    "isFeed": true,
+    "count": 13,
+    "items": [
+     {
+      "title": "U.S. Physical Therapy, Inc. (USPH) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 19:46:17 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Us Physical Therapy Stock Price Forecast. Should You Buy USPH? - StockInvest.us",
+      "date": "Fri, 11 Dec 2026 22:51:35 GMT",
+      "source": "StockInvest.us"
+     },
+     {
+      "title": "Can Acquisitions and Margin Expansion Unlock U.S. Physical Therapy’s (USPH) Further Earnings Growth? - Yahoo Finance",
+      "date": "Mon, 14 Dec 2026 15:44:46 GMT",
+      "source": "Yahoo Finance"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 265,
+    "count": 5,
+    "items": [
+     {
+      "title": "U.S. Physical Therapy Presented at the 18th Annual Southwest IDEAS Conference",
+      "date": "Nov 19, 2026",
+      "source": ""
+     },
+     {
+      "title": "USPH Reports Third Quarter 2026 Results, Record High Visits and Revenue Per Visit",
+      "date": "Nov 4, 2026",
+      "source": ""
+     },
+     {
+      "title": "U.S. Physical Therapy, Inc. Schedules Third Quarter 2026 Earnings Release and Conference Call Dates",
+      "date": "Oct 21, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 188,
+    "text": "Earnings announcement* for USPH: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "LMRI": {
+   "t": "LMRI",
+   "group": "Physician/facility management/staffing",
+   "newsName": "Lumexa Imaging",
+   "quoteSymbol": "LMRI",
+   "sec": {
+    "name": "Lumexa Imaging Holdings, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "LMRI"
+    ],
+    "sicDescription": "Services-Medical Laboratories"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 71,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Lumexa Imaging Announces New Joint Venture with University of Florida Health to Expand Outpatient Imaging in Florida",
+      "date": "Tue, 08 Dec 2026 14:05:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Wall Street Analysts Predict a 25.45% Upside in Lumexa (LMRI): Here's What You Should Know",
+      "date": "Mon, 07 Dec 2026 13:55:01 +0000",
+      "source": ""
+     },
+     {
+      "title": "Lumexa Imaging Appoints Dr. Ayis Pyrros as New Chief Clinical Artificial Intelligence Officer",
+      "date": "Mon, 23 Nov 2026 12:00:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 196,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Lumexa Imaging Holdings, Inc. Announces Resignation of Matthew Lungren as Director and Board Committee Member, Effective December 31, 2026 -",
+      "date": "Mon, 14 Dec 2026 21:05:00 GMT",
+      "source": "www.marketscreener.com"
+     },
+     {
+      "title": "What Explains Lumexa Imaging (NASDAQ:LMRI) Easing Today After Its Florida Joint Venture? - Kalkine",
+      "date": "Tue, 15 Dec 2026 17:19:00 GMT",
+      "source": "Kalkine"
+     },
+     {
+      "title": "Lumexa Imaging Director Matthew Lungren to Resign - TipRanks",
+      "date": "Mon, 14 Dec 2026 23:54:48 GMT",
+      "source": "TipRanks"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 234,
+    "count": 5,
+    "items": [
+     {
+      "title": "Lumexa Imaging Announces New Joint Venture with University of Florida Health to Expand Outpatient Imaging in Florida",
+      "date": "Dec 8, 2026",
+      "source": ""
+     },
+     {
+      "title": "Lumexa Imaging Appoints Dr. Ayis Pyrros as New Chief Clinical Artificial Intelligence Officer",
+      "date": "Nov 23, 2026",
+      "source": ""
+     },
+     {
+      "title": "Lumexa Imaging Opens Three New Imaging Centers in November",
+      "date": "Nov 16, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 478,
+    "text": "Earnings announcement* for LMRI: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CON": {
+   "t": "CON",
+   "group": "Physician/facility management/staffing",
+   "newsName": "Concentra",
+   "quoteSymbol": "CON",
+   "sec": {
+    "name": "Concentra Group Holdings Parent, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "CON"
+    ],
+    "sicDescription": "Services-Specialty Outpatient Facilities, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 68,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Concentra Expands in Idaho with Meridian Medical Center",
+      "date": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Concentra Group Holdings Parent, Inc. (CON) Hits Fresh High: Is There Still Room to Run?",
+      "date": "Mon, 07 Dec 2026 13:15:05 +0000",
+      "source": ""
+     },
+     {
+      "title": "CON or MEDP: Which Is the Better Value Stock Right Now?",
+      "date": "Fri, 04 Dec 2026 15:40:03 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 234,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Concentra opens expanded New Castle medical center - Delaware Business Times",
+      "date": "Fri, 11 Dec 2026 20:09:18 GMT",
+      "source": "Delaware Business Times"
+     },
+     {
+      "title": "JP Morgan maintains Concentra Group Holdings at Overweight, raises price target to $53 from $43 - TradingView",
+      "date": "Mon, 14 Dec 2026 18:16:25 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Concentra I (LQ6Z.MU) Seasonal returns chart - Yahoo Finance Australia",
+      "date": "Fri, 11 Dec 2026 07:01:17 GMT",
+      "source": "Yahoo Finance Australia"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 149,
+    "count": 5,
+    "items": [
+     {
+      "title": "Concentra Expands in Idaho with Meridian Medical Center",
+      "date": "Dec 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "Concentra Announces Results For Its Third Quarter Ended September 30, 2026 and Raises FY 2026 Guidance",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Concentra to Announce Third Quarter 2026 Results on Thursday, November 5, 2026",
+      "date": "Oct 8, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 66,
+    "text": "Earnings announcement* for CON: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "RDNT": {
+   "t": "RDNT",
+   "group": "Physician/facility management/staffing",
+   "newsName": "RadNet",
+   "quoteSymbol": "RDNT",
+   "sec": {
+    "name": "RadNet, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "RDNT"
+    ],
+    "sicDescription": "Services-Medical Laboratories"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 79,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "RadNet (RDNT) Stock Could Trade Below Fair Value Despite Its 119% Run",
+      "date": "Wed, 16 Dec 2026 00:19:09 +0000",
+      "source": ""
+     },
+     {
+      "title": "RadNet (RDNT) Down 9.9% Since Last Earnings Report: Can It Rebound?",
+      "date": "Tue, 08 Dec 2026 15:30:02 +0000",
+      "source": ""
+     },
+     {
+      "title": "Here's Why You Should Add RadNet Stock to Your Portfolio Now",
+      "date": "Thu, 03 Dec 2026 11:52:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 290,
+    "isFeed": true,
+    "count": 35,
+    "items": [
+     {
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents - SecurityWeek",
+      "date": "Mon, 14 Dec 2026 14:20:20 GMT",
+      "source": "SecurityWeek"
+     },
+     {
+      "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions - The Record from Recorded Future News",
+      "date": "Tue, 15 Dec 2026 16:20:37 GMT",
+      "source": "The Record from Recorded Future News"
+     },
+     {
+      "title": "RadNet Takes Medical Imaging Services Down After Third Cyberattack - WSJ",
+      "date": "Tue, 15 Dec 2026 21:07:27 GMT",
+      "source": "WSJ"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 280,
+    "count": 5,
+    "items": [
+     {
+      "title": "RadNet and JVS SoCal Celebrate Successful Completion of the Second Year of ImagingWorks® Medical Imaging Training Program",
+      "date": "Dec 14, 2026",
+      "source": ""
+     },
+     {
+      "title": "New Study in the Journal of the American College of Radiology Validates Real-World Impact of DeepHealth’s Automated Analysis and Reporting i",
+      "date": "Dec 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "DeepHealth to Offer a2z Radiology AI’s Report Drafting in Europe and CT Triage in the U.S.",
+      "date": "Dec 1, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 127,
+    "text": "Earnings announcement* for RDNT: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "GMRS": {
+   "t": "GMRS",
+   "group": "Physician/facility management/staffing",
+   "newsName": "GMR Solutions",
+   "quoteSymbol": "GMRS",
+   "sec": {
+    "name": "GMR Solutions Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "GMRS"
+    ],
+    "sicDescription": "Transportation Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 69,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "GMRS or AVTR: Which Is the Better Value Stock Right Now?",
+      "date": "Wed, 16 Dec 2026 15:40:04 +0000",
+      "source": ""
+     },
+     {
+      "title": "Best Value Stocks to Buy for December 8th",
+      "date": "Tue, 08 Dec 2026 07:41:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "GMRS vs. AVTR: Which Stock Is the Better Value Option?",
+      "date": "Mon, 30 Nov 2026 15:40:03 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 205,
+    "isFeed": true,
+    "count": 4,
+    "items": [
+     {
+      "title": "GMR Solutions Inc.(NYSE: GMRS) dropped from Russell 3000 Growth Benchmark - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 06:37:31 GMT",
+      "source": "www.marketscreener.com"
+     },
+     {
+      "title": "Best Value Stocks to Buy for December 14th - Nasdaq",
+      "date": "Mon, 14 Dec 2026 10:05:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "Best Value Stocks to Buy for December 14th - Yahoo Finance",
+      "date": "Mon, 14 Dec 2026 10:05:00 GMT",
+      "source": "Yahoo Finance"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 282,
+    "count": 5,
+    "items": [
+     {
+      "title": "GMR Solutions Inc. Announces $75 Million Share Repurchase Authorization",
+      "date": "Nov 24, 2026",
+      "source": ""
+     },
+     {
+      "title": "GMR Solutions Inc. to Participate in December Conferences",
+      "date": "Nov 18, 2026",
+      "source": ""
+     },
+     {
+      "title": "GMR Solutions Inc. Reports Financial Results for the Three and Nine Months Ended September 30, 2026 and Updated Full Year 2026 Guidance",
+      "date": "Nov 9, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 310,
+    "text": "Earnings announcement* for GMRS: Feb 8, 2027 GMR Solutions Inc. Class A Common Stock is estimated to report earnings on 02/08/2027. The upcoming earnings date is derived from an algorithm based on a c"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "PACS": {
+   "t": "PACS",
+   "group": "Post acute",
+   "newsName": "PACS Group",
+   "quoteSymbol": "PACS",
+   "sec": {
+    "name": "PACS Group, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "PACS"
+    ],
+    "sicDescription": "Services-Skilled Nursing Care Facilities"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 121,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Exclusive: PACS Group CEO on sustaining growth, rebuilding trust and scaling up",
+      "date": "Tue, 08 Dec 2026 15:44:13 +0000",
+      "source": ""
+     },
+     {
+      "title": "Is PACS Group (PACS) Overvalued Based On Its Cash Flow?",
+      "date": "Sat, 05 Dec 2026 10:14:12 +0000",
+      "source": ""
+     },
+     {
+      "title": "PACS Group, Inc. to Present at the Citi 2026 Global Healthcare Conference on December 3, 2026",
+      "date": "Tue, 01 Dec 2026 18:47:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 291,
+    "isFeed": true,
+    "count": 30,
+    "items": [
+     {
+      "title": "Lakewood nursing home infested with rodents even as owner PACS Group made tens of millions - The Denver Post",
+      "date": "Sun, 13 Dec 2026 11:00:14 GMT",
+      "source": "The Denver Post"
+     },
+     {
+      "title": "PACS Group (PACS) Insider Sale: President & COO Joshua Jergensen Offloads 52,519 Shares - GuruFocus",
+      "date": "Thu, 10 Dec 2026 00:31:09 GMT",
+      "source": "GuruFocus"
+     },
+     {
+      "title": "Form 144 PACS Group, Inc. Filed by: Hancock Mark - StreetInsider",
+      "date": "Wed, 16 Dec 2026 16:53:58 GMT",
+      "source": "StreetInsider"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 320,
+    "count": 5,
+    "items": [
+     {
+      "title": "PACS Group, Inc. to Present at the Citi 2026 Global Healthcare Conference on December 3, 2026",
+      "date": "Dec 1, 2026",
+      "source": ""
+     },
+     {
+      "title": "PACS Group, Inc. to Present at the Stephens Annual Investment Conference on November 19, 2026",
+      "date": "Nov 16, 2026",
+      "source": ""
+     },
+     {
+      "title": "Fifty-Eight PACS Post-Acute Locations Named Top Nursing Homes for 2027 by U.S. News & World Report",
+      "date": "Nov 10, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 229,
+    "text": "Earnings announcement* for PACS: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "EHC": {
+   "t": "EHC",
+   "group": "Post acute",
+   "newsName": "Encompass Health",
+   "quoteSymbol": "EHC",
+   "sec": {
+    "name": "Encompass Health Corp",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "EHC"
+    ],
+    "sicDescription": "Services-Hospitals"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 71,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Encompass Health Rehabilitation Hospital of Southeast Tennessee at Cleveland now open",
+      "date": "Tue, 15 Dec 2026 21:50:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Encompass Health Chief Executive Officer Mark Tarr to retire at the 2027 Annual Meeting of Stockholders",
+      "date": "Tue, 15 Dec 2026 13:32:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Zacks Industry Outlook Highlights Tenet Healthcare, Encompass Health and Acadia Healthcare",
+      "date": "Mon, 14 Dec 2026 10:23:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 283,
+    "isFeed": true,
+    "count": 33,
+    "items": [
+     {
+      "title": "Encompass Health Corporation (EHC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Mon, 14 Dec 2026 13:56:11 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Encompass Health Chief Executive Officer Mark Tarr to retire at the 2027 Annual Meeting of Stockholders - Nasdaq",
+      "date": "Tue, 15 Dec 2026 14:48:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "Encompass Health Chief Executive Officer Mark Tarr to retire at the 2027 Annual Meeting of Stockholders - Morningstar",
+      "date": "Tue, 15 Dec 2026 13:32:00 GMT",
+      "source": "Morningstar"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 360,
+    "count": 5,
+    "items": [
+     {
+      "title": "Encompass Health Rehabilitation Hospital of Southeast Tennessee at Cleveland now open",
+      "date": "Dec 15, 2026",
+      "source": ""
+     },
+     {
+      "title": "Encompass Health Chief Executive Officer Mark Tarr to retire at the 2027 Annual Meeting of Stockholders",
+      "date": "Dec 15, 2026",
+      "source": ""
+     },
+     {
+      "title": "Encompass Health to build 50-bed inpatient rehabilitation hospital in Liberty Hill, Texas",
+      "date": "Dec 8, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 59,
+    "text": "Earnings announcement* for EHC: Feb 4, 2027 Encompass Health Corporation Common Stock is estimated to report earnings on 02/04/2027. The upcoming earnings date is derived from an algorithm based on a "
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ENSG": {
+   "t": "ENSG",
+   "group": "Post acute",
+   "newsName": "Ensign Group",
+   "quoteSymbol": "ENSG",
+   "sec": {
+    "name": "ENSIGN GROUP, INC",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "ENSG"
+    ],
+    "sicDescription": "Services-Skilled Nursing Care Facilities"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 73,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "ENSG's Texas Expansion Gets Bigger With $1.06B Acquisition",
+      "date": "Thu, 10 Dec 2026 16:33:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Ensign Group (ENSG) Stock Could Be 20% Overvalued After $1.06B Texas Deal",
+      "date": "Thu, 10 Dec 2026 02:13:03 +0000",
+      "source": ""
+     },
+     {
+      "title": "What Could Ensign Group (ENSG) Gain From Buying 38 Texas Nursing Facilities?",
+      "date": "Thu, 10 Dec 2026 00:22:18 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 272,
+    "isFeed": true,
+    "count": 39,
+    "items": [
+     {
+      "title": "‘No one’s getting their showers’: After Ensign Group took over, Colorado nursing home residents and employees say care got worse - The Denve",
+      "date": "Sun, 13 Dec 2026 11:00:48 GMT",
+      "source": "The Denver Post"
+     },
+     {
+      "title": "What Could Ensign Group (ENSG) Gain From Buying 38 Texas Nursing Facilities? - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 00:22:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "A year’s worth of M&A in a single day: Inside Ensign’s $1B Cantex deal - McKnight's Long-Term Care News",
+      "date": "Thu, 10 Dec 2026 03:18:58 GMT",
+      "source": "McKnight's Long-Term Care News"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 197,
+    "count": 5,
+    "items": [
+     {
+      "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
+      "date": "Dec 11, 2026",
+      "source": ""
+     },
+     {
+      "title": "The Ensign Group Announces Agreement to Acquire 38 Texas Skilled Nursing Facilities and Certain Ancillary Businesses from Cantex Continuing ",
+      "date": "Dec 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "The Ensign Group to Present at the Stephens Annual Investment Conference on November 18, 2026",
+      "date": "Nov 12, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 172,
+    "text": "Earnings announcement* for ENSG: Feb 3, 2027 The Ensign Group, Inc. Common Stock is estimated to report earnings on 02/03/2027. The upcoming earnings date is derived from an algorithm based on a compa"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "PNTG": {
+   "t": "PNTG",
+   "group": "Post acute",
+   "newsName": "Pennant Group",
+   "quoteSymbol": "PNTG",
+   "sec": {
+    "name": "Pennant Group, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "PNTG"
+    ],
+    "sicDescription": "Services-Health Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 81,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Pennant Group (PNTG) Stock Looks Pricey On Its Oregon Hospice Deal",
+      "date": "Fri, 04 Dec 2026 09:16:08 +0000",
+      "source": ""
+     },
+     {
+      "title": "Pennant Announces Hospice Acquisition in Oregon",
+      "date": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Pennant Group to Participate in the 2026 Stephens Annual Investment Conference",
+      "date": "Fri, 13 Nov 2026 17:25:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 182,
+    "isFeed": true,
+    "count": 7,
+    "items": [
+     {
+      "title": "3 Pillars of Publicly Traded Hospice Growth in 2026 - Hospice News",
+      "date": "Fri, 11 Dec 2026 15:42:41 GMT",
+      "source": "Hospice News"
+     },
+     {
+      "title": "Home Care briefs for Tuesday, Dec. 15 - McKnights Home Care",
+      "date": "Mon, 14 Dec 2026 22:56:18 GMT",
+      "source": "McKnights Home Care"
+     },
+     {
+      "title": "The Pennant Group (PNTG) Stock Chart & Technical Analysis - StockTitan",
+      "date": "Tue, 15 Dec 2026 10:39:38 GMT",
+      "source": "StockTitan"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 139,
+    "count": 5,
+    "items": [
+     {
+      "title": "Pennant Announces Hospice Acquisition in Oregon",
+      "date": "Dec 1, 2026",
+      "source": ""
+     },
+     {
+      "title": "Pennant Group to Participate in the 2026 Stephens Annual Investment Conference",
+      "date": "Nov 13, 2026",
+      "source": ""
+     },
+     {
+      "title": "Pennant Reports Third Quarter 2026 Results",
+      "date": "Nov 4, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 336,
+    "text": "Earnings announcement* for PNTG: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "AVAH": {
+   "t": "AVAH",
+   "group": "Post acute",
+   "newsName": "Aveanna Healthcare",
+   "quoteSymbol": "AVAH",
+   "sec": {
+    "name": "Aveanna Healthcare Holdings, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "0101",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "AVAH"
+    ],
+    "sicDescription": "Services-Home Health Care Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 68,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Aveanna Healthcare Holdings (AVAH) Stock Still Looks Cheap Following Its 391% Three Year Run",
+      "date": "Sat, 05 Dec 2026 17:12:24 +0000",
+      "source": ""
+     },
+     {
+      "title": "Aveanna to Participate at the BofA Securities Home Care Conference",
+      "date": "Tue, 24 Nov 2026 12:30:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Looking for a Growth Stock? 3 Reasons Why Aveanna (AVAH) is a Solid Choice",
+      "date": "Mon, 23 Nov 2026 16:45:02 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 236,
+    "isFeed": true,
+    "count": 30,
+    "items": [
+     {
+      "title": "JP Morgan maintains Aveanna Healthcare Hldgs at Neutral, lowers price target to $14 from $15 - TradingView",
+      "date": "Tue, 15 Dec 2026 18:57:44 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Aveanna Healthcare Holdings Inc.(NasdaqGS: AVAH) dropped from Russell Microcap Index - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 00:45:46 GMT",
+      "source": "www.marketscreener.com"
+     },
+     {
+      "title": "Where Does Aveanna Healthcare (NASDAQ:AVAH) Get Its 178.66% Return on Equity? - kalkine.ca",
+      "date": "Tue, 15 Dec 2026 13:54:00 GMT",
+      "source": "kalkine.ca"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 116,
+    "count": 5,
+    "items": [
+     {
+      "title": "Aveanna to Participate at the BofA Securities Home Care Conference",
+      "date": "Nov 24, 2026",
+      "source": ""
+     },
+     {
+      "title": "Aveanna Healthcare Holdings Announces Third Quarter Financial Results and Revised 2026 Guidance",
+      "date": "Nov 12, 2026",
+      "source": ""
+     },
+     {
+      "title": "Aveanna Announces Third Quarter 2026 Earnings Release Date and Conference Call",
+      "date": "Oct 22, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 312,
+    "text": "Earnings announcement* for AVAH: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CHE": {
+   "t": "CHE",
+   "group": "Home health",
+   "newsName": "Chemed",
+   "quoteSymbol": "CHE",
+   "sec": {
+    "name": "CHEMED CORP",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "CHE"
+    ],
+    "sicDescription": "Services-Home Health Care Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 97,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Chemed Corporation to Present at the BofA Securities 2026 Virtual Home Care Conference",
+      "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Did Earnings Beat Just Shift Chemed's (CHE) Investment Narrative?",
+      "date": "Fri, 27 Nov 2026 15:09:15 +0000",
+      "source": ""
+     },
+     {
+      "title": "Why Is Chemed (CHE) Up 5.6% Since Last Earnings Report?",
+      "date": "Thu, 26 Nov 2026 15:30:08 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 211,
+    "isFeed": true,
+    "count": 6,
+    "items": [
+     {
+      "title": "How Hospices Reduce Hospitalizations at the End of Life - Hospice News",
+      "date": "Fri, 11 Dec 2026 12:43:29 GMT",
+      "source": "Hospice News"
+     },
+     {
+      "title": "Is BioRad Laboratories (BIO) Stock Outpacing Its Medical Peers This Year? - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 13:40:02 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Bet on These 5 Dividend Growth Stocks as PPI Data Fails to Impress - TradingView",
+      "date": "Wed, 16 Dec 2026 12:24:00 GMT",
+      "source": "TradingView"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 270,
+    "count": 5,
+    "items": [
+     {
+      "title": "Chemed Corporation to Present at the BofA Securities 2026 Virtual Home Care Conference",
+      "date": "Dec 1, 2026",
+      "source": ""
+     },
+     {
+      "title": "Chemed Corporation Declares Quarterly Dividend of 70 Cents",
+      "date": "Nov 6, 2026",
+      "source": ""
+     },
+     {
+      "title": "Chemed Corporation to Present at the UBS 2026 Global Healthcare Conference",
+      "date": "Nov 2, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 67,
+    "text": "Earnings announcement* for CHE: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ADUS": {
+   "t": "ADUS",
+   "group": "Home health",
+   "newsName": "Addus HomeCare",
+   "quoteSymbol": "ADUS",
+   "sec": {
+    "name": "Addus HomeCare Corp",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "ADUS"
+    ],
+    "sicDescription": "Services-Home Health Care Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 71,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Implied Volatility Surging for Addus HomeCare Stock Options",
+      "date": "Tue, 15 Dec 2026 14:42:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Is Addus HomeCare (ADUS) Outperforming Other Medical Stocks This Year?",
+      "date": "Fri, 11 Dec 2026 13:40:03 +0000",
+      "source": ""
+     },
+     {
+      "title": "ADUS vs. USPH: Which Stock Should Value Investors Buy Now?",
+      "date": "Mon, 07 Dec 2026 15:40:02 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 214,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Is Addus HomeCare (ADUS) Outperforming Other Medical Stocks This Year? - Yahoo Finance",
+      "date": "Fri, 11 Dec 2026 13:40:03 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Implied Volatility Surging for Addus HomeCare Stock Options - TradingView",
+      "date": "Tue, 15 Dec 2026 14:42:00 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Addus HomeCare Corporation (ADUS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 15:34:22 GMT",
+      "source": "Yahoo! Finance Canada"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 324,
+    "count": 5,
+    "items": [
+     {
+      "title": "Addus HomeCare Announces Amendment and Expansion of its Credit Facility",
+      "date": "Nov 30, 2026",
+      "source": ""
+     },
+     {
+      "title": "Addus HomeCare to Participate in 2026 Stephens Annual Investment Conference",
+      "date": "Nov 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "Addus HomeCare Announces Third Quarter 2026 Financial Results",
+      "date": "Nov 3, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 55,
+    "text": "Earnings announcement* for ADUS: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "TDOC": {
+   "t": "TDOC",
+   "group": "HCIT",
+   "newsName": "Teladoc Health",
+   "quoteSymbol": "TDOC",
+   "sec": {
+    "name": "Teladoc Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "TDOC"
+    ],
+    "sicDescription": "Services-Offices & Clinics of  Doctors of  Medicine"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 75,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Online Therapy Services Market Forecast to Grow from $3.74 Billion (2026) to $7.2 Billion by 2033, Profiling Talkspace, Teladoc Health, Lyra",
+      "date": "Wed, 16 Dec 2026 17:03:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Telepsychiatry Software Market Forecast to Grow from $2.14 Billion (2026) to $3.38 Billion by 2030, Profiling Teladoc Health, Talkspace, Iri",
+      "date": "Wed, 16 Dec 2026 14:01:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Digital Therapeutics Market Forecast to Grow from $8.3 Billion (2025) to $31.4 Billion by 2034, Profiling Teladoc Health, Omada Health, Noom",
+      "date": "Fri, 11 Dec 2026 16:38:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 231,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Teladoc Health, Inc. (TDOC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 16:34:59 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Teladoc Health, Inc. Enters Into Repurchase Transactions for 1.25% Convertible Senior Notes Due 2027 - Nasdaq",
+      "date": "Wed, 16 Dec 2026 00:59:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "Teladoc Health: We See A Compelling Path To A $20+ Stock Over The Next Few Years (TDOC) - Seeking Alpha",
+      "date": "Thu, 10 Dec 2026 06:10:00 GMT",
+      "source": "Seeking Alpha"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 278,
+    "count": 5,
+    "items": [
+     {
+      "title": "Teladoc Health Expands Comprehensive Weight Care Program with Employer Contribution Option for GLP-1 Medications",
+      "date": "Nov 17, 2026",
+      "source": ""
+     },
+     {
+      "title": "Teladoc Health Announces Employee Inducement Awards under NYSE Rule 303A.08",
+      "date": "Nov 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "Teladoc Health Reports Third Quarter 2026 Results",
+      "date": "Oct 28, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 113,
+    "text": "Earnings announcement* for TDOC: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "HNGE": {
+   "t": "HNGE",
+   "group": "HCIT",
+   "newsName": "Hinge Health",
+   "quoteSymbol": "HNGE",
+   "sec": {
+    "name": "Hinge Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "HNGE"
+    ],
+    "sicDescription": "Services-Computer Processing & Data Preparation"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 69,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Hinge Health Builds AI-Powered GI Care to Broaden Its Digital Platform",
+      "date": "Tue, 15 Dec 2026 16:02:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+      "date": "Mon, 14 Dec 2026 04:05:48 +0000",
+      "source": ""
+     },
+     {
+      "title": "Hinge Health's Strong Q3 Performance Prompts 2026 Revenue Outlook Hike",
+      "date": "Fri, 11 Dec 2026 16:28:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 278,
+    "isFeed": true,
+    "count": 24,
+    "items": [
+     {
+      "title": "Hinge Health, Inc. (HNGE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 17:25:15 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Hinge Health's Strong Q3 Performance Prompts 2026 Revenue Outlook Hike - Nasdaq",
+      "date": "Fri, 11 Dec 2026 16:28:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "Hinge Health acquired sleep-tech startup Elemind in September 2026 - Dealroom",
+      "date": "Thu, 10 Dec 2026 13:13:59 GMT",
+      "source": "Dealroom"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 268,
+    "count": 5,
+    "items": [
+     {
+      "title": "Hinge Health reports record third quarter 2026 financial results",
+      "date": "Nov 2, 2026",
+      "source": ""
+     },
+     {
+      "title": "Hinge Health to announce third quarter 2026 financial results on November 2, 2026",
+      "date": "Oct 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Hinge Health to acquire Cylinder Health, expanding into gastrointestinal care",
+      "date": "Aug 4, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 69,
+    "text": "Earnings announcement* for HNGE: Feb 9, 2027 Hinge Health, Inc. Class A Common Stock is estimated to report earnings on 02/09/2027. The upcoming earnings date is derived from an algorithm based on a c"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "AMWL": {
+   "t": "AMWL",
+   "group": "HCIT",
+   "newsName": "American Well",
+   "quoteSymbol": "AMWL",
+   "sec": {
+    "name": "American Well Corp",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "AMWL"
+    ],
+    "sicDescription": "Services-Business Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 196,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "American Well (AMWL) Could Find a Support Soon, Here's Why You Should Buy the Stock Now",
+      "date": "Tue, 10 Nov 2026 13:55:02 +0000",
+      "source": ""
+     },
+     {
+      "title": "Amwell Will Support New Federally Funded Research to Improve Engagement and Outcomes in Mental Health Care for Veterans and Service Members",
+      "date": "Tue, 10 Nov 2026 13:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "American Well (AMWL) Shows Fast-paced Momentum But Is Still a Bargain Stock",
+      "date": "Tue, 10 Nov 2026 12:55:01 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 249,
+    "isFeed": true,
+    "count": 7,
+    "items": [
+     {
+      "title": "American Well Corporation (AMWL) Stock Price and Data - Business Insider",
+      "date": "Fri, 11 Dec 2026 16:10:07 GMT",
+      "source": "Business Insider"
+     },
+     {
+      "title": "American Well Corporation(NYSE: AMWL) added to Russell 2500 Index - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 07:56:51 GMT",
+      "source": "www.marketscreener.com"
+     },
+     {
+      "title": "American Well Corporation (AMWL) Stock Chart - StockTitan",
+      "date": "Tue, 15 Dec 2026 08:54:25 GMT",
+      "source": "StockTitan"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 288,
+    "count": 5,
+    "items": [
+     {
+      "title": "Amwell Will Support New Federally Funded Research to Improve Engagement and Outcomes in Mental Health Care for Veterans and Service Members",
+      "date": "Nov 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "Amwell makes grant to new employees under inducement plan",
+      "date": "Nov 6, 2026",
+      "source": ""
+     },
+     {
+      "title": "Amwell® Announces Results for the Third Quarter 2026",
+      "date": "Nov 3, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 173,
+    "text": "Earnings announcement* for AMWL: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "OMDA": {
+   "t": "OMDA",
+   "group": "HCIT",
+   "newsName": "Omada Health",
+   "quoteSymbol": "OMDA",
+   "sec": {
+    "name": "Omada Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "OMDA"
+    ],
+    "sicDescription": "Services-Health Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 110,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Omada Health to Participate in J.P. Morgan Healthcare Conference",
+      "date": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Omada Health, Inc. (OMDA) Loses 25.5% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+      "date": "Tue, 15 Dec 2026 13:35:01 +0000",
+      "source": ""
+     },
+     {
+      "title": "Digital Therapeutics Market Forecast to Grow from $8.3 Billion (2025) to $31.4 Billion by 2034, Profiling Teladoc Health, Omada Health, Noom",
+      "date": "Fri, 11 Dec 2026 16:38:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 259,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Omada Health accounting chief sells $8,144 in company stock - Investing.com",
+      "date": "Fri, 11 Dec 2026 00:35:25 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "Omada Health, Inc.: 12-Monats-Kursziel auf $25,17 gesenkt, Aufwärtspotenzial von 110% - TradingView",
+      "date": "Fri, 11 Dec 2026 10:20:00 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Omada Health to Present at J.P. Morgan Conference Jan. 11 - StockTitan",
+      "date": "Wed, 16 Dec 2026 14:00:00 GMT",
+      "source": "StockTitan"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 333,
+    "count": 5,
+    "items": [
+     {
+      "title": "Omada Health to Participate in J.P. Morgan Healthcare Conference",
+      "date": "Dec 16, 2026",
+      "source": ""
+     },
+     {
+      "title": "Omada Health Presents AI-Powered Meal Feedback Research and 12-Month GLP-1 Care Track Outcomes at ObesityWeek 2026",
+      "date": "Nov 16, 2026",
+      "source": ""
+     },
+     {
+      "title": "Omada Health Reports Third Quarter 2026 Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 144,
+    "text": "Earnings announcement* for OMDA: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "OPRX": {
+   "t": "OPRX",
+   "group": "HCIT",
+   "newsName": "OptimizeRx",
+   "quoteSymbol": "OPRX",
+   "sec": {
+    "name": "OptimizeRx Corp",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "OPRX"
+    ],
+    "sicDescription": "Services-Business Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 70,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "OptimizeRx to Participate in the 15th Annual ROTH Technology Conference",
+      "date": "Mon, 16 Nov 2026 12:30:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "OptimizeRx Corp (OPRX) (Q3 2026) Earnings Call Highlights: Margin Expansion and Programmatic ...",
+      "date": "Thu, 12 Nov 2026 15:04:47 +0000",
+      "source": ""
+     },
+     {
+      "title": "OptimizeRx Corporation Q3 2026 Earnings Call Summary",
+      "date": "Thu, 12 Nov 2026 13:30:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 193,
+    "isFeed": true,
+    "count": 7,
+    "items": [
+     {
+      "title": "OptimizeRx Corporation(NasdaqCM: OPRX) added to Russell 2000 Dynamic Index - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 04:46:44 GMT",
+      "source": "www.marketscreener.com"
+     },
+     {
+      "title": "OptimizeRx Withholds 868 D'Silva Shares for Taxes - StockTitan",
+      "date": "Mon, 14 Dec 2026 18:04:14 GMT",
+      "source": "StockTitan"
+     },
+     {
+      "title": "OptimizeRx Corporation(NasdaqCM:OPRX) dropped from Russell Microcap Growth Benchmark Index - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 09:37:59 GMT",
+      "source": "www.marketscreener.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 269,
+    "count": 5,
+    "items": [
+     {
+      "title": "OptimizeRx to Participate in the 15th Annual ROTH Technology Conference",
+      "date": "Nov 16, 2026",
+      "source": ""
+     },
+     {
+      "title": "OptimizeRx Reports Third Quarter 2026 Financial Results and Updates Fiscal Year 2026 Guidance",
+      "date": "Nov 11, 2026",
+      "source": ""
+     },
+     {
+      "title": "OptimizeRx Sets Third Quarter 2026 Conference Call for November 11, 2026 at 4:30 p.m. ET",
+      "date": "Oct 28, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 335,
+    "text": "Earnings announcement* for OPRX: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "HCAT": {
+   "t": "HCAT",
+   "group": "HCIT",
+   "newsName": "Health Catalyst",
+   "quoteSymbol": "HCAT",
+   "sec": {
+    "name": "Health Catalyst, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "HCAT"
+    ],
+    "sicDescription": "Services-Computer Programming, Data Processing, Etc."
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 78,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "AI in Patient Engagement Market Forecast to Grow from $8.6 Billion (2025) to $30 Billion by 2032, Profiling Microsoft, Innovaccer, Health Ca",
+      "date": "Tue, 15 Dec 2026 14:46:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "HCAT Q3 2026 deep dive: client retention and cost alignment take center stage",
+      "date": "Mon, 09 Nov 2026 03:57:36 +0000",
+      "source": ""
+     },
+     {
+      "title": "Health Catalyst, Inc. Q3 2026 Earnings Call Summary",
+      "date": "Fri, 06 Nov 2026 13:30:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 250,
+    "isFeed": true,
+    "count": 6,
+    "items": [
+     {
+      "title": "Health Catalyst general counsel sells $35,899 in stock - Investing.com",
+      "date": "Sat, 12 Dec 2026 09:58:33 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "Landry Sells 26,899 Health Catalyst Shares at $1.33 - kalkine.com",
+      "date": "Fri, 11 Dec 2026 22:01:12 GMT",
+      "source": "kalkine.com"
+     },
+     {
+      "title": "Health Catalyst (HCAT) officer Landry proposes selling 26,899 shares valued at $37,120.62. - StockTitan",
+      "date": "Wed, 09 Dec 2026 21:27:57 GMT",
+      "source": "StockTitan"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 278,
+    "count": 5,
+    "items": [
+     {
+      "title": "Health Catalyst Reports Third Quarter 2026 Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Health Catalyst to Announce Third Quarter 2026 Operating Results and Host Conference Call on Thursday, November 5, 2026",
+      "date": "Oct 22, 2026",
+      "source": ""
+     },
+     {
+      "title": "Health Catalyst Reports Inducement Awards Under Nasdaq Listing Rule 5635(c)(4)",
+      "date": "Sep 14, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 94,
+    "text": "Earnings announcement* for HCAT: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "HQY": {
+   "t": "HQY",
+   "group": "HCIT",
+   "newsName": "HealthEquity",
+   "quoteSymbol": "HQY",
+   "sec": {
+    "name": "HEALTHEQUITY, INC.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "0131",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "HQY"
+    ],
+    "sicDescription": "Services-Business Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 79,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "HealthEquity: 3 Key Takeaways for Long-Term Investors",
+      "date": "Thu, 10 Dec 2026 11:50:58 +0000",
+      "source": ""
+     },
+     {
+      "title": "Here is Why Growth Investors Should Buy HealthEquity (HQY) Now",
+      "date": "Fri, 04 Dec 2026 16:45:02 +0000",
+      "source": ""
+     },
+     {
+      "title": "Reasons to Add HealthEquity Stock to Your Portfolio for Now",
+      "date": "Fri, 04 Dec 2026 15:27:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 193,
+    "isFeed": true,
+    "count": 11,
+    "items": [
+     {
+      "title": "HealthEquity: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 11:50:58 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "S&P 500 Futures Up in Premarket Trading; HealthEquity, Maase Lead - Barron's",
+      "date": "Fri, 11 Dec 2026 12:30:00 GMT",
+      "source": "Barron's"
+     },
+     {
+      "title": "Weekly Recap: HealthEquity revenue rises 9% and Bank of America names it a 2027 stock to own - TradingView",
+      "date": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "source": "TradingView"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 1209,
+    "count": 5,
+    "items": [
+     {
+      "title": "HealthEquity Reports Third Quarter Ended October 31, 2026 Financial Results",
+      "date": "Dec 1, 2026",
+      "source": ""
+     },
+     {
+      "title": "HealthEquity Introduces GLP-1 HRA with One-Card Payment Across Benefits Accounts",
+      "date": "Nov 30, 2026",
+      "source": ""
+     },
+     {
+      "title": "HealthEquity Schedules Third Quarter Earnings Release Date",
+      "date": "Nov 3, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 74,
+    "text": "Earnings announcement* for HQY: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "OMCL": {
+   "t": "OMCL",
+   "group": "HCIT",
+   "newsName": "Omnicell",
+   "quoteSymbol": "OMCL",
+   "sec": {
+    "name": "OMNICELL, INC.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "OMCL"
+    ],
+    "sicDescription": "Electronic Computers"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 73,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "AI in Hospital Inventory Market Forecast to Grow from $563.35 Million (2026) to $997.25 Million by 2031, Profiling Omnicell, BD, Cardinal He",
+      "date": "Mon, 14 Dec 2026 15:38:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Omnicell (OMCL) Stock Still Looks Undervalued Following Its 82% Slump",
+      "date": "Fri, 11 Dec 2026 03:20:24 +0000",
+      "source": ""
+     },
+     {
+      "title": "Omnicell (OMCL) Showcases New Pharmacy Tools Following ASHP But Is The Valuation A Buy",
+      "date": "Thu, 10 Dec 2026 00:17:19 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 183,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "Omnicell, Inc. (OMCL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Mon, 14 Dec 2026 20:14:42 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Omnicell stock hits 52-week low at 31.69 USD - Investing.com",
+      "date": "Thu, 10 Dec 2026 16:39:29 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "Omnicell (OMCL) Showcases New Pharmacy Tools Following ASHP But Is The Valuation A Buy - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 00:17:00 GMT",
+      "source": "Yahoo Finance"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 632,
+    "count": 5,
+    "items": [
+     {
+      "title": "Omnicell Showcases Autonomous Medication Management Solutions at 2026 ASHP Midyear Clinical Meeting and Exhibition",
+      "date": "Dec 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "Omnicell to Present at the Piper Sandler 38th Annual Healthcare Conference",
+      "date": "Nov 23, 2026",
+      "source": ""
+     },
+     {
+      "title": "Omnicell Announces Third Quarter 2026 Financial Results",
+      "date": "Oct 29, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 150,
+    "text": "Earnings announcement* for OMCL: Feb 4, 2027 Omnicell, Inc. Common Stock ($0.001 par value) is estimated to report earnings on 02/04/2027. The upcoming earnings date is derived from an algorithm based"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "VEEV": {
+   "t": "VEEV",
+   "group": "HCIT",
+   "newsName": "Veeva Systems",
+   "quoteSymbol": "VEEV",
+   "sec": {
+    "name": "VEEVA SYSTEMS INC",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "0131",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "VEEV"
+    ],
+    "sicDescription": "Services-Prepackaged Software"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 80,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Clinical Trial Management Systems Market Forecast to Grow from $2.65 Billion (2026) to $5.02 Billion by 2031, Profiling Oracle, Veeva System",
+      "date": "Tue, 15 Dec 2026 15:14:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Veeva Systems Gained Ground After Jim Cramer Flagged a Rival",
+      "date": "Sun, 13 Dec 2026 17:21:43 +0000",
+      "source": ""
+     },
+     {
+      "title": "Veeva (VEEV) Stock Could Be A Bargain On Cash Flow",
+      "date": "Sat, 12 Dec 2026 11:11:52 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 233,
+    "isFeed": true,
+    "count": 22,
+    "items": [
+     {
+      "title": "Boehringer Ingelheim and Pacira: How Deep Key Account Data Increases Market Access - Veeva",
+      "date": "Fri, 11 Dec 2026 17:25:56 GMT",
+      "source": "Veeva"
+     },
+     {
+      "title": "Veeva Systems Inc. (VEEV) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 17:38:57 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Is Veeva Systems Stock Overvalued? - Trefis",
+      "date": "Fri, 11 Dec 2026 11:13:58 GMT",
+      "source": "Trefis"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 311,
+    "count": 5,
+    "items": [
+     {
+      "title": "Veeva to Present at Upcoming Investor Conference",
+      "date": "Dec 4, 2026",
+      "source": ""
+     },
+     {
+      "title": "Veeva Announces Fiscal 2027 Third Quarter Results",
+      "date": "Dec 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "Veeva to Release Fiscal 2027 Third Quarter Results on December 3, 2026",
+      "date": "Nov 12, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 30,
+    "text": "Earnings announcement* for VEEV: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "WAY": {
+   "t": "WAY",
+   "group": "HCIT",
+   "newsName": "Waystar",
+   "quoteSymbol": "WAY",
+   "sec": {
+    "name": "Waystar Holding Corp.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "WAY"
+    ],
+    "sicDescription": "Services-Computer Integrated Systems Design"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 71,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Waystar: 3 Key Takeaways for Long-Term Investors",
+      "date": "Thu, 10 Dec 2026 21:09:01 +0000",
+      "source": ""
+     },
+     {
+      "title": "Waystar Appoints Merideth Wilson as Chief Client Officer",
+      "date": "Tue, 08 Dec 2026 21:30:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Waystar (WAY) Stock May Trade Above Fair Value Despite a 24% Slide",
+      "date": "Fri, 04 Dec 2026 07:16:30 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 230,
+    "isFeed": true,
+    "count": 11,
+    "items": [
+     {
+      "title": "Waystar’s AI Targets $40 Billion in Insurer Takebacks - PYMNTS.com",
+      "date": "Tue, 15 Dec 2026 21:51:27 GMT",
+      "source": "PYMNTS.com"
+     },
+     {
+      "title": "Waystar names Merideth Wilson chief client officer - Louisville Business First - The Business Journals",
+      "date": "Mon, 14 Dec 2026 19:05:00 GMT",
+      "source": "The Business Journals"
+     },
+     {
+      "title": "Waystar: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 21:09:01 GMT",
+      "source": "Yahoo Finance"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 391,
+    "count": 5,
+    "items": [
+     {
+      "title": "Waystar Appoints Merideth Wilson as Chief Client Officer",
+      "date": "Dec 8, 2026",
+      "source": ""
+     },
+     {
+      "title": "Waystar to Bring Revenue Cycle Intelligence to Google Cloud's Gemini for healthcare",
+      "date": "Nov 24, 2026",
+      "source": ""
+     },
+     {
+      "title": "West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations",
+      "date": "Nov 19, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 76,
+    "text": "Earnings announcement* for WAY: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "PHR": {
+   "t": "PHR",
+   "group": "HCIT",
+   "newsName": "Phreesia",
+   "quoteSymbol": "PHR",
+   "sec": {
+    "name": "Phreesia, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "0131",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "PHR"
+    ],
+    "sicDescription": "Services-Business Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 74,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Phreesia: 3 Key Takeaways for Long-Term Investors",
+      "date": "Fri, 04 Dec 2026 19:02:54 +0000",
+      "source": ""
+     },
+     {
+      "title": "Phreesia, Inc. Q3 2027 Earnings Call Summary",
+      "date": "Thu, 03 Dec 2026 13:30:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Phreesia (PHR) Q3 2027 Earnings Call Transcript",
+      "date": "Thu, 03 Dec 2026 04:43:03 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 224,
+    "isFeed": true,
+    "count": 10,
+    "items": [
+     {
+      "title": "Phreesia and FORCE Show How Personalized Education Can Support Precision Care for People Facing Hereditary Cancer Risk - Business Wire",
+      "date": "Wed, 16 Dec 2026 11:50:00 GMT",
+      "source": "Business Wire"
+     },
+     {
+      "title": "Phreesia accounting officer sells $20,298 in common stock - Investing.com",
+      "date": "Thu, 10 Dec 2026 08:44:45 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "Phreesia (PHR) Insider Sale: Accounting Chief Yvonne Hui Offloads 1,759 Shares - GuruFocus",
+      "date": "Thu, 10 Dec 2026 01:27:24 GMT",
+      "source": "GuruFocus"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 275,
+    "count": 5,
+    "items": [
+     {
+      "title": "Phreesia and FORCE Show How Personalized Education Can Support Precision Care for People Facing Hereditary Cancer Risk",
+      "date": "Dec 16, 2026",
+      "source": ""
+     },
+     {
+      "title": "Phreesia Announces Third Quarter Fiscal 2027 Results",
+      "date": "Dec 2, 2026",
+      "source": ""
+     },
+     {
+      "title": "Phreesia Sets Release Date for Fiscal Third Quarter 2027 Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 331,
+    "text": "Earnings announcement* for PHR: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "DOCS": {
+   "t": "DOCS",
+   "group": "HCIT",
+   "newsName": "Doximity",
+   "quoteSymbol": "DOCS",
+   "sec": {
+    "name": "Doximity, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "0331",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "DOCS"
+    ],
+    "sicDescription": "Services-Computer Programming Services"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 77,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Doximity Launches PayerProof to Simplify Prior Authorization",
+      "date": "Wed, 16 Dec 2026 14:50:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Which 3 Mid-Cap Stocks Offer Growth Opportunities Beyond Big Tech in 2027?",
+      "date": "Wed, 16 Dec 2026 12:35:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Doximity (DOCS) Stock Moves -1.08%: What You Should Know",
+      "date": "Tue, 15 Dec 2026 22:15:02 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 246,
+    "isFeed": true,
+    "count": 16,
+    "items": [
+     {
+      "title": "Doximity, Inc. (DOCS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Wed, 16 Dec 2026 00:11:49 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Doximity Launches PayerProof to Simplify Prior Authorization - Nasdaq",
+      "date": "Wed, 16 Dec 2026 14:50:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "Doximity Launches PayerProof to Automate Insurance Policy Compliance for Physicians - FF News",
+      "date": "Thu, 10 Dec 2026 16:05:21 GMT",
+      "source": "FF News"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 228,
+    "count": 5,
+    "items": [
+     {
+      "title": "Doximity Launches PayerProof to Streamline Prior Authorization for Physicians and Patients",
+      "date": "Dec 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "Doximity to Provide New Clinical AI Tools Across NewYork-Presbyterian, Columbia University and Weill Cornell Medicine",
+      "date": "Nov 13, 2026",
+      "source": ""
+     },
+     {
+      "title": "More Than Half of U.S. Physicians Now Use AI In Their Practice Daily, But Few Have Clear Rules For It",
+      "date": "Nov 12, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 64,
+    "text": "Earnings announcement* for DOCS: Feb 4, 2027 Doximity, Inc. Class A Common Stock is estimated to report earnings on 02/04/2027. The upcoming earnings date is derived from an algorithm based on a compa"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "HIMS": {
+   "t": "HIMS",
+   "group": "HCIT",
+   "newsName": "Hims & Hers",
+   "quoteSymbol": "HIMS",
+   "sec": {
+    "name": "Hims & Hers Health, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "HIMS"
+    ],
+    "sicDescription": "Services-Offices & Clinics of  Doctors of  Medicine"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 77,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond",
+      "date": "Wed, 16 Dec 2026 20:38:42 +0000",
+      "source": ""
+     },
+     {
+      "title": "Hims & Hers Sinks 15% in a Week as Four Firms Slash Their Targets. Has the Street Cut Enough?",
+      "date": "Wed, 16 Dec 2026 09:49:35 +0000",
+      "source": ""
+     },
+     {
+      "title": "Barclays Just Cut Its Hims & Hers Stock Price Target by 60%",
+      "date": "Tue, 15 Dec 2026 19:43:46 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 324,
+    "isFeed": true,
+    "count": 87,
+    "items": [
+     {
+      "title": "What Could Go Wrong With Hims & Hers Stock? - Yahoo Finance",
+      "date": "Tue, 15 Dec 2026 12:02:35 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Hims & Hers Stock Paces Worst Year Ever as Rivals Close In - Barron's",
+      "date": "Mon, 14 Dec 2026 21:24:00 GMT",
+      "source": "Barron's"
+     },
+     {
+      "title": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond - The Motley Fool",
+      "date": "Wed, 16 Dec 2026 20:18:42 GMT",
+      "source": "The Motley Fool"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 348,
+    "count": 5,
+    "items": [
+     {
+      "title": "Hims & Hers Launches Peptides+, a New Clinically-Guided Specialty for Access to Personalized, Proactive Health",
+      "date": "Nov 18, 2026",
+      "source": ""
+     },
+     {
+      "title": "Nasdaq Jumps Over 4% This Week as Chip Names Drive a Sharp Midweek Rally",
+      "date": "Nov 11, 2026",
+      "source": ""
+     },
+     {
+      "title": "Dr. Andrew Huberman Joins Hims & Hers Board of Directors",
+      "date": "Nov 9, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 181,
+    "text": "Earnings announcement* for HIMS: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CCSI": {
+   "t": "CCSI",
+   "group": "HCIT",
+   "newsName": "Consensus Cloud Solutions",
+   "quoteSymbol": "CCSI",
+   "sec": {
+    "name": "Consensus Cloud Solutions, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "CCSI"
+    ],
+    "sicDescription": "Services-Prepackaged Software"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 67,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "CharmHealth EHR Adds eFax Clarity AI to Streamline Document Management for Providers",
+      "date": "Thu, 10 Dec 2026 15:12:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "What Consensus Cloud Solutions Holders Got Right Before A 99% Run",
+      "date": "Wed, 09 Dec 2026 12:12:21 +0000",
+      "source": ""
+     },
+     {
+      "title": "Does Consensus Cloud Solutions (CCSI) Have the Potential to Rally 28.44% as Wall Street Analysts Expect?",
+      "date": "Fri, 20 Nov 2026 13:55:04 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 225,
+    "isFeed": true,
+    "count": 18,
+    "items": [
+     {
+      "title": "CCSI Stock Price and Chart — NASDAQ:CCSI - TradingView",
+      "date": "Wed, 09 Dec 2026 21:55:45 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Consensus Cloud Solutions officer sells $191,980 in stock - Investing.com",
+      "date": "Thu, 10 Dec 2026 03:39:37 GMT",
+      "source": "Investing.com"
+     },
+     {
+      "title": "Consensus Cloud Solutions, Inc. Common Stock (CCSI) Stock Price and Data - Business Insider",
+      "date": "Tue, 15 Dec 2026 11:33:37 GMT",
+      "source": "Business Insider"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 249,
+    "count": 5,
+    "items": [
+     {
+      "title": "CharmHealth EHR Adds eFax Clarity AI to Streamline Document Management for Providers",
+      "date": "Dec 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "eFax® to Exhibit at HLTH 2026, Showcasing Solutions to Address Healthcare’s Referral and Prior Authorization Bottlenecks",
+      "date": "Nov 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "Consensus Cloud Solutions, Inc. Reports Third Quarter 2026 Results; Releases Q4 2026 Guidance; Narrows Full Year 2026 Revenue and Adjusted E",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 162,
+    "text": "Earnings announcement* for CCSI: Feb 8, 2027 Consensus Cloud Solutions, Inc. Common Stock is estimated to report earnings on 02/08/2027. The upcoming earnings date is derived from an algorithm based o"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CTEV": {
+   "t": "CTEV",
+   "group": "HCIT",
+   "newsName": "Claritev",
+   "quoteSymbol": "CTEV",
+   "sec": {
+    "name": "Claritev Corp",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "CTEV"
+    ],
+    "sicDescription": "Services-Business Services, NEC"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 72,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Ares Management (ARES) Backs Claritev Shares, Is The Stock A Bargain?",
+      "date": "Sat, 05 Dec 2026 08:15:41 +0000",
+      "source": ""
+     },
+     {
+      "title": "Claritev Corporation Announces Participation in Upcoming Events",
+      "date": "Fri, 20 Nov 2026 13:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Claritev Corporation Q3 2026 Earnings Call Summary",
+      "date": "Mon, 09 Nov 2026 21:55:27 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 201,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Claritev drops 9%, continuing recent slide (CTEV) - Seeking Alpha",
+      "date": "Tue, 15 Dec 2026 21:48:45 GMT",
+      "source": "Seeking Alpha"
+     },
+     {
+      "title": "Needham initiates coverage of Claritev at Buy, sets price target at $35 - TradingView",
+      "date": "Thu, 10 Dec 2026 12:17:27 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Needham initiates Claritev stock with Buy rating, $35 price target - Investing.com",
+      "date": "Thu, 10 Dec 2026 11:46:17 GMT",
+      "source": "Investing.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 324,
+    "count": 5,
+    "items": [
+     {
+      "title": "Claritev Corporation Announces Participation in Upcoming Events",
+      "date": "Nov 20, 2026",
+      "source": ""
+     },
+     {
+      "title": "Claritev Corporation Reports Third Quarter 2026 Results",
+      "date": "Nov 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "Claritev Corporation Announces Participation in Canaccord Genuity MedTech, Diagnostics and Digital Health & Services Forum",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 104,
+    "text": "Earnings announcement* for CTEV: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "DH": {
+   "t": "DH",
+   "group": "HCIT",
+   "newsName": "Definitive Healthcare",
+   "quoteSymbol": "DH",
+   "sec": {
+    "name": "Definitive Healthcare Corp.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "DH"
+    ],
+    "sicDescription": "Services-Prepackaged Software"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 73,
+    "isFeed": true,
+    "count": 18,
+    "items": [
+     {
+      "title": "Healthcare Leaders Turn Months-Long Analyses Into Minutes With AI-Powered Growth Intelligence Platform",
+      "date": "Mon, 16 Nov 2026 15:45:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Definitive Healthcare Corp. (DH) Tops Q3 Earnings and Revenue Estimates",
+      "date": "Fri, 06 Nov 2026 00:00:17 +0000",
+      "source": ""
+     },
+     {
+      "title": "Definitive Healthcare Reports Financial Results for Third Quarter 2026",
+      "date": "Thu, 05 Nov 2026 21:05:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 216,
+    "isFeed": true,
+    "count": 4,
+    "items": [
+     {
+      "title": "Definitive Healthcare Corp.(NasdaqGS: DH) added to Russell 2500 Value Benchmark - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 09:08:13 GMT",
+      "source": "www.marketscreener.com"
+     },
+     {
+      "title": "Definitive Healthcare : Here's what resonated with our readers in 2026 - www.marketscreener.com",
+      "date": "Wed, 16 Dec 2026 19:39:03 GMT",
+      "source": "www.marketscreener.com"
+     },
+     {
+      "title": "Definitive Healthcare Corp.(NasdaqGS: DH) added to Russell 3000 Value Benchmark - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 01:26:12 GMT",
+      "source": "www.marketscreener.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 292,
+    "count": 5,
+    "items": [
+     {
+      "title": "Healthcare Leaders Turn Months-Long Analyses Into Minutes With AI-Powered Growth Intelligence Platform",
+      "date": "Nov 16, 2026",
+      "source": ""
+     },
+     {
+      "title": "Definitive Healthcare Reports Financial Results for Third Quarter 2026",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Definitive Healthcare announces executive appointments to bolster AI-powered initiatives across the company",
+      "date": "Nov 4, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 91,
+    "text": "Earnings announcement* for DH: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "GDRX": {
+   "t": "GDRX",
+   "group": "HCIT",
+   "newsName": "GoodRx",
+   "quoteSymbol": "GDRX",
+   "sec": {
+    "name": "GoodRx Holdings, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "GDRX"
+    ],
+    "sicDescription": "Services-Computer Processing & Data Preparation"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 68,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "GoodRx (GDRX) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
+      "date": "Sat, 12 Dec 2026 12:11:14 +0000",
+      "source": ""
+     },
+     {
+      "title": "Are Investors Undervaluing GoodRx (GDRX) Right Now?",
+      "date": "Mon, 30 Nov 2026 13:40:04 +0000",
+      "source": ""
+     },
+     {
+      "title": "GoodRx (GDRX) Loses 31.2% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+      "date": "Mon, 30 Nov 2026 13:35:02 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 325,
+    "isFeed": true,
+    "count": 36,
+    "items": [
+     {
+      "title": "How Much Does Wegovy (Semaglutide) Cost Without Insurance? - GoodRx",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "source": "GoodRx"
+     },
+     {
+      "title": "GoodRx Holdings, Inc. (GDRX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 21:05:50 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "GoodRx to Participate in the 45th Annual J.P. Morgan Healthcare Conference - BioSpace",
+      "date": "Wed, 16 Dec 2026 02:32:12 GMT",
+      "source": "BioSpace"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 301,
+    "count": 5,
+    "items": [
+     {
+      "title": "GoodRx to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+      "date": "Dec 15, 2026",
+      "source": ""
+     },
+     {
+      "title": "GoodRx Reports Third Quarter 2026 Results and Provides Update on Compliance With Nasdaq Listing Requirements",
+      "date": "Nov 24, 2026",
+      "source": ""
+     },
+     {
+      "title": "GoodRx Announces Date for Third Quarter 2026 Earnings Release and Conference Call",
+      "date": "Nov 23, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 211,
+    "text": "Earnings announcement* for GDRX: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "PME": {
+   "t": "PME",
+   "group": "HCIT",
+   "newsName": "Pro Medicus",
+   "quoteSymbol": "PME.AX",
+   "yahooRss": {
+    "status": 200,
+    "ms": 97,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Pro Medicus And 2 Australian Founder Led Stocks To Watch",
+      "date": "Mon, 07 Dec 2026 21:12:22 +0000",
+      "source": ""
+     },
+     {
+      "title": "Pro Medicus (ASX:PME) Shares Look Overvalued After A 278% Five Year Run",
+      "date": "Tue, 01 Dec 2026 17:13:09 +0000",
+      "source": ""
+     },
+     {
+      "title": "Pro Medicus And 2 Other Australian Founder Led Stocks",
+      "date": "Tue, 17 Nov 2026 20:12:37 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 205,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "More Deals by Pro Medicus Likely in FY27 -- Market Talk - Moomoo",
+      "date": "Wed, 09 Dec 2026 23:18:00 GMT",
+      "source": "Moomoo"
+     },
+     {
+      "title": "Pro Medicus signs A$83m cloud archive deal with Sutter Health - Portal ERP",
+      "date": "Tue, 15 Dec 2026 04:30:45 GMT",
+      "source": "Portal ERP"
+     },
+     {
+      "title": "Why Sutter Health's A$83 million cloud move matters for Pro Medicus (ASX:PME) in health imaging - Kalkine",
+      "date": "Thu, 10 Dec 2026 00:45:00 GMT",
+      "source": "Kalkine"
+     }
+    ]
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "SECTB": {
+   "t": "SECTB",
+   "group": "HCIT",
+   "newsName": "Sectra",
+   "quoteSymbol": "SECT-B.ST",
+   "yahooRss": {
+    "status": 200,
+    "ms": 139,
+    "isFeed": true,
+    "count": 17,
+    "items": [
+     {
+      "title": "Sectra's first UK cloud customer extends its contract to continue secure, high-quality patient care",
+      "date": "Wed, 09 Dec 2026 08:02:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Sectra goes live across NHS Scotland, supporting more efficient diagnostics for 5.5 million people",
+      "date": "Tue, 08 Dec 2026 07:49:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Sectra demonstrates image-linked review of AI-drafted reports in Sectra Reporting to save time and enable a more efficient reporting workflo",
+      "date": "Wed, 02 Dec 2026 15:17:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 452,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Weekly Recap: Cisco projects $9B AI revenue and Sectra's code review bid is denied - TradingView",
+      "date": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Inera selects Sopra Steria as strategic partner for Sweden's critical digital healthcare infrastructure - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 13:00:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Why a smooth cloud migration mattered at a London stroke centre - Health Tech World",
+      "date": "Wed, 16 Dec 2026 00:06:38 GMT",
+      "source": "Health Tech World"
+     }
+    ]
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CERT": {
+   "t": "CERT",
+   "group": "CROs/pharma services",
+   "newsName": "Certara",
+   "quoteSymbol": "CERT",
+   "sec": {
+    "name": "Certara, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "CERT"
+    ],
+    "sicDescription": "Services-Prepackaged Software"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 73,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Drug Designing Tools Market Forecast to Grow from $4.09 Billion (2027) to $6.12 Billion by 2032, Profiling Certara, Recursion, Simulations P",
+      "date": "Mon, 14 Dec 2026 16:16:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "AI in Predictive Toxicology Market Forecast to Grow from $0.80 Billion (2025) to $2.41 Billion by 2031, Profiling Certara, Charles River Lab",
+      "date": "Tue, 08 Dec 2026 18:15:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "AI-Driven Drug Repurposing Market Forecast to Grow from $640.0 Million (2026) to $5.60 Billion by 2036, Profiling Recursion, Insilico Medici",
+      "date": "Mon, 07 Dec 2026 15:32:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 205,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Certara, Inc. (CERT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Mon, 14 Dec 2026 17:08:42 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Barclays upgrades Certara to Overweight from Equal-Weight, raises price target to $13 from $12 - TradingView",
+      "date": "Wed, 16 Dec 2026 13:24:40 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Analysts Offer Insights on Healthcare Companies: AbbVie (ABBV), Incyte (INCY) and Certara (CERT) - The Globe and Mail",
+      "date": "Tue, 15 Dec 2026 12:40:15 GMT",
+      "source": "The Globe and Mail"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 271,
+    "count": 5,
+    "items": [
+     {
+      "title": "Certara Reports Third Quarter 2026 Financial Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Certara to Report Third Quarter 2026 Financial Results on November 5th, 2026",
+      "date": "Oct 26, 2026",
+      "source": ""
+     },
+     {
+      "title": "Certara Reports Second Quarter 2026 Financial Results",
+      "date": "Aug 4, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 144,
+    "text": "Earnings announcement* for CERT: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "FTRE": {
+   "t": "FTRE",
+   "group": "CROs/pharma services",
+   "newsName": "Fortrea",
+   "quoteSymbol": "FTRE",
+   "sec": {
+    "name": "Fortrea Holdings Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "FTRE"
+    ],
+    "sicDescription": "Services-Medical Laboratories"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 127,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Fortrea Announces Grant of Inducement Awards Under Nasdaq Listing Rule 5635(c)(4)",
+      "date": "Wed, 09 Dec 2026 21:05:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Fortrea Holdings (FTRE) Stock Still Looks Cheap Based On Future Cash Flow",
+      "date": "Sun, 06 Dec 2026 00:16:15 +0000",
+      "source": ""
+     },
+     {
+      "title": "Fortrea Holdings: 3 Key Takeaways for Long-Term Investors",
+      "date": "Mon, 30 Nov 2026 15:45:46 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 276,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "Fortrea Holdings Inc. (FTRE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Sat, 12 Dec 2026 22:09:16 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Fortrea Announces Grant Of Inducement Awards Under Nasdaq Listing Rule 5635(C)(4) - TradingView",
+      "date": "Wed, 09 Dec 2026 22:53:21 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Fortrea Announces Grant of Inducement Awards Under Nasdaq Listing Rule 5635(c)(4) - GlobeNewswire",
+      "date": "Wed, 09 Dec 2026 21:05:00 GMT",
+      "source": "GlobeNewswire"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 271,
+    "count": 5,
+    "items": [
+     {
+      "title": "Fortrea Announces Grant of Inducement Awards Under Nasdaq Listing Rule 5635(c)(4)",
+      "date": "Dec 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "Fortrea to Participate in December Investor Conferences",
+      "date": "Nov 23, 2026",
+      "source": ""
+     },
+     {
+      "title": "Fortrea Reports Third Quarter 2026 Results",
+      "date": "Oct 29, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 149,
+    "text": "Earnings announcement* for FTRE: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "WELL": {
+   "t": "WELL",
+   "group": "Healthcare REITs",
+   "newsName": "Welltower",
+   "quoteSymbol": "WELL",
+   "sec": {
+    "name": "WELLTOWER INC.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "WELL"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 84,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "How a Roth IRA Could Protect Over $1,700 a Year in Dividends From These 2 Healthcare REITs",
+      "date": "Wed, 16 Dec 2026 18:27:19 +0000",
+      "source": ""
+     },
+     {
+      "title": "2 Surging Healthcare Stocks Riding America’s Senior Housing Boom",
+      "date": "Wed, 09 Dec 2026 14:55:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Is Welltower Stock Outperforming the Dow?",
+      "date": "Mon, 07 Dec 2026 06:45:56 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 234,
+    "isFeed": true,
+    "count": 23,
+    "items": [
+     {
+      "title": "Welltower Inc. Enters Into Equity Distribution Agreement for Up to $7,500,000,000 in Common Stock - Nasdaq",
+      "date": "Sat, 12 Dec 2026 03:08:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "Senior living giant Welltower pays $30M for Main Line nursing home - The Business Journals",
+      "date": "Wed, 16 Dec 2026 20:49:00 GMT",
+      "source": "The Business Journals"
+     },
+     {
+      "title": "Welltower acquires third facility in Coral Springs rehab center - Delaware Business Times",
+      "date": "Tue, 15 Dec 2026 21:29:58 GMT",
+      "source": "Delaware Business Times"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 288,
+    "count": 5,
+    "items": [
+     {
+      "title": "Welltower Issues Business Update",
+      "date": "Oct 26, 2026",
+      "source": ""
+     },
+     {
+      "title": "Welltower Reports Third Quarter 2026 Results",
+      "date": "Oct 26, 2026",
+      "source": ""
+     },
+     {
+      "title": "Welltower Announces Date of Third Quarter 2026 Earnings Release, Conference Call and Webcast",
+      "date": "Sep 23, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 43,
+    "text": "Earnings announcement* for WELL: Feb 9, 2027 Welltower Inc. Common Stock is estimated to report earnings on 02/09/2027. The upcoming earnings date is derived from an algorithm based on a company's his"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "VTR": {
+   "t": "VTR",
+   "group": "Healthcare REITs",
+   "newsName": "Ventas",
+   "quoteSymbol": "VTR",
+   "sec": {
+    "name": "Ventas, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "VTR"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 79,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Ventas Declares Quarterly Dividend of $0.52 Per Common Share",
+      "date": "Tue, 15 Dec 2026 21:30:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Is Ventas (VTR) Still Below Fair Value On Cash Flow?",
+      "date": "Thu, 03 Dec 2026 16:35:44 +0000",
+      "source": ""
+     },
+     {
+      "title": "Ventas Prices Cdn$400 Million of 4.60% Senior Notes Due 2032",
+      "date": "Wed, 02 Dec 2026 21:36:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 389,
+    "isFeed": true,
+    "count": 24,
+    "items": [
+     {
+      "title": "Ventas, Inc. (VTR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 23:09:46 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Senior Housing NOI Growth Could Be A Big Test For Ventas Stock - Webull",
+      "date": "Sun, 13 Dec 2026 02:27:39 GMT",
+      "source": "Webull"
+     },
+     {
+      "title": "KeyBanc upgrades Apple Hospitality; downgrades InvenTrust, RLJ Lodging, Ventas (APLE) - Seeking Alpha",
+      "date": "Tue, 15 Dec 2026 14:37:28 GMT",
+      "source": "Seeking Alpha"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 267,
+    "count": 5,
+    "items": [
+     {
+      "title": "Ventas Declares Quarterly Dividend of $0.52 Per Common Share",
+      "date": "Dec 15, 2026",
+      "source": ""
+     },
+     {
+      "title": "Ventas Prices Cdn$400 Million of 4.60% Senior Notes Due 2032",
+      "date": "Dec 2, 2026",
+      "source": ""
+     },
+     {
+      "title": "Ventas Announces Pricing of Senior Notes Offering",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 117,
+    "text": "Earnings announcement* for VTR: Feb 4, 2027 Ventas, Inc. Common Stock is estimated to report earnings on 02/04/2027. The upcoming earnings date is derived from an algorithm based on a company's histor"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "AHR": {
+   "t": "AHR",
+   "group": "Healthcare REITs",
+   "newsName": "American Healthcare REIT",
+   "quoteSymbol": "AHR",
+   "sec": {
+    "name": "American Healthcare REIT, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "AHR"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 71,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "American Healthcare REIT (AHR) Stock Fair Value Edges Higher After Analyst Target Increases",
+      "date": "Wed, 09 Dec 2026 11:07:29 +0000",
+      "source": ""
+     },
+     {
+      "title": "American Healthcare REIT (AHR) Stock May Be Fully Valued As It Rises 32% YTD",
+      "date": "Tue, 08 Dec 2026 21:14:34 +0000",
+      "source": ""
+     },
+     {
+      "title": "Why American Healthcare REIT (AHR) Is Back In The Spotlight",
+      "date": "Tue, 08 Dec 2026 20:09:09 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 187,
+    "isFeed": true,
+    "count": 7,
+    "items": [
+     {
+      "title": "American Healthcare REIT (AHR) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
+      "date": "Fri, 11 Dec 2026 19:32:00 GMT",
+      "source": "CoinCodex"
+     },
+     {
+      "title": "American Healthcare REIT, Inc. (AHR) Stock Forecasts - Yahoo Finance",
+      "date": "Wed, 16 Dec 2026 19:34:58 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Precision Trading with American Healthcare Reit Inc. (AHR) Risk Zones - Stock Traders Daily",
+      "date": "Tue, 15 Dec 2026 09:16:02 GMT",
+      "source": "Stock Traders Daily"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 236,
+    "count": 5,
+    "items": [
+     {
+      "title": "American Healthcare REIT Names Tony Hunter Senior Vice President, Enterprise Data Platforms",
+      "date": "Dec 7, 2026",
+      "source": ""
+     },
+     {
+      "title": "Cohen & Steers Announces Changes to Realty Indexes",
+      "date": "Nov 13, 2026",
+      "source": ""
+     },
+     {
+      "title": "American Healthcare REIT Announces Third Quarter 2026 Results; Increases Full Year 2026 Guidance",
+      "date": "Nov 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 275,
+    "text": "Earnings announcement* for AHR: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "SNDA": {
+   "t": "SNDA",
+   "group": "Healthcare REITs",
+   "newsName": "Sonida Senior Living",
+   "quoteSymbol": "SNDA",
+   "sec": {
+    "name": "SONIDA SENIOR LIVING, INC.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "SNDA"
+    ],
+    "sicDescription": "Services-Nursing & Personal Care Facilities"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 78,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Sonida Senior Living (SNDA) Stock May Look Fully Priced For Its Sales Base",
+      "date": "Thu, 03 Dec 2026 07:16:16 +0000",
+      "source": ""
+     },
+     {
+      "title": "Sonida Senior Living (SNDA) Stock Is Up 4.6% Today Without Company News",
+      "date": "Wed, 25 Nov 2026 17:30:18 +0000",
+      "source": ""
+     },
+     {
+      "title": "What Sonida Senior Living (SNDA) Said on Its Q3 Earnings Call",
+      "date": "Sun, 08 Nov 2026 20:14:17 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 268,
+    "isFeed": true,
+    "count": 10,
+    "items": [
+     {
+      "title": "Sonida Senior Living (SNDA)'s True Value: Is It Overpriced? An In-Depth Valuation Exploration - GuruFocus",
+      "date": "Mon, 14 Dec 2026 23:04:01 GMT",
+      "source": "GuruFocus"
+     },
+     {
+      "title": "Senior living needs to stop thinking in care levels and start thinking in resident journeys - McKnight's Senior Living",
+      "date": "Mon, 14 Dec 2026 09:29:08 GMT",
+      "source": "McKnight's Senior Living"
+     },
+     {
+      "title": "Sienna Senior Living Inc. (SIA.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Tue, 15 Dec 2026 13:56:21 GMT",
+      "source": "Yahoo! Finance Canada"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 375,
+    "count": 5,
+    "items": [
+     {
+      "title": "Sonida Senior Living Announces Third Quarter 2026 Results",
+      "date": "Nov 5, 2026",
+      "source": ""
+     },
+     {
+      "title": "Sonida Senior Living Announces Third Quarter Earnings Release Date and Conference Call",
+      "date": "Oct 22, 2026",
+      "source": ""
+     },
+     {
+      "title": "Sonida Senior Living to Participate in the BofA Securities 2026 Global Real Estate Conference",
+      "date": "Sep 9, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 142,
+    "text": "Earnings announcement* for SNDA: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "BKD": {
+   "t": "BKD",
+   "group": "Healthcare REITs",
+   "newsName": "Brookdale Senior Living",
+   "quoteSymbol": "BKD",
+   "sec": {
+    "name": "Brookdale Senior Living Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "BKD"
+    ],
+    "sicDescription": "Services-Nursing & Personal Care Facilities"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 73,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Brookdale Senior's November 2026 Occupancy Rises 80 Bps to 83.3%",
+      "date": "Thu, 10 Dec 2026 14:45:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Brookdale Senior Living stock falls after November occupancy disappoints",
+      "date": "Tue, 08 Dec 2026 23:00:29 +0000",
+      "source": ""
+     },
+     {
+      "title": "Brookdale Reports November 2026 Occupancy",
+      "date": "Tue, 08 Dec 2026 22:00:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 237,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "Brookdale Senior's November 2026 Occupancy Rises 80 Bps to 83.3% - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 14:45:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Brookdale Reports November 2026 Occupancy and Capacity Figures - Briefs Finance",
+      "date": "Thu, 10 Dec 2026 21:52:00 GMT",
+      "source": "Briefs Finance"
+     },
+     {
+      "title": "Brookdale Senior Living (NYSE:BKD) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "Simply Wall St"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 347,
+    "count": 5,
+    "items": [
+     {
+      "title": "Brookdale Reports November 2026 Occupancy",
+      "date": "Dec 8, 2026",
+      "source": ""
+     },
+     {
+      "title": "Brookdale to Present at the 2026 Stephens Annual Investment Conference | NASH2026",
+      "date": "Nov 12, 2026",
+      "source": ""
+     },
+     {
+      "title": "Brookdale Resident Shares Her Alzheimer's Journey on The Grey Take",
+      "date": "Nov 10, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 54,
+    "text": "Earnings announcement* for BKD: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "JAN": {
+   "t": "JAN",
+   "group": "Healthcare REITs",
+   "newsName": "Janus Living",
+   "quoteSymbol": "JAN",
+   "sec": {
+    "name": "Janus Living, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "JAN"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 81,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Janus Living: 3 Key Takeaways for Long-Term Investors",
+      "date": "Sat, 21 Nov 2026 22:32:50 +0000",
+      "source": ""
+     },
+     {
+      "title": "Janus Living (JAN) Has Analysts’ Attention. Here’s Why They Like It",
+      "date": "Mon, 09 Nov 2026 18:52:16 +0000",
+      "source": ""
+     },
+     {
+      "title": "Janus Living Announces Pricing of Upsized Public Offering of Class A-1 Common Stock",
+      "date": "Thu, 05 Nov 2026 02:52:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 193,
+    "isFeed": true,
+    "count": 8,
+    "items": [
+     {
+      "title": "Janus Living buys Ocoee senior community for $26.4M - GrowthSpotter",
+      "date": "Tue, 15 Dec 2026 20:03:55 GMT",
+      "source": "GrowthSpotter"
+     },
+     {
+      "title": "Keybanc maintains Janus Living at Overweight, raises price target to $40 from $37 - TradingView",
+      "date": "Tue, 15 Dec 2026 13:31:38 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "J.P. Morgan Maintains Janus Living(JAN.US) With Buy Rating, Raises Target Price to $38 - Moomoo",
+      "date": "Fri, 11 Dec 2026 08:16:13 GMT",
+      "source": "Moomoo"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 223,
+    "count": 5,
+    "items": [
+     {
+      "title": "Janus Living Announces Pricing of Upsized Public Offering of Class A-1 Common Stock",
+      "date": "Nov 4, 2026",
+      "source": ""
+     },
+     {
+      "title": "Janus Living Announces Launch of Public Offering of Class A-1 Common Stock",
+      "date": "Nov 4, 2026",
+      "source": ""
+     },
+     {
+      "title": "Janus Living Reports Third Quarter 2026 Results and Increases Full Year 2026 Guidance",
+      "date": "Nov 2, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 81,
+    "text": "Earnings announcement* for JAN: Feb 1, 2027 Janus Living, Inc. Class A-1 Common Stock is estimated to report earnings on 02/01/2027. The upcoming earnings date is derived from an algorithm based on a "
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "MPT": {
+   "t": "MPT",
+   "group": "Healthcare REITs",
+   "newsName": "Medical Properties Trust",
+   "quoteSymbol": "MPT",
+   "sec": {
+    "name": "MEDICAL PROPERTIES TRUST INC",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "MPT"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 70,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Medical Properties (MPT) Climbs 7.3%. Here’s What You Need to Know",
+      "date": "Wed, 16 Dec 2026 05:29:34 +0000",
+      "source": ""
+     },
+     {
+      "title": "Medical Properties Trust (MPT) Could Be 50% Undervalued Following Missed Rent And Refinancing Pressure",
+      "date": "Sun, 13 Dec 2026 05:14:25 +0000",
+      "source": ""
+     },
+     {
+      "title": "Medical Properties Trust Now Yields Over 20%. These 3 Healthcare REITs Are Showing Warning Signs",
+      "date": "Fri, 11 Dec 2026 17:47:46 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 241,
+    "isFeed": true,
+    "count": 29,
+    "items": [
+     {
+      "title": "Medical Properties Trust, Inc. (MPT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "date": "Wed, 16 Dec 2026 05:33:07 GMT",
+      "source": "Yahoo! Finance Canada"
+     },
+     {
+      "title": "Medical Properties Trust: Say Goodbye To Your Dividend - Seeking Alpha",
+      "date": "Sat, 12 Dec 2026 13:21:42 GMT",
+      "source": "Seeking Alpha"
+     },
+     {
+      "title": "Medical Properties Trust Now Yields Over 20%. These 3 Healthcare REITs Are Showing Warning Signs - 24/7 Wall St.",
+      "date": "Fri, 11 Dec 2026 17:47:00 GMT",
+      "source": "24/7 Wall St."
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 279,
+    "count": 5,
+    "items": [
+     {
+      "title": "MPT Engages Kaufman Hall to Identify Not-for-Profit Operator for Norwood Hospital",
+      "date": "Dec 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "MPT Announces the Sale of Phoenix-Area Hospital Portfolio for $235 Million in Cash",
+      "date": "Nov 30, 2026",
+      "source": ""
+     },
+     {
+      "title": "MPT Reports Third Quarter Results",
+      "date": "Oct 29, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 108,
+    "text": "Earnings announcement* for MPT: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "NHI": {
+   "t": "NHI",
+   "group": "Healthcare REITs",
+   "newsName": "National Health Investors",
+   "quoteSymbol": "NHI",
+   "sec": {
+    "name": "NATIONAL HEALTH INVESTORS INC",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "NHI"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 78,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Sinceri Senior Living Caps 2026 with Continued Portfolio Growth and Expanded Ownership Partnerships",
+      "date": "Wed, 09 Dec 2026 13:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "NHI Announces $144.6 Million Investment",
+      "date": "Wed, 02 Dec 2026 11:00:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "PEB vs. NHI: Which Stock Is the Better Value Option?",
+      "date": "Tue, 01 Dec 2026 15:40:03 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 173,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "National Health Investors: Poised To Benefit As Boomers Step Into Senior Housing - Seeking Alpha",
+      "date": "Fri, 11 Dec 2026 15:00:00 GMT",
+      "source": "Seeking Alpha"
+     },
+     {
+      "title": "National Health Investors, Inc. (NHI) Stock Forecasts - Yahoo Finance",
+      "date": "Wed, 16 Dec 2026 19:46:14 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Mid-Cap REITs under pressure: 10 stocks with the weakest momentum - TradingView",
+      "date": "Wed, 16 Dec 2026 19:20:51 GMT",
+      "source": "TradingView"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 293,
+    "count": 5,
+    "items": [
+     {
+      "title": "Sinceri Senior Living Caps 2026 with Continued Portfolio Growth and Expanded Ownership Partnerships",
+      "date": "Dec 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "NHI Announces $144.6 Million Investment",
+      "date": "Dec 2, 2026",
+      "source": ""
+     },
+     {
+      "title": "NHI Issues Investor Update",
+      "date": "Nov 9, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 23,
+    "text": "Earnings announcement* for NHI: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "CTRE": {
+   "t": "CTRE",
+   "group": "Healthcare REITs",
+   "newsName": "CareTrust REIT",
+   "quoteSymbol": "CTRE",
+   "sec": {
+    "name": "CareTrust REIT, Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "CTRE"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 70,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "CareTrust REIT Announces Quarterly Dividend of $0.39 per Share",
+      "date": "Tue, 15 Dec 2026 21:05:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "3 Healthcare REITs That Turn Nursing Home Rent Into Retirement Income",
+      "date": "Tue, 15 Dec 2026 16:17:48 +0000",
+      "source": ""
+     },
+     {
+      "title": "Kimco Realty vs. CareTrust REIT: Which Dividend Stock Pays You More in 10 Years?",
+      "date": "Mon, 23 Nov 2026 22:26:36 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 223,
+    "isFeed": true,
+    "count": 11,
+    "items": [
+     {
+      "title": "CareTrust REIT, Inc. Announces Chief Accounting Officer Transition - Nasdaq",
+      "date": "Sat, 12 Dec 2026 01:28:00 GMT",
+      "source": "Nasdaq"
+     },
+     {
+      "title": "CareTrust REIT, Inc. (CTRE) Declares $0.39 Quarterly Dividend - TradingView",
+      "date": "Tue, 15 Dec 2026 21:05:00 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "CareTrust REIT Announces Quarterly Dividend of $0.39 per Share - www.marketscreener.com",
+      "date": "Tue, 15 Dec 2026 21:06:03 GMT",
+      "source": "www.marketscreener.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 299,
+    "count": 5,
+    "items": [
+     {
+      "title": "CareTrust REIT Announces Quarterly Dividend of $0.39 per Share",
+      "date": "Dec 15, 2026",
+      "source": ""
+     },
+     {
+      "title": "CareTrust REIT, Inc. Announces Pricing of Public Offering of Common Stock",
+      "date": "Nov 12, 2026",
+      "source": ""
+     },
+     {
+      "title": "CareTrust REIT, Inc. Announces Launch of Public Offering of Common Stock",
+      "date": "Nov 11, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 102,
+    "text": "Earnings announcement* for CTRE: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "DOC": {
+   "t": "DOC",
+   "group": "Healthcare REITs",
+   "newsName": "Healthpeak Properties",
+   "quoteSymbol": "DOC",
+   "sec": {
+    "name": "HEALTHPEAK PROPERTIES, INC.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "DOC"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 77,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "A $1,200,000 Portfolio in Healthpeak, Enterprise Products and Clearway Energy Pays $74,297 a Year in Dividends. Here’s What Happens if One C",
+      "date": "Sat, 12 Dec 2026 12:37:04 +0000",
+      "source": ""
+     },
+     {
+      "title": "A 72-Year-Old With $1,000,000 in Dorian LPG, Enterprise Products and Healthpeak Collects $4,947 a Month in Dividends. How Safe Is Each Check",
+      "date": "Wed, 09 Dec 2026 13:57:40 +0000",
+      "source": ""
+     },
+     {
+      "title": "A 65-Year-Old With $1,250,000 in Healthpeak, Omega Healthcare and Altria Collects $5,932 a Month in Dividends. How Safe Is Each Check?",
+      "date": "Sat, 05 Dec 2026 20:05:40 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 188,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "Healthpeak Properties Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "date": "Fri, 11 Dec 2026 22:12:00 GMT",
+      "source": "MarketWatch"
+     },
+     {
+      "title": "Evercore ISI Group maintains Healthpeak Properties at In-Line, lowers price target to $22 from $23 - TradingView",
+      "date": "Mon, 14 Dec 2026 15:42:30 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "J.P. Morgan Maintains Healthpeak Properties(DOC.US) With Hold Rating, Cuts Target Price to $21 - Moomoo",
+      "date": "Thu, 10 Dec 2026 12:34:00 GMT",
+      "source": "Moomoo"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 644,
+    "count": 5,
+    "items": [
+     {
+      "title": "Healthpeak Properties’ Life Science Platform Drives Early Leasing at Recently Acquired Properties",
+      "date": "Dec 1, 2026",
+      "source": ""
+     },
+     {
+      "title": "Healthpeak Properties Reports Third Quarter 2026 Results and Increases Full Year 2026 Earnings Guidance",
+      "date": "Nov 2, 2026",
+      "source": ""
+     },
+     {
+      "title": "Healthpeak Properties Announces Dates of Third Quarter 2026 Earnings Release, Conference Call, and Webcast",
+      "date": "Oct 1, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 25,
+    "text": "Earnings announcement* for DOC: Feb 1, 2027 Healthpeak Properties, Inc. Common Stock is estimated to report earnings on 02/01/2027. The upcoming earnings date is derived from an algorithm based on a c"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "HR": {
+   "t": "HR",
+   "group": "Healthcare REITs",
+   "newsName": "Healthcare Realty",
+   "quoteSymbol": "HR",
+   "sec": {
+    "name": "Healthcare Realty Trust Inc",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "HR"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 70,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "Healthcare Realty Trust: 3 Key Takeaways for Long-Term Investors",
+      "date": "Wed, 09 Dec 2026 00:30:02 +0000",
+      "source": ""
+     },
+     {
+      "title": "Healthcare Realty Trust (HR) Stock Looks Undervalued Based On Cash Flow",
+      "date": "Tue, 01 Dec 2026 03:10:29 +0000",
+      "source": ""
+     },
+     {
+      "title": "Is Healthcare Realty Trust (HR) Cheap Or Already Priced For Cash Flow?",
+      "date": "Tue, 03 Nov 2026 00:21:46 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 238,
+    "isFeed": true,
+    "count": 11,
+    "items": [
+     {
+      "title": "JP Morgan maintains Healthcare Realty Trust at Neutral, raises price target to $22 from $21 - TradingView",
+      "date": "Fri, 11 Dec 2026 20:08:30 GMT",
+      "source": "TradingView"
+     },
+     {
+      "title": "Healthcare Realty Trust Incorporated (HR) Stock Price and Data - Business Insider",
+      "date": "Fri, 11 Dec 2026 07:47:15 GMT",
+      "source": "Business Insider"
+     },
+     {
+      "title": "Healthcare Realty Trust Insider Sold Shares Worth $256,250, According to a Recent SEC Filing - www.marketscreener.com",
+      "date": "Mon, 14 Dec 2026 22:36:13 GMT",
+      "source": "www.marketscreener.com"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 248,
+    "count": 5,
+    "items": [
+     {
+      "title": "Healthcare Realty Reports Third Quarter 2026 Results and Further Increases Full Year 2026 Guidance",
+      "date": "Oct 29, 2026",
+      "source": ""
+     },
+     {
+      "title": "Healthcare Realty Trust Releases Eighth Corporate Responsibility Report",
+      "date": "Oct 12, 2026",
+      "source": ""
+     },
+     {
+      "title": "Healthcare Realty Trust Announces Third Quarter Earnings Release Date and Conference Call",
+      "date": "Oct 5, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 92,
+    "text": "Earnings announcement* for HR: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ARE": {
+   "t": "ARE",
+   "group": "Healthcare REITs",
+   "newsName": "Alexandria Real Estate",
+   "quoteSymbol": "ARE",
+   "sec": {
+    "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "ARE"
+    ],
+    "sicDescription": "Real Estate Investment Trusts"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 83,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Alexandria Sells Remainder Of Fenway Lab Building For $265M",
+      "date": "Mon, 14 Dec 2026 22:19:05 +0000",
+      "source": ""
+     },
+     {
+      "title": "Alexandria Real Estate Equities, Inc. to Hold Its Fourth Quarter and Year End 2026 Operating and Financial Results Conference Call and Webca",
+      "date": "Wed, 09 Dec 2026 13:30:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Alexandria Stock Fell 11% in a Week. These 3 High-Yield REITs Are Showing Warning Signs",
+      "date": "Tue, 08 Dec 2026 17:17:50 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 228,
+    "isFeed": true,
+    "count": 22,
+    "items": [
+     {
+      "title": "Alexandria Real Estate Equities, Inc. (ARE) Stock Price and Data - Business Insider",
+      "date": "Sun, 13 Dec 2026 02:02:45 GMT",
+      "source": "Business Insider"
+     },
+     {
+      "title": "Alexandria Real Estate Equities Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "date": "Mon, 14 Dec 2026 22:19:00 GMT",
+      "source": "MarketWatch"
+     },
+     {
+      "title": "Alexandria Real Estate Equities, Inc. (ARE.MX) Seasonal returns chart - Yahoo Finance Australia",
+      "date": "Wed, 16 Dec 2026 03:15:52 GMT",
+      "source": "Yahoo Finance Australia"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 333,
+    "count": 5,
+    "items": [
+     {
+      "title": "Alexandria Real Estate Equities, Inc. to Hold Its Fourth Quarter and Year End 2026 Operating and Financial Results Conference Call and Webca",
+      "date": "Dec 9, 2026",
+      "source": ""
+     },
+     {
+      "title": "Alexandria Venture Investments Reinforces Commitment to Ensuring U.S. Leadership in Biomedical Innovation Through Its Longstanding Strategic",
+      "date": "Dec 8, 2026",
+      "source": ""
+     },
+     {
+      "title": "Alexandria Real Estate Equities, Inc. Declares Cash Dividend of $0.72 per Common Share for 4Q26",
+      "date": "Dec 7, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 26,
+    "text": "Earnings announcement* for ARE: Jan 25, 2027 Alexandria Real Estate Equities, Inc. Common Stock is expected* to report earnings on 01/25/2027 after market close. The report will be for the fiscal Quar"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ELAN": {
+   "t": "ELAN",
+   "group": "Animal health",
+   "newsName": "Elanco",
+   "quoteSymbol": "ELAN",
+   "sec": {
+    "name": "Elanco Animal Health Inc",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "ELAN"
+    ],
+    "sicDescription": "Pharmaceutical Preparations"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 88,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Is Elanco Animal Health (ELAN) Undervalued Based On Its Cash Flow?",
+      "date": "Thu, 10 Dec 2026 03:18:16 +0000",
+      "source": ""
+     },
+     {
+      "title": "ADUS or ELAN: Which Is the Better Value Stock Right Now?",
+      "date": "Fri, 20 Nov 2026 15:40:03 +0000",
+      "source": ""
+     },
+     {
+      "title": "Elanco Announces Inaugural $600 Million Share Repurchase Authorization",
+      "date": "Thu, 19 Nov 2026 11:27:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 236,
+    "isFeed": true,
+    "count": 13,
+    "items": [
+     {
+      "title": "Is Elanco Animal Health (ELAN) Undervalued Based On Its Cash Flow? - Yahoo Finance",
+      "date": "Thu, 10 Dec 2026 03:18:00 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Elanco Animal Health Stock Rides An 8-Day Winning Streak To A 9.5% Gain - Trefis",
+      "date": "Thu, 10 Dec 2026 09:46:04 GMT",
+      "source": "Trefis"
+     },
+     {
+      "title": "Elanco moves up start times for 2027 school board meetings - LancasterOnline",
+      "date": "Tue, 15 Dec 2026 16:23:00 GMT",
+      "source": "LancasterOnline"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 150,
+    "count": 5,
+    "items": [
+     {
+      "title": "Elanco Announces Inaugural $600 Million Share Repurchase Authorization",
+      "date": "Nov 19, 2026",
+      "source": ""
+     },
+     {
+      "title": "Elanco to Participate in Upcoming Investor Conferences",
+      "date": "Nov 18, 2026",
+      "source": ""
+     },
+     {
+      "title": "October Consumer Research Confirms Pet Health Remains Non-Negotiable Household Priority",
+      "date": "Nov 6, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 86,
+    "text": "Earnings announcement* for ELAN: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "ZTS": {
+   "t": "ZTS",
+   "group": "Animal health",
+   "newsName": "Zoetis",
+   "quoteSymbol": "ZTS",
+   "sec": {
+    "name": "Zoetis Inc.",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "NYSE"
+    ],
+    "tickers": [
+     "ZTS"
+    ],
+    "sicDescription": "Pharmaceutical Preparations"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 72,
+    "isFeed": true,
+    "count": 19,
+    "items": [
+     {
+      "title": "China Companion Animal Health Market Forecast to Grow from $4.80 Billion (2025) to $11.36 Billion by 2035, Profiling Zoetis, Boehringer Inge",
+      "date": "Wed, 16 Dec 2026 16:55:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Animal Genetics Market Forecast to Grow from $6.64 Billion (2026) to $9.37 Billion by 2031, Profiling Genus, Hendrix Genetics, Zoetis & 12 O",
+      "date": "Tue, 15 Dec 2026 20:17:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "Middle East & Africa Aquatic Veterinary Market Forecast to Grow from $78.9 Million (2024) to $95.2 Million by 2031, Profiling Zoetis, Virbac",
+      "date": "Tue, 15 Dec 2026 20:12:00 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 292,
+    "isFeed": true,
+    "count": 39,
+    "items": [
+     {
+      "title": "Zoetis (ZTS) Is A Leading Name In Veterinary Oncology Through 2036 - Yahoo Finance",
+      "date": "Fri, 11 Dec 2026 12:15:37 GMT",
+      "source": "Yahoo Finance"
+     },
+     {
+      "title": "Zoetis Announces Conditional Approval of Lyme Vaccine for Horses - The Horse – Your Guide to Equine Health Care",
+      "date": "Wed, 16 Dec 2026 14:07:05 GMT",
+      "source": "The Horse – Your Guide to Equine Health Care"
+     },
+     {
+      "title": "Zoetis Inc. Declares First Quarter 2027 Dividend of $0.55 Per Share - Nasdaq",
+      "date": "Thu, 10 Dec 2026 23:28:00 GMT",
+      "source": "Nasdaq"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 287,
+    "count": 5,
+    "items": [
+     {
+      "title": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
+      "date": "Dec 11, 2026",
+      "source": ""
+     },
+     {
+      "title": "Zoetis Declares First Quarter 2027 Dividend",
+      "date": "Dec 10, 2026",
+      "source": ""
+     },
+     {
+      "title": "Zoetis Launches Vetscan OmniMax™, a Multi-Modal In-Clinic Veterinary Chemistry Analyzer",
+      "date": "Dec 1, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 58,
+    "text": "Earnings announcement* for ZTS: Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date."
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  },
+  "IDXX": {
+   "t": "IDXX",
+   "group": "Animal health",
+   "newsName": "IDEXX Laboratories",
+   "quoteSymbol": "IDXX",
+   "sec": {
+    "name": "IDEXX LABORATORIES INC /DE",
+    "website": "",
+    "investorWebsite": "",
+    "fiscalYearEnd": "1231",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "tickers": [
+     "IDXX"
+    ],
+    "sicDescription": "In Vitro & In Vivo Diagnostic Substances"
+   },
+   "yahooRss": {
+    "status": 200,
+    "ms": 76,
+    "isFeed": true,
+    "count": 20,
+    "items": [
+     {
+      "title": "Bovine Tuberculosis Diagnosis Market Forecast 2026-2035 Featuring Profiles of Thermo Fisher, IDEXX Labs, ID.vet, Enfer Group, Zoetis, Bio-X ",
+      "date": "Tue, 15 Dec 2026 15:30:00 +0000",
+      "source": ""
+     },
+     {
+      "title": "IDEXX Laboratories Stock: Is IDXX Underperforming the Healthcare Sector?",
+      "date": "Wed, 09 Dec 2026 14:21:43 +0000",
+      "source": ""
+     },
+     {
+      "title": "Is IDEXX Stock Really Expensive?",
+      "date": "Wed, 09 Dec 2026 12:11:01 +0000",
+      "source": ""
+     }
+    ]
+   },
+   "googleNews": {
+    "status": 200,
+    "ms": 244,
+    "isFeed": true,
+    "count": 9,
+    "items": [
+     {
+      "title": "IDEXX Laboratories, Inc. (IDXX) stock price, news, quote and history - Yahoo Finance Singapore",
+      "date": "Tue, 15 Dec 2026 15:59:20 GMT",
+      "source": "Yahoo Finance Singapore"
+     },
+     {
+      "title": "IDEXX Laboratories Inc (IDXX) Stock Price, Trades & News - GuruFocus",
+      "date": "Fri, 11 Dec 2026 21:22:04 GMT",
+      "source": "GuruFocus"
+     },
+     {
+      "title": "IDEXX Laboratories Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "date": "Mon, 14 Dec 2026 21:48:00 GMT",
+      "source": "MarketWatch"
+     }
+    ]
+   },
+   "nasdaqPressReleases": {
+    "status": 200,
+    "ms": 218,
+    "count": 5,
+    "items": [
+     {
+      "title": "IDEXX Laboratories Announces Increase in Share Repurchase Program Authorization",
+      "date": "Dec 3, 2026",
+      "source": ""
+     },
+     {
+      "title": "IDEXX Laboratories Announces Third Quarter Results",
+      "date": "Nov 2, 2026",
+      "source": ""
+     },
+     {
+      "title": "IDEXX Laboratories to Release 2026 Third Quarter Financial Results",
+      "date": "Oct 1, 2026",
+      "source": ""
+     }
+    ]
+   },
+   "nasdaqEarningsDate": {
+    "status": 200,
+    "ms": 63,
+    "text": "Earnings announcement* for IDXX: Feb 1, 2027 IDEXX Laboratories, Inc. Common Stock is estimated to report earnings on 02/01/2027. The upcoming earnings date is derived from an algorithm based on a com"
+   },
+   "ir": {
+    "base": "",
+    "home": null,
+    "discovered": [],
+    "tried": []
+   }
+  }
+ },
+ "special": [
+  {
+   "label": "PME ASX announcements (asx.com.au)",
+   "url": "https://www.asx.com.au/asx/1/company/PME/announcements?count=5&market_sensitive=false",
+   "status": 404,
+   "type": "application/json",
+   "isFeed": false,
+   "count": 0,
+   "items": [],
+   "firstChars": "{\"error_code\":\"uri-not-found\",\"error_desc\":\"Unable to find API service call.\"}"
+  },
+  {
+   "label": "PME ASX announcements (markitdigital)",
+   "url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/PME/announcements?count=5",
+   "status": 200,
+   "type": "application/json; charset=utf-8",
+   "isFeed": false,
+   "count": 0,
+   "items": [],
+   "firstChars": "{\"data\":{\"displayName\":\"PRO MEDICUS LIMITED\",\"issueType\":\"CS\",\"items\":[{\"announcementType\":\"PROGRESS REPORT\",\"date\":\"2026-12-08T23:54:35.000Z\",\"documentKey\":\"2924-03172776-3A708640\",\"fileSize\":\"178KB\""
+  },
+  {
+   "label": "SECTB Cision feed",
+   "url": "https://news.cision.com/sectra/ListItems?format=rss",
+   "status": 200,
+   "type": "text/xml",
+   "isFeed": true,
+   "count": 24,
+   "items": [
+    {
+     "title": "Sectra’s first UK cloud customer extends its contract to continue secure, high-quality patient care",
+     "date": "Wed, 09 Dec 2026 07:35:00 GMT",
+     "source": ""
+    },
+    {
+     "title": "Sectra goes live across NHS Scotland, supporting more efficient diagnostics for 5.5 million people",
+     "date": "Tue, 08 Dec 2026 07:35:00 GMT",
+     "source": ""
+    },
+    {
+     "title": "Sectra demonstrates image-linked review of AI-drafted reports in Sectra Reporting to save time and enable a more efficient reporting workflo",
+     "date": "Wed, 02 Dec 2026 14:35:00 GMT",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "label": "PR Newswire all releases",
+   "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
+   "status": 200,
+   "type": "application/xml",
+   "isFeed": true,
+   "count": 20,
+   "items": [
+    {
+     "title": "XGRIDS impulsa el ecosistema de contenido RV mediante tecnología Open 3DGS e integración XR multiplataforma",
+     "date": "Wed, 16 Dec 2026 20:59:00 +0000",
+     "source": ""
+    },
+    {
+     "title": "Rosen Law Firm Encourages BillionToOne, Inc. Investors to Inquire About Securities Class Action Investigation - BLLN",
+     "date": "Wed, 16 Dec 2026 20:57:00 +0000",
+     "source": ""
+    },
+    {
+     "title": "LEN Investors Have Opportunity to Lead Lennar Corporation Securities Fraud Lawsuit",
+     "date": "Wed, 16 Dec 2026 20:55:00 +0000",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "label": "PR Newswire health",
+   "url": "https://www.prnewswire.com/rss/health-latest-news/health-latest-news-list.rss",
+   "status": 200,
+   "type": "application/xml",
+   "isFeed": true,
+   "count": 20,
+   "items": [
+    {
+     "title": "AtomVie Global Radiopharma liefert die erste klinische Dosis von ACT319, dem Lutetium-177-Radiopharmakon von Actithera, für eine klinische P",
+     "date": "Wed, 16 Dec 2026 20:08:00 +0000",
+     "source": ""
+    },
+    {
+     "title": "Karim Mansour s'apprête à rejoindre BD en tant que vice-président exécutif et président pour l'Europe",
+     "date": "Wed, 16 Dec 2026 20:06:00 +0000",
+     "source": ""
+    },
+    {
+     "title": "AtomVie Global Radiopharma livre la première dose clinique d'ACT319, radiothérapeutique au lutétium-177 d'Actithera, pour un essai clinique ",
+     "date": "Wed, 16 Dec 2026 20:05:00 +0000",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "label": "GlobeNewswire public companies",
+   "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
+   "status": 200,
+   "type": "application/rss+xml; charset=utf-8",
+   "isFeed": true,
+   "count": 20,
+   "items": [
+    {
+     "title": "Hasbro Marks 2026 With Approximately $18 Million in Philanthropic Support, Powered by Employees, Fans and Community Partners",
+     "date": "Wed, 16 Dec 2026 20:38 GMT",
+     "source": ""
+    },
+    {
+     "title": "Rubico Inc. Announces Fiscal Year and Fourth Quarter 2026 Adjusted EBITDA Estimates of Approximately $10.0 to $10.4 Million and $3.7 to $4.1",
+     "date": "Wed, 16 Dec 2026 19:45 GMT",
+     "source": ""
+    },
+    {
+     "title": "Brandywine Realty Trust Announces Quarterly Common Dividend, and Confirms Fourth Quarter 2026 Earnings Release and Conference Call",
+     "date": "Wed, 16 Dec 2026 19:31 GMT",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "label": "Business Wire home feed",
+   "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWQ==",
+   "status": 200,
+   "type": "application/rss+xml; charset=UTF-8",
+   "isFeed": true,
+   "count": 0,
+   "items": []
+  }
+ ]
+}

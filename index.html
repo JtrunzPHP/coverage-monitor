@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverage monitor</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --pine: #14532D;
+    --moss: #6C9A72;
+    --mist: #EEF4EF;
+    --sage: #C8DCCB;
+    --ink: #1F1F1F;
+    --slate: #5F6B63;
+    --paper: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  .page { max-width: 1320px; margin: 0 auto; padding: 22px 24px 40px; }
+
+  header.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px; padding-bottom: 14px; border-bottom: 2px solid var(--pine); }
+  header.top h1 { margin: 0; font-size: 30px; line-height: 1.1; color: var(--pine); letter-spacing: -0.2px; }
+  .status { color: var(--slate); font-size: 14px; }
+  .status strong { color: var(--ink); font-weight: 700; }
+  .status .stale { color: #8A2A1C; font-weight: 700; }
+
+  /* Board: every name, in coverage groups. Fill shows how recently it filed. */
+  .board { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px 26px; margin: 18px 0 8px; }
+  .group h2 { margin: 0 0 6px; font-size: 14px; font-weight: 700; color: var(--pine); }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip {
+    font: inherit; font-size: 13px; font-weight: 700; line-height: 1;
+    padding: 6px 8px; min-width: 52px; text-align: center;
+    color: var(--ink); background: var(--paper);
+    border: 1px solid var(--sage); border-radius: 3px; cursor: pointer;
+  }
+  .chip.week { background: var(--mist); border-color: var(--moss); }
+  .chip.day { background: var(--pine); border-color: var(--pine); color: #FFFFFF; }
+  .chip.off { border-style: dashed; color: var(--slate); font-weight: 400; }
+  .chip.picked { outline: 3px solid var(--moss); outline-offset: 1px; }
+  .chip:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid var(--moss); outline-offset: 2px; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; color: var(--slate); font-size: 13px; margin: 10px 0 20px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .swatch { width: 14px; height: 14px; border-radius: 2px; border: 1px solid var(--sage); background: var(--paper); display: inline-block; }
+  .swatch.week { background: var(--mist); border-color: var(--moss); }
+  .swatch.day { background: var(--pine); border-color: var(--pine); }
+  .swatch.off { border-style: dashed; }
+
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 12px 0; border-top: 1px solid var(--sage); }
+  .controls label { font-size: 14px; color: var(--slate); display: inline-flex; align-items: center; gap: 6px; }
+  .controls input[type="search"], .controls select {
+    font: inherit; font-size: 14px; color: var(--ink);
+    padding: 6px 8px; border: 1px solid var(--sage); border-radius: 3px; background: var(--paper);
+  }
+  .controls input[type="search"] { width: 230px; }
+  .controls button {
+    font: inherit; font-size: 14px; padding: 6px 12px; cursor: pointer;
+    color: var(--pine); background: var(--paper); border: 1px solid var(--pine); border-radius: 3px;
+  }
+  .count { margin-left: auto; color: var(--slate); font-size: 14px; }
+
+  .tape { overflow-x: auto; border: 1px solid var(--sage); border-radius: 3px; }
+  table { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 14px; }
+  thead th { position: sticky; top: 0; background: var(--pine); color: #FFFFFF; text-align: left; font-weight: 700; padding: 8px 10px; white-space: nowrap; }
+  tbody td { padding: 7px 10px; border-top: 1px solid var(--sage); vertical-align: top; }
+  tbody tr:nth-child(even) td { background: var(--mist); }
+  td.when { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.tk { font-weight: 700; white-space: nowrap; }
+  td.form { white-space: nowrap; }
+  tr.routine td { color: var(--slate); }
+  tr.routine td.tk { color: var(--ink); }
+  td.links { white-space: nowrap; }
+  td a, .foot a { color: var(--pine); }
+  .tag { font-size: 12px; color: var(--slate); margin-left: 6px; white-space: nowrap; }
+  .more { margin: 12px 0 0; }
+  .more button { font: inherit; font-size: 14px; padding: 7px 14px; cursor: pointer; color: #FFFFFF; background: var(--pine); border: 1px solid var(--pine); border-radius: 3px; }
+  .empty { padding: 18px 12px; color: var(--slate); }
+  .foot { margin-top: 22px; color: var(--slate); font-size: 13px; max-width: 78ch; }
+
+  @media (max-width: 640px) {
+    .page { padding: 16px 14px 32px; }
+    header.top h1 { font-size: 25px; }
+    .controls input[type="search"] { width: 100%; }
+    .count { margin-left: 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <h1>Coverage monitor</h1>
+    <div class="status" id="status">Loading</div>
+  </header>
+
+  <section class="board" id="board" aria-label="Coverage names by group"></section>
+  <div class="legend" id="legend" hidden>
+    <span><i class="swatch day"></i>Priority filing in the last 24 hours</span>
+    <span><i class="swatch week"></i>Any filing in the last 7 days</span>
+    <span><i class="swatch"></i>Nothing in the last 7 days</span>
+    <span><i class="swatch off"></i>Does not file with the SEC</span>
+  </div>
+
+  <div class="controls" id="controls" hidden>
+    <label>Find <input type="search" id="q" placeholder="Ticker or company" autocomplete="off"></label>
+    <label>Group <select id="grp"><option value="">All groups</option></select></label>
+    <label>Period
+      <select id="win">
+        <option value="1">Last 24 hours</option>
+        <option value="7" selected>Last 7 days</option>
+        <option value="30">Last 30 days</option>
+        <option value="0">Everything loaded</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="pri"> Priority filings only</label>
+    <button type="button" id="clear">Clear filters</button>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="tape" id="tape" hidden>
+    <table>
+      <thead><tr><th>SEC accepted</th><th>Ticker</th><th>Form</th><th>What it is</th><th>Company</th><th>Filing</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden></div>
+  </div>
+  <div class="more" id="more" hidden><button type="button" id="moreBtn">Show more</button></div>
+
+  <p class="foot" id="foot"></p>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var PAGE = 300;          // rows shown at a time
+  var DAYS_TO_LOAD = 46;   // daily files to read
+  var state = { names: [], items: [], zone: null, liveSince: null, picked: '', shown: PAGE };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function getJson(path) {
+    return fetch(path + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error(path + ' returned ' + r.status);
+      return r.json();
+    });
+  }
+
+  // Eastern time label for any moment, for example 12/16/26 4:08 p.m. ET
+  function easternLabel(ms) {
+    var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: '2-digit', month: 'numeric', day: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true }).formatToParts(new Date(ms));
+    var p = {};
+    parts.forEach(function (x) { p[x.type] = x.value; });
+    return p.month + '/' + p.day + '/' + p.year + ' ' + p.hour + ':' + p.minute + ' ' + (String(p.dayPeriod).toLowerCase().indexOf('p') === 0 ? 'p.m.' : 'a.m.') + ' ET';
+  }
+
+  // The SEC stamp as a real moment. If the monitor found the stamps to be Eastern clock time, shift to UTC.
+  function stampMs(it) {
+    var ms = Date.parse(it.accepted);
+    if (isNaN(ms)) ms = Date.parse(it.filingDate + 'T12:00:00Z');
+    if (state.zone === 'ET') ms += 5 * 3600 * 1000;
+    return ms;
+  }
+
+  function load() {
+    return getJson('data/coverage.json').then(function (cov) {
+      state.names = cov.names || [];
+      state.zone = cov.zone || null;
+      state.liveSince = cov.liveSince || null;
+      return Promise.all([
+        getJson('data/edgar/report.json').catch(function () { return null; }),
+        getJson('data/edgar/feed/index.json').catch(function () { return { days: [] }; })
+      ]);
+    }).then(function (res) {
+      var report = res[0], index = res[1];
+      var days = (index.days || []).slice().sort().reverse().slice(0, DAYS_TO_LOAD);
+      return Promise.all(days.map(function (d) {
+        return getJson('data/edgar/feed/' + d + '.json').catch(function () { return []; });
+      })).then(function (lists) {
+        var seen = {}, items = [];
+        lists.forEach(function (list) {
+          (list || []).forEach(function (it) {
+            if (!it || !it.accession || seen[it.accession]) return;
+            seen[it.accession] = true;
+            it.ms = stampMs(it);
+            it.when = it.acceptedEt || easternLabel(it.ms);
+            items.push(it);
+          });
+        });
+        items.sort(function (a, b) { return b.ms - a.ms; });
+        state.items = items;
+        return report;
+      });
+    });
+  }
+
+  function renderStatus(report) {
+    var bits = [];
+    if (report && report.ranAt) {
+      var ran = Date.parse(report.ranAt);
+      var ageMin = Math.round((Date.now() - ran) / 60000);
+      // Only warn inside the hours the monitor is scheduled to run (weekdays, roughly 7 a.m. to 7 p.m. Eastern).
+      var nowUtc = new Date();
+      var weekday = nowUtc.getUTCDay() >= 1 && nowUtc.getUTCDay() <= 5;
+      var late = weekday && nowUtc.getUTCHours() >= 12 && ageMin > 90;
+      bits.push('Last checked <strong>' + esc(easternLabel(ran)) + '</strong>' + (late ? ' <span class="stale">(over 90 minutes ago, check the Actions tab)</span>' : ''));
+      if (report.errors && report.errors.length) bits.push('<span class="stale">' + report.errors.length + ' names could not be read on the last check</span>');
+    }
+    if (state.liveSince) bits.push('Live since ' + esc(easternLabel(Date.parse(state.liveSince)).split(' ')[0]));
+    $('status').innerHTML = bits.join(' &nbsp;|&nbsp; ') || 'No run recorded yet';
+  }
+
+  function renderBoard() {
+    var now = Date.now(), dayMs = 86400000;
+    var byT = {};
+    state.items.forEach(function (it) { (byT[it.t] = byT[it.t] || []).push(it); });
+    var groups = [], seen = {};
+    state.names.forEach(function (n) { if (!seen[n.group]) { seen[n.group] = true; groups.push(n.group); } });
+    var html = groups.map(function (g) {
+      var chips = state.names.filter(function (n) { return n.group === g; }).map(function (n) {
+        var list = byT[n.t] || [];
+        var cls = 'chip', tip = String(n.company || n.t).replace(/\.$/, '');
+        if (!n.onEdgar) {
+          cls += ' off';
+          tip += '. ' + (n.note || 'Does not file with the SEC');
+        } else {
+          var lastPri = null;
+          for (var i = 0; i < list.length; i++) { if (list[i].priority) { lastPri = list[i]; break; } }
+          if (lastPri && now - lastPri.ms <= dayMs) cls += ' day';
+          else if (list.length && now - list[0].ms <= 7 * dayMs) cls += ' week';
+          tip += lastPri ? '. Last priority filing ' + lastPri.form + ', ' + lastPri.what + ', ' + lastPri.when : '. No priority filing loaded';
+        }
+        if (state.picked === n.t) cls += ' picked';
+        return '<button type="button" class="' + cls + '" data-t="' + esc(n.t) + '" title="' + esc(tip) + '" aria-pressed="' + (state.picked === n.t) + '">' + esc(n.t) + '</button>';
+      }).join('');
+      return '<div class="group"><h2>' + esc(g) + '</h2><div class="chips">' + chips + '</div></div>';
+    }).join('');
+    $('board').innerHTML = html;
+    $('legend').hidden = false;
+  }
+
+  function filtered() {
+    var q = $('q').value.trim().toLowerCase();
+    var grp = $('grp').value;
+    var win = Number($('win').value);
+    var pri = $('pri').checked;
+    var cutoff = win ? Date.now() - win * 86400000 : 0;
+    return state.items.filter(function (it) {
+      if (state.picked && it.t !== state.picked) return false;
+      if (grp && it.group !== grp) return false;
+      if (pri && !it.priority) return false;
+      if (cutoff && it.ms < cutoff) return false;
+      if (q && (it.t + ' ' + it.company).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+  }
+
+  function renderTape() {
+    var list = filtered();
+    var shown = list.slice(0, state.shown);
+    $('rows').innerHTML = shown.map(function (it) {
+      return '<tr class="' + (it.priority ? 'priority' : 'routine') + '">' +
+        '<td class="when">' + esc(it.when) + '</td>' +
+        '<td class="tk">' + esc(it.t) + '</td>' +
+        '<td class="form">' + esc(it.form) + '</td>' +
+        '<td>' + esc(it.what) + (it.history ? '<span class="tag">before the monitor went live</span>' : '') + '</td>' +
+        '<td>' + esc(it.company) + '</td>' +
+        '<td class="links"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">Open</a> | <a href="' + esc(it.indexUrl) + '" target="_blank" rel="noopener">All files</a></td>' +
+        '</tr>';
+    }).join('');
+    var empty = $('empty');
+    if (!list.length) {
+      empty.hidden = false;
+      empty.textContent = state.items.length
+        ? 'No filings match these filters. Widen the period or clear the filters.'
+        : 'No filings loaded yet. The page fills in after the next scheduled check.';
+    } else {
+      empty.hidden = true;
+    }
+    $('count').textContent = list.length ? 'Showing ' + shown.length.toLocaleString('en-US') + ' of ' + list.length.toLocaleString('en-US') + ' filings' + (state.picked ? ' for ' + state.picked : '') : '';
+    $('more').hidden = list.length <= state.shown;
+  }
+
+  function wire() {
+    var groups = [], seen = {};
+    state.names.forEach(function (n) { if (!seen[n.group]) { seen[n.group] = true; groups.push(n.group); } });
+    $('grp').innerHTML = '<option value="">All groups</option>' + groups.map(function (g) { return '<option>' + esc(g) + '</option>'; }).join('');
+    ['q', 'grp', 'win', 'pri'].forEach(function (id) {
+      $(id).addEventListener(id === 'q' ? 'input' : 'change', function () { state.shown = PAGE; renderTape(); });
+    });
+    $('clear').addEventListener('click', function () {
+      $('q').value = ''; $('grp').value = ''; $('win').value = '7'; $('pri').checked = false;
+      state.picked = ''; state.shown = PAGE; renderBoard(); renderTape();
+    });
+    $('moreBtn').addEventListener('click', function () { state.shown += PAGE; renderTape(); });
+    $('board').addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('.chip') : null;
+      if (!b) return;
+      var t = b.getAttribute('data-t');
+      state.picked = state.picked === t ? '' : t;
+      if (state.picked) $('win').value = '0';
+      state.shown = PAGE;
+      renderBoard(); renderTape();
+    });
+    $('controls').hidden = false;
+    $('tape').hidden = false;
+  }
+
+  load().then(function (report) {
+    renderStatus(report);
+    wire();
+    renderBoard();
+    renderTape();
+    var onEdgar = state.names.filter(function (n) { return n.onEdgar; }).length;
+    $('foot').innerHTML = 'Source is SEC EDGAR. ' + onEdgar + ' of ' + state.names.length + ' names file with the SEC and are checked every 15 minutes on weekdays. Times are when the SEC accepted the filing, shown in Eastern time. Priority filings are 8-Ks, 10-Qs, 10-Ks, 6-Ks, offering documents, 13Ds, tender offers, proxy statements and late or delisting notices. Everything else, such as insider forms and 13Gs, is routine. Refresh the page to load the latest check.';
+  }).catch(function (err) {
+    $('status').textContent = 'Could not load the monitor data';
+    $('foot').textContent = 'The page could not read data/coverage.json (' + err.message + '). It is written by the EDGAR alerts workflow, so check that the workflow has run since this page was added.';
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T20:41:16.869Z",
+ "fetchedAt": "2026-12-17T20:45:13.479Z",
  "map": {
   "WELL": {
    "cik": "0000766704",
@@ -85,17 +85,13 @@
    "cik": "0001360604",
    "title": "Healthcare Realty Trust Inc"
   },
-  "CHE": {
-   "cik": "0000019584",
-   "title": "CHEMED CORP"
-  },
   "ARE": {
    "cik": "0001035443",
    "title": "ALEXANDRIA REAL ESTATE EQUITIES, INC."
   },
-  "RDNT": {
-   "cik": "0000790526",
-   "title": "RadNet, Inc."
+  "CHE": {
+   "cik": "0000019584",
+   "title": "CHEMED CORP"
   },
   "LFST": {
    "cik": "0001845257",
@@ -105,13 +101,17 @@
    "cik": "0002014596",
    "title": "Concentra Group Holdings Parent, Inc."
   },
-  "DOCS": {
-   "cik": "0001516513",
-   "title": "Doximity, Inc."
+  "RDNT": {
+   "cik": "0000790526",
+   "title": "RadNet, Inc."
   },
   "WAY": {
    "cik": "0001990354",
    "title": "Waystar Holding Corp."
+  },
+  "DOCS": {
+   "cik": "0001516513",
+   "title": "Doximity, Inc."
   },
   "PRVA": {
    "cik": "0001759655",
@@ -137,13 +137,13 @@
    "cik": "0001832332",
    "title": "Aveanna Healthcare Holdings, Inc."
   },
-  "BKD": {
-   "cik": "0001332349",
-   "title": "Brookdale Senior Living Inc."
-  },
   "ARDT": {
    "cik": "0001756655",
    "title": "Ardent Health, Inc."
+  },
+  "BKD": {
+   "cik": "0001332349",
+   "title": "Brookdale Senior Living Inc."
   },
   "ADUS": {
    "cik": "0001468328",
@@ -153,13 +153,13 @@
    "cik": "0001801170",
    "title": "CLOVER HEALTH INVESTMENTS, CORP. /DE"
   },
-  "FTRE": {
-   "cik": "0001965040",
-   "title": "Fortrea Holdings Inc."
-  },
   "SNDA": {
    "cik": "0001043000",
    "title": "SONIDA SENIOR LIVING, INC."
+  },
+  "FTRE": {
+   "cik": "0001965040",
+   "title": "Fortrea Holdings Inc."
   },
   "AGL": {
    "cik": "0001831097",
@@ -173,21 +173,21 @@
    "cik": "0000926326",
    "title": "OMNICELL, INC."
   },
-  "ASTH": {
-   "cik": "0001083446",
-   "title": "Astrana Health, Inc."
-  },
-  "USPH": {
-   "cik": "0000885978",
-   "title": "U S PHYSICAL THERAPY INC /NV"
-  },
   "LMRI": {
    "cik": "0002071288",
    "title": "Lumexa Imaging Holdings, Inc."
   },
+  "ASTH": {
+   "cik": "0001083446",
+   "title": "Astrana Health, Inc."
+  },
   "TDOC": {
    "cik": "0001477449",
    "title": "Teladoc Health, Inc."
+  },
+  "USPH": {
+   "cik": "0000885978",
+   "title": "U S PHYSICAL THERAPY INC /NV"
   },
   "ALHC": {
    "cik": "0001832466",
@@ -205,13 +205,13 @@
    "cik": "0001142750",
    "title": "AMN HEALTHCARE SERVICES INC"
   },
-  "NUTX": {
-   "cik": "0001479681",
-   "title": "Nutex Health Inc."
-  },
   "MPT": {
    "cik": "0001287865",
    "title": "MEDICAL PROPERTIES TRUST INC"
+  },
+  "NUTX": {
+   "cik": "0001479681",
+   "title": "Nutex Health Inc."
   },
   "AHCO": {
    "cik": "0001725255",

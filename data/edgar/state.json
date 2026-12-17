@@ -3,7 +3,25 @@
  "baselineAt": "2026-12-16T20:41:16.111Z",
  "zone": "UTC",
  "pendingAlerts": [],
- "digestQueue": [],
+ "digestQueue": [
+  {
+   "t": "ARE",
+   "group": "Healthcare REITs",
+   "company": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+   "cik": "0001035443",
+   "form": "144",
+   "what": "Notice of proposed insider sale",
+   "items": "",
+   "priority": false,
+   "filingDate": "2026-12-17",
+   "accepted": "2026-12-17T16:58:07.000Z",
+   "accession": "0001959173-26-008890",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035443/000195917326008890/xsl144X01/primary_doc.xml",
+   "indexUrl": "https://www.sec.gov/Archives/edgar/data/1035443/000195917326008890/0001959173-26-008890-index.htm",
+   "detectedAt": "2026-12-17T20:45:12.960Z",
+   "acceptedEt": "12/17/26 11:58 a.m. ET"
+  }
+ ],
  "lastDigest": "2026-12-17",
  "historyLoadedAt": "2026-12-16T20:58:58.946Z"
 }

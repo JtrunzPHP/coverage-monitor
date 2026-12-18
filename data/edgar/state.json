@@ -3,7 +3,25 @@
  "baselineAt": "2026-12-16T20:41:16.111Z",
  "zone": "UTC",
  "pendingAlerts": [],
- "digestQueue": [],
+ "digestQueue": [
+  {
+   "t": "CON",
+   "group": "Physician/facility management/staffing",
+   "company": "Concentra Group Holdings Parent, Inc.",
+   "cik": "0002014596",
+   "form": "144",
+   "what": "Notice of proposed insider sale",
+   "items": "",
+   "priority": false,
+   "filingDate": "2026-12-18",
+   "accepted": "2026-12-18T20:26:53.000Z",
+   "accession": "0001959173-26-008921",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014596/000195917326008921/xsl144X01/primary_doc.xml",
+   "indexUrl": "https://www.sec.gov/Archives/edgar/data/2014596/000195917326008921/0001959173-26-008921-index.htm",
+   "detectedAt": "2026-12-18T20:39:13.730Z",
+   "acceptedEt": "12/18/26 3:26 p.m. ET"
+  }
+ ],
  "lastDigest": "2026-12-18",
  "historyLoadedAt": "2026-12-16T20:58:58.946Z"
 }

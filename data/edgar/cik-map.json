@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T20:45:13.479Z",
+ "fetchedAt": "2026-12-18T23:57:01.823Z",
  "map": {
   "WELL": {
    "cik": "0000766704",
@@ -25,21 +25,21 @@
    "cik": "0001555280",
    "title": "Zoetis Inc."
   },
-  "DOC": {
-   "cik": "0000765880",
-   "title": "HEALTHPEAK PROPERTIES, INC."
-  },
   "AHR": {
    "cik": "0001632970",
    "title": "American Healthcare REIT, Inc."
   },
-  "ELAN": {
-   "cik": "0001739104",
-   "title": "Elanco Animal Health Inc"
+  "DOC": {
+   "cik": "0000765880",
+   "title": "HEALTHPEAK PROPERTIES, INC."
   },
   "BTSG": {
    "cik": "0001865782",
    "title": "BrightSpring Health Services, Inc."
+  },
+  "ELAN": {
+   "cik": "0001739104",
+   "title": "Elanco Animal Health Inc"
   },
   "EHC": {
    "cik": "0000785161",
@@ -57,29 +57,29 @@
    "cik": "0001333141",
    "title": "Fresenius Medical Care AG"
   },
-  "CTRE": {
-   "cik": "0001590717",
-   "title": "CareTrust REIT, Inc."
+  "HNGE": {
+   "cik": "0001673743",
+   "title": "Hinge Health, Inc."
   },
   "DVA": {
    "cik": "0000927066",
    "title": "DAVITA INC."
   },
-  "HNGE": {
-   "cik": "0001673743",
-   "title": "Hinge Health, Inc."
+  "CTRE": {
+   "cik": "0001590717",
+   "title": "CareTrust REIT, Inc."
   },
   "HQY": {
    "cik": "0001428336",
    "title": "HEALTHEQUITY, INC."
   },
-  "PACS": {
-   "cik": "0002001184",
-   "title": "PACS Group, Inc."
-  },
   "OSCR": {
    "cik": "0001568651",
    "title": "Oscar Health, Inc."
+  },
+  "PACS": {
+   "cik": "0002001184",
+   "title": "PACS Group, Inc."
   },
   "HR": {
    "cik": "0001360604",
@@ -101,13 +101,13 @@
    "cik": "0002014596",
    "title": "Concentra Group Holdings Parent, Inc."
   },
-  "RDNT": {
-   "cik": "0000790526",
-   "title": "RadNet, Inc."
-  },
   "WAY": {
    "cik": "0001990354",
    "title": "Waystar Holding Corp."
+  },
+  "RDNT": {
+   "cik": "0000790526",
+   "title": "RadNet, Inc."
   },
   "DOCS": {
    "cik": "0001516513",
@@ -145,21 +145,21 @@
    "cik": "0001332349",
    "title": "Brookdale Senior Living Inc."
   },
-  "ADUS": {
-   "cik": "0001468328",
-   "title": "Addus HomeCare Corp"
-  },
   "CLOV": {
    "cik": "0001801170",
    "title": "CLOVER HEALTH INVESTMENTS, CORP. /DE"
   },
-  "SNDA": {
-   "cik": "0001043000",
-   "title": "SONIDA SENIOR LIVING, INC."
+  "ADUS": {
+   "cik": "0001468328",
+   "title": "Addus HomeCare Corp"
   },
   "FTRE": {
    "cik": "0001965040",
    "title": "Fortrea Holdings Inc."
+  },
+  "SNDA": {
+   "cik": "0001043000",
+   "title": "SONIDA SENIOR LIVING, INC."
   },
   "AGL": {
    "cik": "0001831097",
@@ -169,9 +169,9 @@
    "cik": "0001827090",
    "title": "Certara, Inc."
   },
-  "OMCL": {
-   "cik": "0000926326",
-   "title": "OMNICELL, INC."
+  "TDOC": {
+   "cik": "0001477449",
+   "title": "Teladoc Health, Inc."
   },
   "LMRI": {
    "cik": "0002071288",
@@ -181,29 +181,29 @@
    "cik": "0001083446",
    "title": "Astrana Health, Inc."
   },
-  "TDOC": {
-   "cik": "0001477449",
-   "title": "Teladoc Health, Inc."
+  "ALHC": {
+   "cik": "0001832466",
+   "title": "Alignment Healthcare, Inc."
+  },
+  "OMCL": {
+   "cik": "0000926326",
+   "title": "OMNICELL, INC."
   },
   "USPH": {
    "cik": "0000885978",
    "title": "U S PHYSICAL THERAPY INC /NV"
   },
-  "ALHC": {
-   "cik": "0001832466",
-   "title": "Alignment Healthcare, Inc."
-  },
   "INNV": {
    "cik": "0001834376",
    "title": "InnovAge Holding Corp."
   },
-  "PNTG": {
-   "cik": "0001766400",
-   "title": "Pennant Group, Inc."
-  },
   "AMN": {
    "cik": "0001142750",
    "title": "AMN HEALTHCARE SERVICES INC"
+  },
+  "PNTG": {
+   "cik": "0001766400",
+   "title": "Pennant Group, Inc."
   },
   "MPT": {
    "cik": "0001287865",
@@ -225,21 +225,21 @@
    "cik": "0001898718",
    "title": "GMR Solutions Inc."
   },
-  "CCSI": {
-   "cik": "0001866633",
-   "title": "Consensus Cloud Solutions, Inc."
-  },
   "OMDA": {
    "cik": "0001611115",
    "title": "Omada Health, Inc."
+  },
+  "GDRX": {
+   "cik": "0001809519",
+   "title": "GoodRx Holdings, Inc."
   },
   "PHR": {
    "cik": "0001412408",
    "title": "Phreesia, Inc."
   },
-  "GDRX": {
-   "cik": "0001809519",
-   "title": "GoodRx Holdings, Inc."
+  "CCSI": {
+   "cik": "0001866633",
+   "title": "Consensus Cloud Solutions, Inc."
   },
   "EVH": {
    "cik": "0001628908",
@@ -257,13 +257,13 @@
    "cik": "0001393584",
    "title": "American Well Corp"
   },
-  "DH": {
-   "cik": "0001861795",
-   "title": "Definitive Healthcare Corp."
-  },
   "OPRX": {
    "cik": "0001448431",
    "title": "OptimizeRx Corp"
+  },
+  "DH": {
+   "cik": "0001861795",
+   "title": "Definitive Healthcare Corp."
   },
   "HCAT": {
    "cik": "0001636422",

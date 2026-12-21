@@ -1,0 +1,36 @@
+[
+ {
+  "t": "DH",
+  "group": "HCIT",
+  "company": "Definitive Healthcare Corp.",
+  "cik": "0001861795",
+  "form": "DEFA14A",
+  "what": "Additional proxy material",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-12-21",
+  "accepted": "2026-12-21T12:05:04.000Z",
+  "accession": "0001193125-26-503986",
+  "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503986/d145756ddefa14a.htm",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503986/0001193125-26-503986-index.htm",
+  "detectedAt": "2026-12-21T19:46:58.379Z",
+  "acceptedEt": "12/21/26 7:05 a.m. ET"
+ },
+ {
+  "t": "DH",
+  "group": "HCIT",
+  "company": "Definitive Healthcare Corp.",
+  "cik": "0001861795",
+  "form": "8-K",
+  "what": "Other events",
+  "items": "8.01,9.01",
+  "priority": true,
+  "filingDate": "2026-12-21",
+  "accepted": "2026-12-21T12:01:43.000Z",
+  "accession": "0001193125-26-503982",
+  "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503982/d145756d8k.htm",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503982/0001193125-26-503982-index.htm",
+  "detectedAt": "2026-12-21T19:46:58.379Z",
+  "acceptedEt": "12/21/26 7:01 a.m. ET"
+ }
+]

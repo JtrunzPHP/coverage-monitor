@@ -1,5 +1,22 @@
 [
  {
+  "t": "PRVA",
+  "group": "Emerging risk provider",
+  "company": "Privia Health Group, Inc.",
+  "cik": "0001759655",
+  "form": "144",
+  "what": "Notice of proposed insider sale",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-12-23",
+  "accepted": "2026-12-23T15:49:28.000Z",
+  "accession": "0001959173-26-008974",
+  "url": "https://www.sec.gov/Archives/edgar/data/1759655/000195917326008974/xsl144X01/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1759655/000195917326008974/0001959173-26-008974-index.htm",
+  "detectedAt": "2026-12-23T17:12:56.433Z",
+  "acceptedEt": "12/23/26 10:49 a.m. ET"
+ },
+ {
   "t": "CLOV",
   "group": "Emerging payor",
   "company": "CLOVER HEALTH INVESTMENTS, CORP. /DE",
@@ -1681,22 +1698,5 @@
   "indexUrl": "https://www.sec.gov/Archives/edgar/data/1124524/000110465926137970/0001104659-26-137970-index.htm",
   "detectedAt": "2026-12-17T01:38:35.724Z",
   "acceptedEt": "12/16/26 7:17 p.m. ET"
- },
- {
-  "t": "LFST",
-  "group": "Health/behavioral services",
-  "company": "LifeStance Health Group, Inc.",
-  "cik": "0001845257",
-  "form": "144",
-  "what": "Notice of proposed insider sale",
-  "items": "",
-  "priority": false,
-  "filingDate": "2026-12-16",
-  "accepted": "2026-12-16T21:22:41.000Z",
-  "accession": "0001959173-26-008875",
-  "url": "https://www.sec.gov/Archives/edgar/data/1845257/000195917326008875/xsl144X01/primary_doc.xml",
-  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1845257/000195917326008875/0001959173-26-008875-index.htm",
-  "detectedAt": "2026-12-17T01:38:35.724Z",
-  "acceptedEt": "12/16/26 4:22 p.m. ET"
  }
 ]

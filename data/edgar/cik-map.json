@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T22:25:31.119Z",
+ "fetchedAt": "2026-12-24T02:29:40.855Z",
  "map": {
   "WELL": {
    "cik": "0000766704",
@@ -69,6 +69,10 @@
    "cik": "0001590717",
    "title": "CareTrust REIT, Inc."
   },
+  "OSCR": {
+   "cik": "0001568651",
+   "title": "Oscar Health, Inc."
+  },
   "HQY": {
    "cik": "0001428336",
    "title": "HEALTHEQUITY, INC."
@@ -76,10 +80,6 @@
   "PACS": {
    "cik": "0002001184",
    "title": "PACS Group, Inc."
-  },
-  "OSCR": {
-   "cik": "0001568651",
-   "title": "Oscar Health, Inc."
   },
   "HR": {
    "cik": "0001360604",
@@ -101,13 +101,13 @@
    "cik": "0002014596",
    "title": "Concentra Group Holdings Parent, Inc."
   },
-  "WAY": {
-   "cik": "0001990354",
-   "title": "Waystar Holding Corp."
-  },
   "DOCS": {
    "cik": "0001516513",
    "title": "Doximity, Inc."
+  },
+  "WAY": {
+   "cik": "0001990354",
+   "title": "Waystar Holding Corp."
   },
   "RDNT": {
    "cik": "0000790526",
@@ -125,13 +125,13 @@
    "cik": "0001520697",
    "title": "Acadia Healthcare Company, Inc."
   },
-  "HIMS": {
-   "cik": "0001773751",
-   "title": "Hims & Hers Health, Inc."
-  },
   "NHI": {
    "cik": "0000877860",
    "title": "NATIONAL HEALTH INVESTORS INC"
+  },
+  "HIMS": {
+   "cik": "0001773751",
+   "title": "Hims & Hers Health, Inc."
   },
   "AVAH": {
    "cik": "0001832332",
@@ -145,61 +145,57 @@
    "cik": "0001332349",
    "title": "Brookdale Senior Living Inc."
   },
-  "ADUS": {
-   "cik": "0001468328",
-   "title": "Addus HomeCare Corp"
+  "FTRE": {
+   "cik": "0001965040",
+   "title": "Fortrea Holdings Inc."
   },
   "CLOV": {
    "cik": "0001801170",
    "title": "CLOVER HEALTH INVESTMENTS, CORP. /DE"
   },
-  "FTRE": {
-   "cik": "0001965040",
-   "title": "Fortrea Holdings Inc."
+  "ADUS": {
+   "cik": "0001468328",
+   "title": "Addus HomeCare Corp"
   },
   "SNDA": {
    "cik": "0001043000",
    "title": "SONIDA SENIOR LIVING, INC."
   },
-  "AGL": {
-   "cik": "0001831097",
-   "title": "agilon health, inc."
-  },
   "CERT": {
    "cik": "0001827090",
    "title": "Certara, Inc."
+  },
+  "AGL": {
+   "cik": "0001831097",
+   "title": "agilon health, inc."
   },
   "TDOC": {
    "cik": "0001477449",
    "title": "Teladoc Health, Inc."
   },
-  "LMRI": {
-   "cik": "0002071288",
-   "title": "Lumexa Imaging Holdings, Inc."
+  "USPH": {
+   "cik": "0000885978",
+   "title": "U S PHYSICAL THERAPY INC /NV"
   },
   "OMCL": {
    "cik": "0000926326",
    "title": "OMNICELL, INC."
   },
-  "ASTH": {
-   "cik": "0001083446",
-   "title": "Astrana Health, Inc."
-  },
-  "USPH": {
-   "cik": "0000885978",
-   "title": "U S PHYSICAL THERAPY INC /NV"
+  "LMRI": {
+   "cik": "0002071288",
+   "title": "Lumexa Imaging Holdings, Inc."
   },
   "ALHC": {
    "cik": "0001832466",
    "title": "Alignment Healthcare, Inc."
   },
+  "ASTH": {
+   "cik": "0001083446",
+   "title": "Astrana Health, Inc."
+  },
   "INNV": {
    "cik": "0001834376",
    "title": "InnovAge Holding Corp."
-  },
-  "MPT": {
-   "cik": "0001287865",
-   "title": "MEDICAL PROPERTIES TRUST INC"
   },
   "AMN": {
    "cik": "0001142750",
@@ -208,6 +204,10 @@
   "PNTG": {
    "cik": "0001766400",
    "title": "Pennant Group, Inc."
+  },
+  "MPT": {
+   "cik": "0001287865",
+   "title": "MEDICAL PROPERTIES TRUST INC"
   },
   "NUTX": {
    "cik": "0001479681",
@@ -225,6 +225,10 @@
    "cik": "0001898718",
    "title": "GMR Solutions Inc."
   },
+  "GDRX": {
+   "cik": "0001809519",
+   "title": "GoodRx Holdings, Inc."
+  },
   "OMDA": {
    "cik": "0001611115",
    "title": "Omada Health, Inc."
@@ -232,10 +236,6 @@
   "PHR": {
    "cik": "0001412408",
    "title": "Phreesia, Inc."
-  },
-  "GDRX": {
-   "cik": "0001809519",
-   "title": "GoodRx Holdings, Inc."
   },
   "CCSI": {
    "cik": "0001866633",
@@ -245,13 +245,13 @@
    "cik": "0001628908",
    "title": "Evolent Health, Inc."
   },
-  "STLN": {
-   "cik": "0001799191",
-   "title": "Starling Oncology, Inc."
-  },
   "CTEV": {
    "cik": "0001793229",
    "title": "Claritev Corp"
+  },
+  "STLN": {
+   "cik": "0001799191",
+   "title": "Starling Oncology, Inc."
   },
   "AMWL": {
    "cik": "0001393584",

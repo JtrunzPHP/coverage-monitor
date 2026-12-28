@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-27T19:06:28.820Z",
+ "ranAt": "2026-12-28T20:46:34.226Z",
  "firstRun": false,
  "resolved": 67,
  "unresolved": [],
@@ -17,9 +17,9 @@
  ],
  "baselined": [],
  "newPriority": 0,
- "newRoutine": 0,
+ "newRoutine": 1,
  "alertEmail": null,
- "digestEmail": null,
+ "digestEmail": true,
  "zone": "UTC",
  "zoneEvidence": null,
  "errors": []

@@ -1,5 +1,22 @@
 [
  {
+  "t": "PRVA",
+  "group": "Emerging risk provider",
+  "company": "Privia Health Group, Inc.",
+  "cik": "0001759655",
+  "form": "4",
+  "what": "Insider transaction",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-12-28",
+  "accepted": "2026-12-28T11:54:51.000Z",
+  "accession": "0001858398-26-000016",
+  "url": "https://www.sec.gov/Archives/edgar/data/1759655/000185839826000016/xslF345X06/wk-form4_1798458888.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1759655/000185839826000016/0001858398-26-000016-index.htm",
+  "detectedAt": "2026-12-28T20:46:34.226Z",
+  "acceptedEt": "12/28/26 6:54 a.m. ET"
+ },
+ {
   "t": "OPRX",
   "group": "HCIT",
   "company": "OptimizeRx Corp",
@@ -1679,23 +1696,6 @@
   "accession": "0000905148-26-005370",
   "url": "https://www.sec.gov/Archives/edgar/data/2071288/000090514826005370/xslF345X06/form4.xml",
   "indexUrl": "https://www.sec.gov/Archives/edgar/data/2071288/000090514826005370/0000905148-26-005370-index.htm",
-  "detectedAt": "2026-12-17T05:41:05.771Z",
-  "acceptedEt": "12/16/26 9:35 p.m. ET"
- },
- {
-  "t": "LMRI",
-  "group": "Physician/facility management/staffing",
-  "company": "Lumexa Imaging Holdings, Inc.",
-  "cik": "0002071288",
-  "form": "4",
-  "what": "Insider transaction",
-  "items": "",
-  "priority": false,
-  "filingDate": "2026-12-16",
-  "accepted": "2026-12-17T02:35:19.000Z",
-  "accession": "0000905148-26-005372",
-  "url": "https://www.sec.gov/Archives/edgar/data/2071288/000090514826005372/xslF345X06/form4.xml",
-  "indexUrl": "https://www.sec.gov/Archives/edgar/data/2071288/000090514826005372/0000905148-26-005372-index.htm",
   "detectedAt": "2026-12-17T05:41:05.771Z",
   "acceptedEt": "12/16/26 9:35 p.m. ET"
  }

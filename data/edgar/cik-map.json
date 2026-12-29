@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T20:46:34.905Z",
+ "fetchedAt": "2026-12-29T23:29:04.087Z",
  "map": {
   "WELL": {
    "cik": "0000766704",
@@ -69,10 +69,6 @@
    "cik": "0001590717",
    "title": "CareTrust REIT, Inc."
   },
-  "OSCR": {
-   "cik": "0001568651",
-   "title": "Oscar Health, Inc."
-  },
   "HQY": {
    "cik": "0001428336",
    "title": "HEALTHEQUITY, INC."
@@ -80,6 +76,10 @@
   "PACS": {
    "cik": "0002001184",
    "title": "PACS Group, Inc."
+  },
+  "OSCR": {
+   "cik": "0001568651",
+   "title": "Oscar Health, Inc."
   },
   "HR": {
    "cik": "0001360604",
@@ -93,41 +93,41 @@
    "cik": "0000019584",
    "title": "CHEMED CORP"
   },
-  "LFST": {
-   "cik": "0001845257",
-   "title": "LifeStance Health Group, Inc."
-  },
   "CON": {
    "cik": "0002014596",
    "title": "Concentra Group Holdings Parent, Inc."
   },
-  "DOCS": {
-   "cik": "0001516513",
-   "title": "Doximity, Inc."
+  "LFST": {
+   "cik": "0001845257",
+   "title": "LifeStance Health Group, Inc."
   },
   "WAY": {
    "cik": "0001990354",
    "title": "Waystar Holding Corp."
   },
+  "DOCS": {
+   "cik": "0001516513",
+   "title": "Doximity, Inc."
+  },
   "RDNT": {
    "cik": "0000790526",
    "title": "RadNet, Inc."
-  },
-  "PRVA": {
-   "cik": "0001759655",
-   "title": "Privia Health Group, Inc."
-  },
-  "GRDN": {
-   "cik": "0001802255",
-   "title": "Guardian Pharmacy Services, Inc."
   },
   "ACHC": {
    "cik": "0001520697",
    "title": "Acadia Healthcare Company, Inc."
   },
+  "PRVA": {
+   "cik": "0001759655",
+   "title": "Privia Health Group, Inc."
+  },
   "NHI": {
    "cik": "0000877860",
    "title": "NATIONAL HEALTH INVESTORS INC"
+  },
+  "GRDN": {
+   "cik": "0001802255",
+   "title": "Guardian Pharmacy Services, Inc."
   },
   "HIMS": {
    "cik": "0001773751",
@@ -137,25 +137,25 @@
    "cik": "0001832332",
    "title": "Aveanna Healthcare Holdings, Inc."
   },
-  "ARDT": {
-   "cik": "0001756655",
-   "title": "Ardent Health, Inc."
-  },
   "BKD": {
    "cik": "0001332349",
    "title": "Brookdale Senior Living Inc."
+  },
+  "ARDT": {
+   "cik": "0001756655",
+   "title": "Ardent Health, Inc."
   },
   "FTRE": {
    "cik": "0001965040",
    "title": "Fortrea Holdings Inc."
   },
-  "CLOV": {
-   "cik": "0001801170",
-   "title": "CLOVER HEALTH INVESTMENTS, CORP. /DE"
-  },
   "ADUS": {
    "cik": "0001468328",
    "title": "Addus HomeCare Corp"
+  },
+  "CLOV": {
+   "cik": "0001801170",
+   "title": "CLOVER HEALTH INVESTMENTS, CORP. /DE"
   },
   "SNDA": {
    "cik": "0001043000",
@@ -169,14 +169,6 @@
    "cik": "0001831097",
    "title": "agilon health, inc."
   },
-  "TDOC": {
-   "cik": "0001477449",
-   "title": "Teladoc Health, Inc."
-  },
-  "USPH": {
-   "cik": "0000885978",
-   "title": "U S PHYSICAL THERAPY INC /NV"
-  },
   "OMCL": {
    "cik": "0000926326",
    "title": "OMNICELL, INC."
@@ -184,6 +176,14 @@
   "LMRI": {
    "cik": "0002071288",
    "title": "Lumexa Imaging Holdings, Inc."
+  },
+  "TDOC": {
+   "cik": "0001477449",
+   "title": "Teladoc Health, Inc."
+  },
+  "USPH": {
+   "cik": "0000885978",
+   "title": "U S PHYSICAL THERAPY INC /NV"
   },
   "ALHC": {
    "cik": "0001832466",
@@ -197,25 +197,25 @@
    "cik": "0001834376",
    "title": "InnovAge Holding Corp."
   },
-  "AMN": {
-   "cik": "0001142750",
-   "title": "AMN HEALTHCARE SERVICES INC"
-  },
   "PNTG": {
    "cik": "0001766400",
    "title": "Pennant Group, Inc."
+  },
+  "AMN": {
+   "cik": "0001142750",
+   "title": "AMN HEALTHCARE SERVICES INC"
   },
   "MPT": {
    "cik": "0001287865",
    "title": "MEDICAL PROPERTIES TRUST INC"
   },
-  "NUTX": {
-   "cik": "0001479681",
-   "title": "Nutex Health Inc."
-  },
   "AHCO": {
    "cik": "0001725255",
    "title": "AdaptHealth Corp."
+  },
+  "NUTX": {
+   "cik": "0001479681",
+   "title": "Nutex Health Inc."
   },
   "CYRX": {
    "cik": "0001124524",

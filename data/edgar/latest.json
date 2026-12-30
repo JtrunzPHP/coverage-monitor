@@ -1,5 +1,22 @@
 [
  {
+  "t": "HCAT",
+  "group": "HCIT",
+  "company": "Health Catalyst, Inc.",
+  "cik": "0001636422",
+  "form": "SCHEDULE 13D/A",
+  "what": "Activist or 5% holder filing (13D) (amendment)",
+  "items": "",
+  "priority": true,
+  "filingDate": "2026-12-29",
+  "accepted": "2026-12-30T02:45:24.000Z",
+  "accession": "0000929638-26-004899",
+  "url": "https://www.sec.gov/Archives/edgar/data/1636422/000092963826004899/xslSCHEDULE_13D_X02/primary_doc.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1636422/000092963826004899/0000929638-26-004899-index.htm",
+  "detectedAt": "2026-12-30T03:43:20.841Z",
+  "acceptedEt": "12/29/26 9:45 p.m. ET"
+ },
+ {
   "t": "OPRX",
   "group": "HCIT",
   "company": "OptimizeRx Corp",
@@ -1681,22 +1698,5 @@
   "indexUrl": "https://www.sec.gov/Archives/edgar/data/1035443/000183903726000007/0001839037-26-000007-index.htm",
   "detectedAt": "2026-12-17T23:58:21.365Z",
   "acceptedEt": "12/17/26 5:15 p.m. ET"
- },
- {
-  "t": "ARE",
-  "group": "Healthcare REITs",
-  "company": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
-  "cik": "0001035443",
-  "form": "4",
-  "what": "Insider transaction",
-  "items": "",
-  "priority": false,
-  "filingDate": "2026-12-17",
-  "accepted": "2026-12-17T22:05:04.000Z",
-  "accession": "0001378406-26-000011",
-  "url": "https://www.sec.gov/Archives/edgar/data/1035443/000137840626000011/xslF345X06/wk-form4_1797545101.xml",
-  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1035443/000137840626000011/0001378406-26-000011-index.htm",
-  "detectedAt": "2026-12-17T23:58:21.365Z",
-  "acceptedEt": "12/17/26 5:05 p.m. ET"
  }
 ]

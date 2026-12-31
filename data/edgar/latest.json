@@ -1,5 +1,22 @@
 [
  {
+  "t": "AHR",
+  "group": "Healthcare REITs",
+  "company": "American Healthcare REIT, Inc.",
+  "cik": "0001632970",
+  "form": "4",
+  "what": "Insider transaction",
+  "items": "",
+  "priority": false,
+  "filingDate": "2026-12-31",
+  "accepted": "2026-12-31T21:15:08.000Z",
+  "accession": "0001193125-26-516395",
+  "url": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526516395/xslF345X06/ownership.xml",
+  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526516395/0001193125-26-516395-index.htm",
+  "detectedAt": "2026-12-31T23:03:19.829Z",
+  "acceptedEt": "12/31/26 4:15 p.m. ET"
+ },
+ {
   "t": "GRDN",
   "group": "Drug retail & pharmacy services",
   "company": "Guardian Pharmacy Services, Inc.",
@@ -1681,22 +1698,5 @@
   "indexUrl": "https://www.sec.gov/Archives/edgar/data/1673743/000206278126000031/0002062781-26-000031-index.htm",
   "detectedAt": "2026-12-17T23:58:21.365Z",
   "acceptedEt": "12/17/26 4:15 p.m. ET"
- },
- {
-  "t": "CCSI",
-  "group": "HCIT",
-  "company": "Consensus Cloud Solutions, Inc.",
-  "cik": "0001866633",
-  "form": "4",
-  "what": "Insider transaction",
-  "items": "",
-  "priority": false,
-  "filingDate": "2026-12-17",
-  "accepted": "2026-12-17T21:30:43.000Z",
-  "accession": "0001214659-26-015583",
-  "url": "https://www.sec.gov/Archives/edgar/data/1866633/000121465926015583/xslF345X06/marketforms-74561.xml",
-  "indexUrl": "https://www.sec.gov/Archives/edgar/data/1866633/000121465926015583/0001214659-26-015583-index.htm",
-  "detectedAt": "2026-12-17T23:58:21.365Z",
-  "acceptedEt": "12/17/26 4:30 p.m. ET"
  }
 ]

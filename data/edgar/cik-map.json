@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T03:39:57.153Z",
+ "fetchedAt": "2027-01-01T03:46:03.396Z",
  "map": {
   "WELL": {
    "cik": "0000766704",
@@ -101,13 +101,13 @@
    "cik": "0001845257",
    "title": "LifeStance Health Group, Inc."
   },
-  "WAY": {
-   "cik": "0001990354",
-   "title": "Waystar Holding Corp."
-  },
   "DOCS": {
    "cik": "0001516513",
    "title": "Doximity, Inc."
+  },
+  "WAY": {
+   "cik": "0001990354",
+   "title": "Waystar Holding Corp."
   },
   "RDNT": {
    "cik": "0000790526",
@@ -129,29 +129,29 @@
    "cik": "0000877860",
    "title": "NATIONAL HEALTH INVESTORS INC"
   },
-  "HIMS": {
-   "cik": "0001773751",
-   "title": "Hims & Hers Health, Inc."
-  },
   "AVAH": {
    "cik": "0001832332",
    "title": "Aveanna Healthcare Holdings, Inc."
   },
-  "BKD": {
-   "cik": "0001332349",
-   "title": "Brookdale Senior Living Inc."
+  "HIMS": {
+   "cik": "0001773751",
+   "title": "Hims & Hers Health, Inc."
   },
   "ARDT": {
    "cik": "0001756655",
    "title": "Ardent Health, Inc."
   },
-  "FTRE": {
-   "cik": "0001965040",
-   "title": "Fortrea Holdings Inc."
+  "BKD": {
+   "cik": "0001332349",
+   "title": "Brookdale Senior Living Inc."
   },
   "ADUS": {
    "cik": "0001468328",
    "title": "Addus HomeCare Corp"
+  },
+  "FTRE": {
+   "cik": "0001965040",
+   "title": "Fortrea Holdings Inc."
   },
   "CLOV": {
    "cik": "0001801170",
@@ -169,45 +169,45 @@
    "cik": "0001831097",
    "title": "agilon health, inc."
   },
-  "OMCL": {
-   "cik": "0000926326",
-   "title": "OMNICELL, INC."
-  },
-  "TDOC": {
-   "cik": "0001477449",
-   "title": "Teladoc Health, Inc."
-  },
-  "LMRI": {
-   "cik": "0002071288",
-   "title": "Lumexa Imaging Holdings, Inc."
-  },
   "USPH": {
    "cik": "0000885978",
    "title": "U S PHYSICAL THERAPY INC /NV"
-  },
-  "ASTH": {
-   "cik": "0001083446",
-   "title": "Astrana Health, Inc."
   },
   "ALHC": {
    "cik": "0001832466",
    "title": "Alignment Healthcare, Inc."
   },
+  "LMRI": {
+   "cik": "0002071288",
+   "title": "Lumexa Imaging Holdings, Inc."
+  },
+  "TDOC": {
+   "cik": "0001477449",
+   "title": "Teladoc Health, Inc."
+  },
+  "ASTH": {
+   "cik": "0001083446",
+   "title": "Astrana Health, Inc."
+  },
+  "OMCL": {
+   "cik": "0000926326",
+   "title": "OMNICELL, INC."
+  },
   "INNV": {
    "cik": "0001834376",
    "title": "InnovAge Holding Corp."
   },
-  "AMN": {
-   "cik": "0001142750",
-   "title": "AMN HEALTHCARE SERVICES INC"
+  "MPT": {
+   "cik": "0001287865",
+   "title": "MEDICAL PROPERTIES TRUST INC"
   },
   "PNTG": {
    "cik": "0001766400",
    "title": "Pennant Group, Inc."
   },
-  "MPT": {
-   "cik": "0001287865",
-   "title": "MEDICAL PROPERTIES TRUST INC"
+  "AMN": {
+   "cik": "0001142750",
+   "title": "AMN HEALTHCARE SERVICES INC"
   },
   "NUTX": {
    "cik": "0001479681",
